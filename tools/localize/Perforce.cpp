@@ -1,5 +1,7 @@
 #include "Perforce.h"
 #include "log.h"
+#include <stdlib.h>
+#include <string.h>
 #include <sstream>
 #include <sys/types.h>
 #include <unistd.h>

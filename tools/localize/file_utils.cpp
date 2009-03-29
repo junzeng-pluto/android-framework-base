@@ -1,5 +1,7 @@
 #include "file_utils.h"
 #include "Perforce.h"
+#include <stdlib.h>
+#include <string.h>
 #include <sys/fcntl.h>
 #include <sys/stat.h>
 #include <errno.h>

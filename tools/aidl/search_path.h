@@ -1,10 +1,12 @@
 #ifndef DEVICE_TOOLS_AIDL_SEARCH_PATH_H
 #define DEVICE_TOOLS_AIDL_SEARCH_PATH_H
 
+#include <string.h>
 #include <stdio.h>
 
 #if __cplusplus
 #include <vector>
+#include <string>
 using namespace std;
 extern "C" {
 #endif

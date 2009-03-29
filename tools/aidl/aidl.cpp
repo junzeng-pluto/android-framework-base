@@ -1,4 +1,6 @@
 
+#include <stdlib.h>
+#include <string.h>
 #include "aidl_language.h"
 #include "options.h"
 #include "search_path.h"

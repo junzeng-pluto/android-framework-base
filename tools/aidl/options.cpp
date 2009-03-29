@@ -1,4 +1,5 @@
 
+#include <string.h>
 #include "options.h"
 
 static int
