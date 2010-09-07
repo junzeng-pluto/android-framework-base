@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA7X///+E\u003d",
+        "filename": "core/java/com/google/android/mms/pdu/PduPersister.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2010-09-07T14:52:06Z",
+      "side": 1,
+      "message": "Why not add this as a constructor to EncodedStringValue so you can do:\n\nblob \u003d new EncodedStringValue(text, charset);\n\nThen have the constructor handle the fallback to default encoding?",
+      "revId": "28f159964e5462e7ffac237b3df67a733beaee5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
