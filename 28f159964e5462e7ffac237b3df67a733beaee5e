@@ -16,6 +16,24 @@
       "revId": "28f159964e5462e7ffac237b3df67a733beaee5e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA7X///9k\u003d",
+        "filename": "core/java/com/google/android/mms/pdu/PduPersister.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1003707
+      },
+      "writtenOn": "2010-09-07T16:32:23Z",
+      "side": 1,
+      "message": "EncodedStringValue() seems does not accept String with specified charset,\nbut byte[] with charset.",
+      "parentUuid": "AAAA7X///+E\u003d",
+      "revId": "28f159964e5462e7ffac237b3df67a733beaee5e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
