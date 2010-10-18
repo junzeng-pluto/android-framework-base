@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAA8H///bc\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1001100
+      },
+      "writtenOn": "2010-10-18T22:27:13Z",
+      "side": 1,
+      "message": "How does that work with SDKs before Donut?",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
