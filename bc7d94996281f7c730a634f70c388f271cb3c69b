@@ -16,6 +16,24 @@
       "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H///Y0\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1002820
+      },
+      "writtenOn": "2010-10-18T23:20:02Z",
+      "side": 1,
+      "message": "I don\u0027t know. Maybe that doesn\u0027t work.",
+      "parentUuid": "AAAA8H///bc\u003d",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
