@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA8H//+ZQ\u003d",
+        "filename": "core/java/android/widget/TabHost.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1002820
+      },
+      "writtenOn": "2010-10-26T23:54:35Z",
+      "side": 1,
+      "message": "context.getResources().getColorStateList(R.color.tab_indicator_text_\nv4) also throws NPE. I have copied setting color from previous line",
+      "parentUuid": "AAAA8H//+ac\u003d",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA8H//+aY\u003d",
         "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/Bridge.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2010-10-26T19:27:41Z",
       "side": 1,
       "message": "This is not the API of the layoutlib but the api of the bridge. This should not be changed. This is not meant to be used by this class like you do below. This is meant for ADT to know what API version is available from this layoutlib when dynamically loadded into eclipse.",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H//+ZE\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/Bridge.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1002820
+      },
+      "writtenOn": "2010-10-26T23:54:35Z",
+      "side": 1,
+      "message": "I agree that it\u0027s better to change API_CURRENT, but it\u0027s in another project and I don\u0027t know upload change for tow projects.",
+      "parentUuid": "AAAA8H//+aY\u003d",
       "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -88,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "AAAA8H//+ZA\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1002820
+      },
+      "writtenOn": "2010-10-26T23:54:35Z",
+      "side": 1,
+      "message": "Agree. However, this is better than NPE",
+      "parentUuid": "AAAA8H//+aQ\u003d",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA8H//+aM\u003d",
         "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
         "patchSetId": 1
@@ -99,6 +153,24 @@
       "writtenOn": "2010-10-26T19:27:41Z",
       "side": 1,
       "message": "I actually just created a patch that returns a new default ApplicationInfo, so while this is useful, the init above is wrong (mine doesn\u0027t init any of the field, it\u0027s just fixing an NPE)",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H//+Y8\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1004,
+      "author": {
+        "id": 1002820
+      },
+      "writtenOn": "2010-10-26T23:54:35Z",
+      "side": 1,
+      "message": "Agree",
+      "parentUuid": "AAAA8H//+aM\u003d",
       "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
