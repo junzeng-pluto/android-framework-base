@@ -2,6 +2,40 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAA8H//+ac\u003d",
+        "filename": "core/java/android/widget/TabHost.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2010-10-26T19:27:41Z",
+      "side": 1,
+      "message": "hmm what\u0027s this change about?",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H//+aY\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/Bridge.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2010-10-26T19:27:41Z",
+      "side": 1,
+      "message": "This is not the API of the layoutlib but the api of the bridge. This should not be changed. This is not meant to be used by this class like you do below. This is meant for ADT to know what API version is available from this layoutlib when dynamically loadded into eclipse.",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAA8H///bc\u003d",
         "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
         "patchSetId": 1
@@ -31,6 +65,40 @@
       "side": 1,
       "message": "I don\u0027t know. Maybe that doesn\u0027t work.",
       "parentUuid": "AAAA8H///bc\u003d",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H//+aQ\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2010-10-26T19:27:41Z",
+      "side": 1,
+      "message": "This is more complicated than that. the targetSdkVersion is defined in the manifest, and if we need it, then we need to change the api to provide it to layoutlib. Right now you init it to 8 (through the wrong usage of ILAyoutBridge.getApiLevel) which is not necessarily how the project is configured.",
+      "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAA8H//+aM\u003d",
+        "filename": "tools/layoutlib/bridge/src/com/android/layoutlib/bridge/BridgeContext.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1004,
+      "author": {
+        "id": 1001414
+      },
+      "writtenOn": "2010-10-26T19:27:41Z",
+      "side": 1,
+      "message": "I actually just created a patch that returns a new default ApplicationInfo, so while this is useful, the init above is wrong (mine doesn\u0027t init any of the field, it\u0027s just fixing an NPE)",
       "revId": "bc7d94996281f7c730a634f70c388f271cb3c69b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
