@@ -664,6 +664,12 @@ status_t SurfaceTextureClient::lock(
             ALOGW_IF(res, "failed locking buffer (handle = %p)",
                     backBuffer->handle);
 
+            if (res != 0) {
+                // Don't trust the pointer result on error.
+                vaddr = NULL;
+                err = INVALID_OPERATION;
+            }
+
             mLockedBuffer = backBuffer;
             outBuffer->width  = backBuffer->width;
             outBuffer->height = backBuffer->height;
