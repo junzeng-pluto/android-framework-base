@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAFxX///7w\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 462,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-05-24T18:00:36Z",
+      "side": 1,
+      "message": "Please use spaces instead of tabs",
+      "revId": "2279f75d679d5afa716d9904fc3b3e33c77948c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAFxX///7s\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1000660
+      },
+      "writtenOn": "2012-05-24T18:00:36Z",
+      "side": 1,
+      "message": "This indentation is off by 4 spaces",
+      "revId": "2279f75d679d5afa716d9904fc3b3e33c77948c6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
