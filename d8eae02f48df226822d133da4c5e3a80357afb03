@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAFun///6E\u003d",
+        "filename": "services/input/InputDispatcher.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 3342,
+      "author": {
+        "id": 1003957
+      },
+      "writtenOn": "2012-05-24T17:28:09Z",
+      "side": 1,
+      "message": "code style: enclose block in { }",
+      "revId": "d8eae02f48df226822d133da4c5e3a80357afb03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
