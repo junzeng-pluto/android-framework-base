@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAGHX///1A\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2012-05-31T17:11:48Z",
+      "side": 1,
+      "message": "can remove the self-reference \"Connection.\"",
+      "revId": "63d3209b7e45549a66117fb4e64c97172efda980",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAGHX///z8\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/Connection.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2012-05-31T17:11:48Z",
+      "side": 1,
+      "message": "remove CDMA from this and presentation below.",
+      "revId": "63d3209b7e45549a66117fb4e64c97172efda980",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
