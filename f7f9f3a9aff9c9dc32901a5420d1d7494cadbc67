@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "AAAGEn///40\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1011783
+      },
+      "writtenOn": "2012-05-31T00:50:11Z",
+      "side": 1,
+      "message": "You mean Connection? \nthat would also imply promoting cnapName \u0026 cnaNamePresentation.",
+      "parentUuid": "AAAGEn///54\u003d",
+      "revId": "f7f9f3a9aff9c9dc32901a5420d1d7494cadbc67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAGEn///5w\u003d",
         "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2012-05-30T23:40:57Z",
       "side": 1,
       "message": "can you also try to promote this?  This whole function can probably be promoted if we can say newParent is a Call object and combine GsmCall.State and CdmaCall.State so HOLDING is common.\n\nIf you think that\u0027s unreasonable I\u0027d agree and we would accept this anyway, but I thought I\u0027d ask..",
+      "revId": "f7f9f3a9aff9c9dc32901a5420d1d7494cadbc67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAGEn///4E\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1011783
+      },
+      "writtenOn": "2012-05-31T00:50:11Z",
+      "side": 1,
+      "message": "you mean the whole update() function? (comparing it to cdma counterpart it is virtually the same, As you said it\u0027ll require doing stuff to GsmCall and CdmaCall, frankly I\u0027m not up to it for now)",
+      "parentUuid": "AAAGEn///5w\u003d",
       "revId": "f7f9f3a9aff9c9dc32901a5420d1d7494cadbc67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
