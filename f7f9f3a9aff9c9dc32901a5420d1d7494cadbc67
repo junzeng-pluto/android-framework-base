@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "AAAGG3////s\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1011783
+      },
+      "writtenOn": "2012-05-31T01:44:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAGEn///54\u003d",
+      "revId": "f7f9f3a9aff9c9dc32901a5420d1d7494cadbc67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAGEn///5w\u003d",
         "filename": "telephony/java/com/android/internal/telephony/gsm/GsmConnection.java",
         "patchSetId": 2
