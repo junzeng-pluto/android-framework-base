@@ -16,6 +16,24 @@
       "revId": "9ba4047cf8baa9bbabbf00b42b9f326bd7ae8cd5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAGMX///4E\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2012-06-01T18:10:34Z",
+      "side": 1,
+      "message": "Change them to protected and it works fine.",
+      "parentUuid": "AAAGMX///4U\u003d",
+      "revId": "9ba4047cf8baa9bbabbf00b42b9f326bd7ae8cd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
