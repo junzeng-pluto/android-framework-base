@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAGMX///4U\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1002609
+      },
+      "writtenOn": "2012-06-01T17:57:16Z",
+      "side": 1,
+      "message": "this makes the name and presentation package-limited.  GsmConnection and CdmaConnection are not in the same package and this won\u0027t compile.",
+      "revId": "9ba4047cf8baa9bbabbf00b42b9f326bd7ae8cd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
