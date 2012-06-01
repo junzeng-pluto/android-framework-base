@@ -26,7 +26,7 @@ int main(int argc, char *argv[]) {
     int i, s;
 
     /* start the dumpstate service */
-    property_set("ctl.start", "dumpstate");
+    property_set("ctl.start", "dumpstate:-v");
 
     /* socket will not be available until service starts */
     for (i = 0; i < 10; i++) {
