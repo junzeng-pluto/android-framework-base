@@ -34,6 +34,24 @@
       "revId": "9ba4047cf8baa9bbabbf00b42b9f326bd7ae8cd5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAGQX///98\u003d",
+        "filename": "telephony/java/com/android/internal/telephony/Connection.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1011783
+      },
+      "writtenOn": "2012-06-04T17:39:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "AAAGMX///4E\u003d",
+      "revId": "9ba4047cf8baa9bbabbf00b42b9f326bd7ae8cd5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
