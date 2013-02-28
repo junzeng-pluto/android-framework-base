@@ -411,8 +411,10 @@ public abstract class BaseStatusBar extends SystemUI implements
         int msg = MSG_OPEN_SEARCH_PANEL;
         mHandler.removeMessages(msg);
         mHandler.sendEmptyMessage(msg);
+    }   
+    protected void blockSearchPanel() {	
+        mSearchPanelView.block();	
     }
-
     @Override
     public void hideSearchPanel() {
         int msg = MSG_CLOSE_SEARCH_PANEL;
