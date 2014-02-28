@@ -16,6 +16,24 @@
       "revId": "eee2c72f96cd4e6228c50c8b461b4dd84a9f4538",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c5da930_90da15b6",
+        "filename": "core/java/android/net/LocalSocketImpl.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-02-28T21:02:18Z",
+      "side": 0,
+      "message": ":-)",
+      "parentUuid": "7c58ad41_4f351eef",
+      "revId": "eee2c72f96cd4e6228c50c8b461b4dd84a9f4538",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
