@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "f3fe95bb_0569d231",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-08-28T15:57:32Z",
+      "side": 1,
+      "message": "Hmm. 0771 ? init creates /data/dalvik-cache/ with 0711. Why the discrepancy ?",
+      "revId": "f7d15d480dea4e2c644a103fbfa5e1f0ad706273",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "538be16f_101ec4c5",
         "filename": "cmds/app_process/app_main.cpp",
         "patchSetId": 2
