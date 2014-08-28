@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "538be16f_101ec4c5",
+        "filename": "cmds/app_process/app_main.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2014-08-28T15:56:37Z",
+      "side": 1,
+      "message": "init.rc will always update the ownership and standard unix permissions on the directory on every boot. I don\u0027t think this line was ever required, not when dalvik-cache was owned by system, nor when it\u0027s owned by root. But it\u0027s harmless and consistent with the current code, so fine with me.",
+      "revId": "f7d15d480dea4e2c644a103fbfa5e1f0ad706273",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
