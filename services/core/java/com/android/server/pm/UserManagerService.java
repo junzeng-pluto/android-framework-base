@@ -319,7 +319,7 @@ public class UserManagerService extends IUserManager.Stub {
         checkManageUsersPermission("get the profile parent");
         synchronized (mPackagesLock) {
             UserInfo profile = getUserInfoLocked(userHandle);
-            int parentUserId = profile.profileGroupId;
+            int parentUserId = profile != null ? profile.profileGroupId : UserInfo.NO_PROFILE_GROUP_ID;
             if (parentUserId == UserInfo.NO_PROFILE_GROUP_ID) {
                 return null;
             } else {
@@ -357,7 +357,8 @@ public class UserManagerService extends IUserManager.Stub {
     @Override
     public boolean isRestricted() {
         synchronized (mPackagesLock) {
-            return getUserInfoLocked(UserHandle.getCallingUserId()).isRestricted();
+            UserInfo ui = getUserInfoLocked(UserHandle.getCallingUserId());
+            return ui != null ? ui.isRestricted() : false;
         }
     }
 
@@ -1774,7 +1775,8 @@ public class UserManagerService extends IUserManager.Stub {
     public int getUserSerialNumber(int userHandle) {
         synchronized (mPackagesLock) {
             if (!exists(userHandle)) return -1;
-            return getUserInfoLocked(userHandle).serialNumber;
+            UserInfo ui = getUserInfoLocked(userHandle);
+            return ui != null ? ui.serialNumber : -1;
         }
     }
 
@@ -1782,7 +1784,8 @@ public class UserManagerService extends IUserManager.Stub {
     public int getUserHandle(int userSerialNumber) {
         synchronized (mPackagesLock) {
             for (int userId : mUserIds) {
-                if (getUserInfoLocked(userId).serialNumber == userSerialNumber) return userId;
+                UserInfo ui = getUserInfoLocked(userId);
+                if (ui != null && ui.serialNumber == userSerialNumber) return userId;
             }
             // Not found
             return -1;
