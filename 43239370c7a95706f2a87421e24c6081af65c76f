@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2bc5205d_b501c02e",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-02-16T15:27:33Z",
+      "side": 1,
+      "message": "maybe we should add a comment here that states why we need this string.",
+      "revId": "43239370c7a95706f2a87421e24c6081af65c76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be93ccf_9c986516",
+        "filename": "core/java/android/view/inputmethod/InputMethodSubtype.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-02-16T15:27:33Z",
+      "side": 1,
+      "message": "this might be a good time to add a setSubtypeLocale(java.util.Locale) method. I would even suggest you deprecate the existing method that accepts a java.lang.String.\n\nIn the long term, I suspect your API will be much cleaner if you start dealing with Locales instead of \"string\" representations of locales.\n\n(note that addition of new API / deprecation of existing API will have to be done on the internal tree, not on aosp/master)",
+      "revId": "43239370c7a95706f2a87421e24c6081af65c76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "abb910da_b91b7f6f",
+        "filename": "core/java/com/android/internal/inputmethod/InputMethodUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2015-02-16T15:27:33Z",
+      "side": 1,
+      "message": "What is the startsWith test supposed to codify ? I suspect there\u0027s a better way to do this.",
+      "revId": "43239370c7a95706f2a87421e24c6081af65c76f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
