@@ -723,6 +723,26 @@ class MountService extends IMountService.Stub
         runIdleMaintenance(null);
     }
 
+    public int createNewUserDir(int userHandle, String path) {
+        mContext.enforceCallingOrSelfPermission(Manifest.permission.CRYPT_KEEPER,
+            "no permission to access the crypt keeper");
+
+        waitForReady();
+
+        if (DEBUG_EVENTS) {
+            Slog.i(TAG, "Creating new user dir");
+        }
+
+        try {
+            NativeDaemonEvent event = mConnector.execute(
+                "cryptfs", "createnewuserdir", userHandle, path);
+            return Integer.parseInt(event.getMessage());
+        } catch (NativeDaemonConnectorException e) {
+            return e.getCode();
+        }
+    }
+
+
     @Override
     public long lastMaintenance() {
         return mLastMaintenance;
