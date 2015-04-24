@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d076fe11_c63e778a",
+        "filename": "core/java/android/os/Bundle.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1000559
+      },
+      "writtenOn": "2015-04-24T15:15:14Z",
+      "side": 0,
+      "message": "Let\u0027s go ahead and fix this one as well.",
+      "revId": "782b43394ef48e7cf8e75404c534a46074d42d4e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
