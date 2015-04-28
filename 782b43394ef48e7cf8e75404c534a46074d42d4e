@@ -16,6 +16,24 @@
       "revId": "782b43394ef48e7cf8e75404c534a46074d42d4e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3012fad8_0faa097f",
+        "filename": "core/java/android/os/Bundle.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1067034
+      },
+      "writtenOn": "2015-04-28T04:48:54Z",
+      "side": 0,
+      "message": "Ok, I uploaded another CL to fix it.",
+      "parentUuid": "d076fe11_c63e778a",
+      "revId": "782b43394ef48e7cf8e75404c534a46074d42d4e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
