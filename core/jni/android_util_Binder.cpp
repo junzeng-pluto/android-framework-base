@@ -70,6 +70,7 @@ static struct bindernative_offsets_t
 
     // Object state.
     jfieldID mObject;
+    jmethodID mGetInterfaceDescriptor;
 
 } gBinderOffsets;
 
@@ -223,6 +224,28 @@ public:
         ALOGV("Creating JavaBBinder %p\n", this);
         android_atomic_inc(&gNumLocalRefs);
         incRefsCreated(env);
+        jstring jDesc = (jstring) env->CallObjectMethod(mObject, gBinderOffsets.mGetInterfaceDescriptor);
+        if (env->ExceptionCheck()) {
+             ALOGI("dacashman - encountered exception, creating null str\n");
+             // clear for now...
+             env->ExceptionClear();
+             mDesc = String16("Exception string");
+             return;
+         }
+         ScopedUtfChars native_desc(env, jDesc);
+	 if (env->ExceptionCheck()) {
+	   ALOGI("dacashman - encountered exception in scopedUtf constructor! creating null str\n");
+	   env->ExceptionClear();
+	   mDesc = String16("Exception2 string!");
+	   return;
+	 }
+         if (native_desc.c_str() != NULL) {
+             ALOGI("dacashman native str in getInterfaceDesc: %s!\n", native_desc.c_str());
+             mDesc = String16(native_desc.c_str());
+         } else {
+             ALOGI("dacashman native str in getInterfaceDesc is NULL\n", native_desc.c_str());
+             mDesc = String16("NULL interface desc!");
+         }
     }
 
     bool    checkSubclass(const void* subclassID) const
@@ -242,6 +265,9 @@ protected:
         android_atomic_dec(&gNumLocalRefs);
         JNIEnv* env = javavm_to_jnienv(mVM);
         env->DeleteGlobalRef(mObject);
+    }
+    virtual const String16& getInterfaceDescriptor() const {
+         return mDesc;
     }
 
     virtual status_t onTransact(
@@ -307,6 +333,7 @@ protected:
 private:
     JavaVM* const   mVM;
     jobject const   mObject;
+    String16  mDesc;
 };
 
 // ----------------------------------------------------------------------------
@@ -841,6 +868,7 @@ static int int_register_android_os_Binder(JNIEnv* env)
 
     gBinderOffsets.mClass = MakeGlobalRefOrDie(env, clazz);
     gBinderOffsets.mExecTransact = GetMethodIDOrDie(env, clazz, "execTransact", "(IJJI)Z");
+    gBinderOffsets.mGetInterfaceDescriptor = GetMethodIDOrDie(env, clazz, "getInterfaceDescriptor", "()Ljava/lang/String;");
     gBinderOffsets.mObject = GetFieldIDOrDie(env, clazz, "mObject", "J");
 
     return RegisterMethodsOrDie(
