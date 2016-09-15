@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "708af7dc_217e8e09",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2016-09-15T18:38:16Z",
+      "side": 1,
+      "message": "You\u0027re usually supposed to say which API level did the deprecation. Add a TODO ?",
+      "range": {
+        "startLine": 260,
+        "startChar": 7,
+        "endLine": 260,
+        "endChar": 61
+      },
+      "revId": "41ea3d8d6884aa11fa56ec27959ae686d1a6d092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
