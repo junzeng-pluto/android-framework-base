@@ -22,6 +22,53 @@
       "revId": "41ea3d8d6884aa11fa56ec27959ae686d1a6d092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb1db24e_8a7def78",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2016-09-15T19:09:03Z",
+      "side": 1,
+      "message": "Do you think I should keep the documentation and then just add this sentence at the beginning?",
+      "parentUuid": "708af7dc_217e8e09",
+      "range": {
+        "startLine": 260,
+        "startChar": 7,
+        "endLine": 260,
+        "endChar": 61
+      },
+      "revId": "41ea3d8d6884aa11fa56ec27959ae686d1a6d092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb1db24e_6a527305",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2016-09-15T19:09:03Z",
+      "side": 1,
+      "message": "These are not links since the other ones are @hide for now.",
+      "range": {
+        "startLine": 264,
+        "startChar": 49,
+        "endLine": 264,
+        "endChar": 76
+      },
+      "revId": "41ea3d8d6884aa11fa56ec27959ae686d1a6d092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
