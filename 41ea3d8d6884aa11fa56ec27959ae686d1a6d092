@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "708af7dc_21e9aea9",
+        "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2016-09-16T09:06:35Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s worth describing NPN. It might be worth providing some context about ALPN though ?\n\nI\u0027ll lave it up to you. My only complaint was that \"no longer\" is relative, and we should fix this up to \"This method is a no-op on API xx and above.\" or similar.",
+      "parentUuid": "cb1db24e_8a7def78",
+      "range": {
+        "startLine": 260,
+        "startChar": 7,
+        "endLine": 260,
+        "endChar": 61
+      },
+      "revId": "41ea3d8d6884aa11fa56ec27959ae686d1a6d092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cb1db24e_6a527305",
         "filename": "core/java/android/net/SSLCertificateSocketFactory.java",
         "patchSetId": 1
