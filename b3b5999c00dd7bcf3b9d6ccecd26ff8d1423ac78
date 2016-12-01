@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d556338_ac06b7cc",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 875,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-12-01T18:11:08Z",
+      "side": 1,
+      "message": "Why do you need a NetworkCallback to do this? ConnectivityService and NetworkPolicyManagerService run in the same process; can you just call in directly from ConnectivityService?",
+      "range": {
+        "startLine": 875,
+        "startChar": 61,
+        "endLine": 875,
+        "endChar": 76
+      },
+      "revId": "b3b5999c00dd7bcf3b9d6ccecd26ff8d1423ac78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_c0edaf46",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-12-01T18:11:08Z",
+      "side": 1,
+      "message": "Because we\u0027re running on a separate thread, there\u0027s no guarantee that this value is the same as the one we want to use, which is the one that is current when the change occurs.",
+      "range": {
+        "startLine": 883,
+        "startChar": 34,
+        "endLine": 883,
+        "endChar": 73
+      },
+      "revId": "b3b5999c00dd7bcf3b9d6ccecd26ff8d1423ac78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
