@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_c581394f",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 875,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-01T23:50:01Z",
+      "side": 1,
+      "message": "Removed the NetworkCallback.",
+      "parentUuid": "4d556338_ac06b7cc",
+      "range": {
+        "startLine": 875,
+        "startChar": 61,
+        "endLine": 875,
+        "endChar": 76
+      },
+      "revId": "b3b5999c00dd7bcf3b9d6ccecd26ff8d1423ac78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d556338_c0edaf46",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2016-12-01T18:11:08Z",
       "side": 1,
       "message": "Because we\u0027re running on a separate thread, there\u0027s no guarantee that this value is the same as the one we want to use, which is the one that is current when the change occurs.",
+      "range": {
+        "startLine": 883,
+        "startChar": 34,
+        "endLine": 883,
+        "endChar": 73
+      },
+      "revId": "b3b5999c00dd7bcf3b9d6ccecd26ff8d1423ac78",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_65be6d0a",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 883,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-01T23:50:01Z",
+      "side": 1,
+      "message": "Changed to use ConnectivityService to get link properties.",
+      "parentUuid": "4d556338_c0edaf46",
       "range": {
         "startLine": 883,
         "startChar": 34,
