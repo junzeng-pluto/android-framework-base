@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d159bc1_f73c22d7",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 886,
+      "author": {
+        "id": 1000691
+      },
+      "writtenOn": "2016-12-05T19:58:59Z",
+      "side": 1,
+      "message": "Avoid allocating iterators: \n\nhttps://docs.google.com/document/d/1772U-6hNWjEYNpsvqFo-mwPSrBD_r6Wn08qeAd6ltBk/view#heading\u003dh.woei4s95qf53",
+      "revId": "d209f11ebea6ae694b3068114c6de311b0f5f116",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
