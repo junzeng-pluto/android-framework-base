@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad833f54_71b619bd",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2016-12-08T19:30:30Z",
+      "side": 1,
+      "message": "Instead of making this a class-level variable, since you only need it when you\u0027re applying the upgrade logic, can you grab it inline below, only when needed?",
+      "revId": "c86ceb5a38111b4d2fd7a29694b563a337d7c905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_f18c4919",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1330,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2016-12-08T19:30:30Z",
+      "side": 1,
+      "message": "what is this period?",
+      "range": {
+        "startLine": 1330,
+        "startChar": 68,
+        "endLine": 1330,
+        "endChar": 69
+      },
+      "revId": "c86ceb5a38111b4d2fd7a29694b563a337d7c905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_f1da0906",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1587,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2016-12-08T19:30:30Z",
+      "side": 1,
+      "message": "I think we want to clear out these entries or else we\u0027re going to keep setting this bit every time the file is read, even if the user changes the setting. This is intended to be a one-time migration.",
+      "range": {
+        "startLine": 1587,
+        "startChar": 0,
+        "endLine": 1587,
+        "endChar": 55
+      },
+      "revId": "c86ceb5a38111b4d2fd7a29694b563a337d7c905",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

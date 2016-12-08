@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad833f54_11c78d35",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1378,
+      "author": {
+        "id": 1006780
+      },
+      "writtenOn": "2016-12-08T19:30:30Z",
+      "side": 0,
+      "message": "@Felipe - you removed the code which populated connIfaces in ag/864764, but this loop was still present. So AFAICT connIfaces (and thus, mMeteredIfaces) would always be empty. Was this intentional? What are your thoughts on this CL overall?",
+      "revId": "f9587a35ba897b6229e9ae9829f815205d6ac474",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
