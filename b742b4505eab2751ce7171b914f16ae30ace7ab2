@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d3f4f99_eedf5ff3",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 919,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-12-09T00:10:52Z",
+      "side": 1,
+      "message": "If I understand this correctly, once your wifi code is checked in and we\u0027ve bumped the version to VERSION_MOVED_METERED_WIFI_POLICIES, the NET_CAPABILITY_NOT_METERED bit will always be correct and always updated when it changes. If so, do we still need this code?\n\nShould you put this code inside an if (VERSION_LATEST \u003c VERSION_MOVED_METERED_WIFI_POLICIES) ?",
+      "range": {
+        "startLine": 882,
+        "startChar": 0,
+        "endLine": 919,
+        "endChar": 6
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d3f4f99_cedaa306",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 923,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2016-12-09T00:10:52Z",
+      "side": 1,
+      "message": "I\u0027m not sure it\u0027s a good idea to do this on the ConnectivityService handler thread. It could slow down network switching, and possibly lead to deadlock. Also, it looks like all the other network change listeners (e.g., mConnReceiver, WifiConfigReceiver) run on mHandler, and even though this code takes a lock it could result in things happening in the wrong order.\n\nSo can you run this on the handler thread instead? Something like:\n\n    mHandler.post(() -\u003e {\n        synchronized (mNetworkPoliciesSecondLock) {\n            updateNetworkRulesNL();\n        }\n    });",
+      "range": {
+        "startLine": 923,
+        "startChar": 8,
+        "endLine": 923,
+        "endChar": 51
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
