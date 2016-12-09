@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "3a2b0780_82a1aa49",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2016-12-09T08:22:59Z",
+      "side": 1,
+      "message": "Please make sure the CTS tests pass (example: mmm -j32 cts/hostsidetests/net \u0026\u0026 time cts-tradefed run commandAndExit cts --skip-device-info --skip-system-status-check com.android.compatibility.common.tradefed.targetprep.NetworkConnectivityChecker --skip-preconditions -m CtsHostsideNetworkTests --abi armeabi-v7a -t com.android.cts.net.HostsideRestrictBackgroundNetworkTests\n)\n\nand also that the adb shell cmd netpolicy commands still work (although if they don\u0027t, most likely the CTS tests will fail)",
+      "range": {
+        "startLine": 21,
+        "startChar": 14,
+        "endLine": 21,
+        "endChar": 15
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_424062a5",
+        "filename": "core/java/android/net/INetworkPolicyManager.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2016-12-09T08:22:59Z",
+      "side": 1,
+      "message": "I think this comment is redundant, it\u0027s not telling more than what the signature already does...",
+      "range": {
+        "startLine": 79,
+        "startChar": 17,
+        "endLine": 79,
+        "endChar": 21
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d3f4f99_eedf5ff3",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 5
@@ -41,6 +87,52 @@
         "startChar": 8,
         "endLine": 923,
         "endChar": 51
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_a2302643",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1573,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2016-12-09T08:22:59Z",
+      "side": 1,
+      "message": "Technically speaking, this method is meant to read the policy XML file, while here it\u0027s talking to the wifi manager; I would rather move this to another method and call it together with readPolicyAL().",
+      "range": {
+        "startLine": 1573,
+        "startChar": 31,
+        "endLine": 1573,
+        "endChar": 32
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_62a6be61",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1669,
+      "author": {
+        "id": 1013984
+      },
+      "writtenOn": "2016-12-09T08:22:59Z",
+      "side": 1,
+      "message": "Don\u0027t you need to change this method as well?",
+      "range": {
+        "startLine": 1669,
+        "startChar": 9,
+        "endLine": 1669,
+        "endChar": 22
       },
       "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
