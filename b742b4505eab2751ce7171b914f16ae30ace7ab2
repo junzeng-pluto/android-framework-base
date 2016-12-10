@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_cec47850",
+        "filename": "core/java/android/net/INetworkPolicyManager.aidl",
+        "patchSetId": 5
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-10T00:41:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a2b0780_424062a5",
+      "range": {
+        "startLine": 79,
+        "startChar": 17,
+        "endLine": 79,
+        "endChar": 21
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d3f4f99_eedf5ff3",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 5
@@ -94,6 +118,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_8e5f908f",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 923,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-10T00:41:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d3f4f99_cedaa306",
+      "range": {
+        "startLine": 923,
+        "startChar": 8,
+        "endLine": 923,
+        "endChar": 51
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_a2302643",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 5
@@ -117,6 +165,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_6e146429",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1573,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-10T00:41:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a2b0780_a2302643",
+      "range": {
+        "startLine": 1573,
+        "startChar": 31,
+        "endLine": 1573,
+        "endChar": 32
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_62a6be61",
         "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
         "patchSetId": 5
@@ -128,6 +200,30 @@
       "writtenOn": "2016-12-09T08:22:59Z",
       "side": 1,
       "message": "Don\u0027t you need to change this method as well?",
+      "range": {
+        "startLine": 1669,
+        "startChar": 9,
+        "endLine": 1669,
+        "endChar": 22
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_ce0c7821",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1669,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-10T00:41:41Z",
+      "side": 1,
+      "message": "Originally planned to just not set the policy upon read, but this might work better.",
+      "parentUuid": "3a2b0780_62a6be61",
       "range": {
         "startLine": 1669,
         "startChar": 9,
