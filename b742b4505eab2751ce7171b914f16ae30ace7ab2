@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_a375b7a9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-12T22:23:29Z",
+      "side": 1,
+      "message": "cts tests pass, in the process of cherry picking NPMS test class related commits before unit testing.",
+      "parentUuid": "3a2b0780_82a1aa49",
+      "range": {
+        "startLine": 21,
+        "startChar": 14,
+        "endLine": 21,
+        "endChar": 15
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_424062a5",
         "filename": "core/java/android/net/INetworkPolicyManager.aidl",
         "patchSetId": 5
@@ -83,6 +107,30 @@
       "writtenOn": "2016-12-09T00:10:52Z",
       "side": 1,
       "message": "If I understand this correctly, once your wifi code is checked in and we\u0027ve bumped the version to VERSION_MOVED_METERED_WIFI_POLICIES, the NET_CAPABILITY_NOT_METERED bit will always be correct and always updated when it changes. If so, do we still need this code?\n\nShould you put this code inside an if (VERSION_LATEST \u003c VERSION_MOVED_METERED_WIFI_POLICIES) ?",
+      "range": {
+        "startLine": 882,
+        "startChar": 0,
+        "endLine": 919,
+        "endChar": 6
+      },
+      "revId": "b742b4505eab2751ce7171b914f16ae30ace7ab2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_a32377bd",
+        "filename": "services/core/java/com/android/server/net/NetworkPolicyManagerService.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 919,
+      "author": {
+        "id": 1124150
+      },
+      "writtenOn": "2016-12-12T22:23:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d3f4f99_eedf5ff3",
       "range": {
         "startLine": 882,
         "startChar": 0,
