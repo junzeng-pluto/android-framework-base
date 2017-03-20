@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "179b41f8_fe6c485a",
+        "filename": "services/core/java/com/android/server/wallpaper/WallpaperManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1058163
+      },
+      "writtenOn": "2017-03-20T16:12:09Z",
+      "side": 1,
+      "message": "never happens.",
+      "revId": "6714d6f5fa509bc43d334262ab26b7ec2bf81b86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
