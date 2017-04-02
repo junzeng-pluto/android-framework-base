@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "89288393_ed34c3f0",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3067,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-02T23:57:33Z",
+      "side": 1,
+      "message": "I don\u0027t like maybe as a prefix here because it sounds like nothing could happen, and it is ambiguous if the maybe applies to that call only, or relatively to the history before that call. For instance, if I see:\n\nmaybeLog(msg1);\nmaybeLog(msg2);\n\nI expect both msg1 and msg2 to be logged, or not logged. If I see\n\nmaybeLock(mLock);\nmaybeLock(mLock);\n\nI am not sure if the lock is taken. But if I see\n\nensureLockHeld(mLock);\nensureLockHeld(mLock);\n\nI expect the second call to be redundant.\n\nI went with \"ensure\" to emphasize the idempotence of this function.",
+      "parentUuid": "22e581df_cdc84499",
+      "range": {
+        "startLine": 3067,
+        "startChar": 17,
+        "endLine": 3067,
+        "endChar": 49
+      },
+      "revId": "84fc4cba8552103bce256a5ed01e6c41c12470ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "06281541_2d741a6e",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "2f4e8a79_7e172330",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3077,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-02T23:57:33Z",
+      "side": 1,
+      "message": "Events would unfold slightly differently: 4) would not acquire the lock, because it is already held.\n\nI am not sure if this should be fixed, because in spirit it looks like this wakelock is here to offer a grace period for reconnecting, but is not enforced for all transitions, i.e the system should stop trying to get the wakelock at some point and 5) is WAI.\n\nFor instance the original code was not trying to kick the expire timeout further in the future if acquire was called with the lock already held. At the moment the latest we release the lock after acquiring it is 1min1sec.",
+      "parentUuid": "06281541_2d741a6e",
+      "range": {
+        "startLine": 3077,
+        "startChar": 4,
+        "endLine": 3077,
+        "endChar": 5
+      },
+      "revId": "84fc4cba8552103bce256a5ed01e6c41c12470ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc6f6f3c_a1609988",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2017-04-01T04:47:28Z",
       "side": 1,
       "message": "requestRelease sounds strange because sometimes \"request\" is the opposite of \"release\". Maybe rename it to \"scheduleRelease...\"?",
+      "range": {
+        "startLine": 3082,
+        "startChar": 17,
+        "endLine": 3082,
+        "endChar": 31
+      },
+      "revId": "84fc4cba8552103bce256a5ed01e6c41c12470ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a96e014c_ba08dae1",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3082,
+      "author": {
+        "id": 1107893
+      },
+      "writtenOn": "2017-04-02T23:57:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc6f6f3c_a1609988",
       "range": {
         "startLine": 3082,
         "startChar": 17,
