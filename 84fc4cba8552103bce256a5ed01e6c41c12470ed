@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "868bc170_b3ca3c0c",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3077,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-03T04:14:09Z",
+      "side": 1,
+      "message": "Agree that 4 doesn\u0027t do anything because the lock is already held.\n\nBut I think 5 is not WAI? It seems that the goal of this code is to hold a wakelock for 1 minute after network disconnect to ensure that other networks have a chance to connect and become the default.\n\nHow much are we changing the behaviour here?",
+      "parentUuid": "2f4e8a79_7e172330",
+      "range": {
+        "startLine": 3077,
+        "startChar": 4,
+        "endLine": 3077,
+        "endChar": 5
+      },
+      "revId": "84fc4cba8552103bce256a5ed01e6c41c12470ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc6f6f3c_a1609988",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
