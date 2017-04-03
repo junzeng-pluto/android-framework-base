@@ -120,6 +120,30 @@
     },
     {
       "key": {
+        "uuid": "1bf3db31_ae6bb7d4",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 3077,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-04-03T06:42:36Z",
+      "side": 1,
+      "message": "Per in-person discussion, AIUI:\n\n  1. The current code matches the previous behaviour.\n  2. If we change this code to address #5, if a network connects and\n     then disconnects less than one second later, we\u0027ll add 30\n     seconds to the wakelock. If this happens more than once every 30\n     seconds, we could hold the wakelock indefinitely.",
+      "parentUuid": "868bc170_b3ca3c0c",
+      "range": {
+        "startLine": 3077,
+        "startChar": 4,
+        "endLine": 3077,
+        "endChar": 5
+      },
+      "revId": "84fc4cba8552103bce256a5ed01e6c41c12470ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc6f6f3c_a1609988",
         "filename": "services/core/java/com/android/server/ConnectivityService.java",
         "patchSetId": 2
