@@ -257,6 +257,11 @@ public class ImsReasonInfo implements Parcelable {
     public static final int CODE_CALL_END_CAUSE_CALL_PULL = 1016;
 
     /**
+     * Call has ended as SSAC is active and device cannot proceed with a call
+     */
+    public static final int CODE_CALL_END_CAUSE_SSAC_REJECT = 1017;
+
+    /**
      * Supplementary services (HOLD/RESUME) failure error codes.
      * Values for Supplemetary services failure - Failed, Cancelled and Re-Invite collision.
      */
