@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7995777d_45b5b6d7",
+        "filename": "services/core/java/com/android/server/BatteryService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1043034
+      },
+      "writtenOn": "2017-08-31T19:02:24Z",
+      "side": 1,
+      "message": "Chris, is this an ok way to try to query the service in case it hasn\u0027t come up yet? Do we care about back-off?",
+      "range": {
+        "startLine": 239,
+        "startChar": 15,
+        "endLine": 239,
+        "endChar": 41
+      },
+      "revId": "f8cc6358c1826a796e4852f6a670ada12900d61f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
