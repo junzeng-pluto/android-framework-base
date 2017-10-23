@@ -113,10 +113,22 @@ public class WifiConfiguration implements Parcelable {
          */
         public static final int FT_EAP = 7;
 
+        /**
+         * IEEE 802.11w Protected Management Frame with PSK authentication.
+         * @hide
+         */
+        public static final int PSK_SHA256 = 8;
+
+        /**
+         * IEEE 802.11w Protected Management Frame with EAP authentication.
+         * @hide
+         */
+        public static final int IEEE8021X_SHA256 = 9;
+
         public static final String varName = "key_mgmt";
 
         public static final String[] strings = { "NONE", "WPA_PSK", "WPA_EAP", "IEEE8021X",
-                "WPA2_PSK", "OSEN", "FT_PSK", "FT_EAP" };
+                "WPA2_PSK", "OSEN", "FT_PSK", "FT_EAP", "PSK_SHA256", "IEEE8021X_SHA256" };
     }
 
     /**
