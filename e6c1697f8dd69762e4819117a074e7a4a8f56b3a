@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c2508d8_e562e50d",
+        "filename": "services/net/java/android/net/ip/IpClient.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1381,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2017-11-15T04:19:57Z",
+      "side": 1,
+      "message": "Per discussion, I don\u0027t think it\u0027s correct to do it here. StartedState#exit is not called between StartedState and RunningState, it\u0027s only called when RunningState exits.",
+      "range": {
+        "startLine": 1381,
+        "startChar": 12,
+        "endLine": 1381,
+        "endChar": 57
+      },
+      "revId": "e6c1697f8dd69762e4819117a074e7a4a8f56b3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
