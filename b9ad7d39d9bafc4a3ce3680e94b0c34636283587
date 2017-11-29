@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "13a93a5a_64e25952",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-11-29T01:06:49Z",
+      "side": 1,
+      "message": "lol. It should be data service callback interface.",
+      "parentUuid": "a9123f07_45133402",
+      "range": {
+        "startLine": 23,
+        "startChar": 3,
+        "endLine": 23,
+        "endChar": 26
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a4404ed_7b93cbc2",
         "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
         "patchSetId": 1
@@ -82,6 +106,30 @@
       "writtenOn": "2017-11-29T00:29:57Z",
       "side": 1,
       "message": "Why is this not a single callback with an errorCode \u003d\u003d 0 -\u003e success, and a Response object? Both are OK, but I\u0027m wondering what drove the decision... is it consistent with other interfaces we\u0027ve done recently?",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 45
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33e4db5b_ddc7577a",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-11-29T01:06:49Z",
+      "side": 1,
+      "message": "Both are fine with me. I just don\u0027t like casting.\n\nI can change it to a single method onComplete(), but I am still planning to have multiple callback objects.",
+      "parentUuid": "3a4404ed_7b93cbc2",
       "range": {
         "startLine": 28,
         "startChar": 0,
@@ -117,6 +165,30 @@
     },
     {
       "key": {
+        "uuid": "7dbdb4eb_64333e88",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-11-29T01:06:49Z",
+      "side": 1,
+      "message": "Yes. The state machine moves state after onComplete.",
+      "parentUuid": "a87001f2_bbeed9ad",
+      "range": {
+        "startLine": 30,
+        "startChar": 9,
+        "endLine": 30,
+        "endChar": 37
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84487459_35f94798",
         "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
         "patchSetId": 1
@@ -128,6 +200,30 @@
       "writtenOn": "2017-11-29T00:29:57Z",
       "side": 1,
       "message": "It looks like we\u0027re attempting to avoid having multiple callback objects... but this interface doesn\u0027t really speak tidily as to how it should be used. For instance, when does a callback become unregistered (and thus eligible for garbage collection)? Can the callee hold multiple callback objects?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 67
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36e569fb_cd82a7f1",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-11-29T01:06:49Z",
+      "side": 1,
+      "message": "Maybe this CL should include the wrapper together. Sorry I was just in a rush to share this with vendors.",
+      "parentUuid": "84487459_35f94798",
       "range": {
         "startLine": 37,
         "startChar": 0,
