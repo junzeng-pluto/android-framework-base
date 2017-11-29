@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "51c5987b_3c6caea9",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-11-29T00:29:57Z",
+      "side": 1,
+      "message": "There\u0027s a possibility that we don\u0027t need this. We\u0027re deprecating pull-mode LCE support in OC.",
+      "range": {
+        "startLine": 38,
+        "startChar": 9,
+        "endLine": 38,
+        "endChar": 20
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a4404ed_7b93cbc2",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-11-29T00:29:57Z",
+      "side": 1,
+      "message": "Why is this not a single callback with an errorCode \u003d\u003d 0 -\u003e success, and a Response object? Both are OK, but I\u0027m wondering what drove the decision... is it consistent with other interfaces we\u0027ve done recently?",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 45
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84487459_35f94798",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-11-29T00:29:57Z",
+      "side": 1,
+      "message": "It looks like we\u0027re attempting to avoid having multiple callback objects... but this interface doesn\u0027t really speak tidily as to how it should be used. For instance, when does a callback become unregistered (and thus eligible for garbage collection)? Can the callee hold multiple callback objects?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 67
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
