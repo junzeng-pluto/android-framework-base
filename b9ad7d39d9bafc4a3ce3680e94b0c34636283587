@@ -233,6 +233,30 @@
       "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b3a45aff_84a090af",
+        "filename": "telephony/java/android/telephony/data/IDataServiceCallback.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-11-29T01:56:29Z",
+      "side": 1,
+      "message": "I think one of the things that Brad has done is to not have vendor code implement AIDLs directly. Vendors shouldn\u0027t care about the AIDLs if their code is extending base classes instead. The AIDL becomes an implementation detail... when do you think you\u0027ll have the base classes ready to see?",
+      "parentUuid": "36e569fb_cd82a7f1",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 67
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
