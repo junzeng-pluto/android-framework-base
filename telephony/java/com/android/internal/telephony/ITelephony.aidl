@@ -386,10 +386,8 @@ interface ITelephony {
     String getNetworkCountryIsoForPhone(int phoneId);
 
     /**
-     * Returns the neighboring cell information of the device.
+     * Returns the call state.
      */
-    List<NeighboringCellInfo> getNeighboringCellInfo(String callingPkg);
-
      int getCallState();
 
     /**
