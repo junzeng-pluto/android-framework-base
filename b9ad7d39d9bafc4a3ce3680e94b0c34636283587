@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "06b37a28_4a936b06",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1062130
+      },
+      "writtenOn": "2017-12-09T00:16:18Z",
+      "side": 1,
+      "message": "how does a vendor service identify the call that needs to be torn down, should this have cid/callId?",
+      "range": {
+        "startLine": 32,
+        "startChar": 52,
+        "endLine": 32,
+        "endChar": 60
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "51c5987b_3c6caea9",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
