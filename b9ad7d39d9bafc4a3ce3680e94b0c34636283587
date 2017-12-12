@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "8e2e3c76_2bafa7b9",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1258594
+      },
+      "writtenOn": "2017-12-12T21:32:19Z",
+      "side": 1,
+      "message": "Don\u0027t we need a serial id as the slotid is linked with the rild instance",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 33
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dffbd525_05270878",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
