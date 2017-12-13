@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "73cb8750_5146a7a8",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-13T18:40:31Z",
+      "side": 1,
+      "message": "We actually thought about to have multiple services for each slot but then it needs to define every service in the manifest.\n\nOr are you suggesting one service with multiple bindings?",
+      "parentUuid": "893b3f06_d6154a14",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 33
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dffbd525_05270878",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
