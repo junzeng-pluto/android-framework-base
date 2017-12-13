@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2b2e52ff_30d853b1",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-13T08:53:45Z",
+      "side": 1,
+      "message": "I prefer not using serial number in the interface. Each request has its individual callback. If you like to use serial number, you can use it in your data service.",
+      "parentUuid": "8e2e3c76_2bafa7b9",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 33
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dffbd525_05270878",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
