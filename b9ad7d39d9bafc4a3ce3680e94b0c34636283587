@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "5ac364e0_f04f38e0",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1153293
+      },
+      "writtenOn": "2017-12-13T21:04:01Z",
+      "side": 1,
+      "message": "+1 for removing slot_id here, and use 1:1 mapping with phone/rild instance per slot, as Nathan mentions earlier.",
+      "parentUuid": "bd9447f3_bd571108",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 33
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dffbd525_05270878",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
