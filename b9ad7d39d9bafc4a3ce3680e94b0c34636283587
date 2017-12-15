@@ -145,6 +145,30 @@
     },
     {
       "key": {
+        "uuid": "b7b5156c_52a9f9d1",
+        "filename": "telephony/java/android/telephony/data/IDataService.aidl",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-15T02:32:51Z",
+      "side": 1,
+      "message": "Okay. Since we can\u0027t have single service class but multiple service instances, I created a new DataServiceImpl class for vendors to implement.\n\nVendor should extends DataServiceBase and implement the abstract method createDataService (which takes slot id as the parameter) that creates instance of vendor\u0027s extended xxxDataServiceImpl, which has all vendor\u0027s implementation.\n\nTelephony will bind the service with the intent that has slot id extra. Each caller will get its own slot specific binder. By doing this we can remove slot id from most of the APIs.",
+      "parentUuid": "5ac364e0_f04f38e0",
+      "range": {
+        "startLine": 28,
+        "startChar": 27,
+        "endLine": 28,
+        "endChar": 33
+      },
+      "revId": "b9ad7d39d9bafc4a3ce3680e94b0c34636283587",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dffbd525_05270878",
         "filename": "telephony/java/android/telephony/data/IDataService.aidl",
         "patchSetId": 1
