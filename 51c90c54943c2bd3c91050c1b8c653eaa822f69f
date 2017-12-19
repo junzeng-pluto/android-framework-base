@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b342f4e_dcf40990",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-19T18:27:37Z",
+      "side": 1,
+      "message": "If these are just used locally and don\u0027t need to parcel across the process boundary (which is looks like they are), could we define some little inner-classes that just pass parameters back and forth? Bundles are kinda slow and awkward. (all the keys and everything).",
+      "range": {
+        "startLine": 529,
+        "startChar": 0,
+        "endLine": 537,
+        "endChar": 79
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
