@@ -22,6 +22,52 @@
       "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4bcf2e1f_4473fc8d",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-19T18:44:05Z",
+      "side": 1,
+      "message": "Do we want to support a broader swath of error codes here? I think something like E_UNSUPPORTED, E_BUSY, E_INVALIDARG, and E_ILLEGALSTATE are obvious additions.",
+      "range": {
+        "startLine": 35,
+        "startChar": 4,
+        "endLine": 36,
+        "endChar": 47
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cfbe3294_3a754470",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2017-12-19T18:44:05Z",
+      "side": 1,
+      "message": "suggest to use the compile-time enum annotations (@IntDef)",
+      "range": {
+        "startLine": 36,
+        "startChar": 28,
+        "endLine": 36,
+        "endChar": 40
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
