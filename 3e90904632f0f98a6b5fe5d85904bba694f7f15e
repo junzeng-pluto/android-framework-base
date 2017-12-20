@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97f6d467_c89ca596",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-20T03:31:42Z",
+      "side": 1,
+      "message": "We usually do not declare classes abstract for backwards compatibility reasons with older versions of this class. For example, if you were to add a new method in a new release to support a new use case, all older implementations of this class will need to implement this new method, which will mean that all vendors will need to provide a base implementation to get the code to compile.\n\nIn order to better support backwards compatibility, IMS has a *ImplBase convention, where we implement a \"Stub\" implementation of all methods (that return error codes or unsupported exception). Then, when we add new methods, older version still work. This is especially important if these methods will be @SystemApi eventually.",
+      "range": {
+        "startLine": 89,
+        "startChar": 26,
+        "endLine": 89,
+        "endChar": 41
+      },
+      "revId": "3e90904632f0f98a6b5fe5d85904bba694f7f15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "003c234b_51dbd91d",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2017-12-20T03:31:42Z",
+      "side": 1,
+      "message": "The DataServiceCallback should take the IDataServiceCallback in as a constructor parameter and wrap it in a WeakReference (instead of using setupDataCallRequest.mCallback) in order to prevent memory leaks from occurring on the client process from the DataServiceImpl class potentially accidentally holding a reference to the callback.\n\n(same for the other exposedCallbacks)",
+      "range": {
+        "startLine": 323,
+        "startChar": 42,
+        "endLine": 323,
+        "endChar": 61
+      },
+      "revId": "3e90904632f0f98a6b5fe5d85904bba694f7f15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
