@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "7df83bf9_68bef473",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-20T01:22:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b342f4e_dcf40990",
+      "range": {
+        "startLine": 529,
+        "startChar": 0,
+        "endLine": 537,
+        "endChar": 79
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4bcf2e1f_4473fc8d",
         "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
         "patchSetId": 5
@@ -64,6 +88,54 @@
         "startChar": 28,
         "endLine": 36,
         "endChar": 40
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6764686d_e1037c9d",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-20T01:22:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cfbe3294_3a754470",
+      "range": {
+        "startLine": 36,
+        "startChar": 28,
+        "endLine": 36,
+        "endChar": 40
+      },
+      "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9403117c_02a976c0",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-20T01:22:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bcf2e1f_4473fc8d",
+      "range": {
+        "startLine": 35,
+        "startChar": 4,
+        "endLine": 36,
+        "endChar": 47
       },
       "revId": "51c90c54943c2bd3c91050c1b8c653eaa822f69f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
