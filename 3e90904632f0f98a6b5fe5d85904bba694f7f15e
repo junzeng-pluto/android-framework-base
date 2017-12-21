@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5882d32f_8945b731",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-21T00:25:00Z",
+      "side": 1,
+      "message": "I think we can just remove \u0027abstract\u0027",
+      "parentUuid": "97f6d467_c89ca596",
+      "range": {
+        "startLine": 89,
+        "startChar": 26,
+        "endLine": 89,
+        "endChar": 41
+      },
+      "revId": "3e90904632f0f98a6b5fe5d85904bba694f7f15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "003c234b_51dbd91d",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 6
@@ -36,6 +60,30 @@
       "writtenOn": "2017-12-20T03:31:42Z",
       "side": 1,
       "message": "The DataServiceCallback should take the IDataServiceCallback in as a constructor parameter and wrap it in a WeakReference (instead of using setupDataCallRequest.mCallback) in order to prevent memory leaks from occurring on the client process from the DataServiceImpl class potentially accidentally holding a reference to the callback.\n\n(same for the other exposedCallbacks)",
+      "range": {
+        "startLine": 323,
+        "startChar": 42,
+        "endLine": 323,
+        "endChar": 61
+      },
+      "revId": "3e90904632f0f98a6b5fe5d85904bba694f7f15e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39733279_9ac7cb61",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2017-12-21T00:25:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "003c234b_51dbd91d",
       "range": {
         "startLine": 323,
         "startChar": 42,
