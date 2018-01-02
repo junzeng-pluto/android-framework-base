@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5cdd05c3_1dc64648",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-02T19:29:08Z",
+      "side": 1,
+      "message": "nit: I think this would look cleaner if the fields were made public final and we dropped the \"m\" prefix to \"accessNetwork\". Package private should be used sparingly.",
+      "range": {
+        "startLine": 223,
+        "startChar": 8,
+        "endLine": 223,
+        "endChar": 33
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "427858b5_f8dd3c51",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-02T19:29:08Z",
+      "side": 1,
+      "message": "I am concerned that this will need to be an integer at some point rather than a boolean, that indicates the NSAPI (the context ID) of the request. I spent about 15 minutes looking in to it and didn\u0027t find everything I needed, but the ID I\u0027m thinking about would be used in an RAU/TAU and be a value between 0 and 15. See 24.008 section 10.5.7.1 and check out the RAU procedure in Iu mode or the equivalent EPS Bearer ID in 24.301 section 9.9.2.1",
+      "range": {
+        "startLine": 227,
+        "startChar": 14,
+        "endLine": 227,
+        "endChar": 21
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c67d2bb3_317730fe",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-02T19:29:08Z",
+      "side": 1,
+      "message": "while it\u0027s unlikely, I believe this can still result in a NPE because the object can be garbage collected between the two mCallback.get() calls.",
+      "range": {
+        "startLine": 77,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 74
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
