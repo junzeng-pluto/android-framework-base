@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "ea7dd0bd_6c279b54",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-03T00:10:41Z",
+      "side": 1,
+      "message": "In the design doc, there are some constant definitions like:\n\n// AccessNetwork \npublic static int CDMA2000 \t\u003d 1,\npublic static int EUTRAN\t\u003d 2,\npublic static int GERAN\t\t\u003d 4,\npublic static int UTRAN\t\t\u003d 8,\npublic static int IWLAN\t\t\u003d 16,\n\nShould we add now or at later time here or somewhere else?",
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5cdd05c3_1dc64648",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 8
