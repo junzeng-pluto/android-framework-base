@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ace68971_b1b61dda",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-03T01:12:17Z",
+      "side": 1,
+      "message": "Good point. We later on found that we can put them in RadioNetworkConstants.java. Might need to rename RadioAccessNetworks to AccessNetworks.",
+      "parentUuid": "ea7dd0bd_6c279b54",
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5cdd05c3_1dc64648",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 8
@@ -30,6 +48,30 @@
       "writtenOn": "2018-01-02T19:29:08Z",
       "side": 1,
       "message": "nit: I think this would look cleaner if the fields were made public final and we dropped the \"m\" prefix to \"accessNetwork\". Package private should be used sparingly.",
+      "range": {
+        "startLine": 223,
+        "startChar": 8,
+        "endLine": 223,
+        "endChar": 33
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "750a7f1a_58f9040a",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-03T01:12:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5cdd05c3_1dc64648",
       "range": {
         "startLine": 223,
         "startChar": 8,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "35fba61b_b8ffca49",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-03T01:12:17Z",
+      "side": 1,
+      "message": "Niraj, could you please comment on that? If that\u0027s the case, should the modem expose this ID to the framework?",
+      "parentUuid": "427858b5_f8dd3c51",
+      "range": {
+        "startLine": 227,
+        "startChar": 14,
+        "endLine": 227,
+        "endChar": 21
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c67d2bb3_317730fe",
         "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
         "patchSetId": 8
@@ -76,6 +142,30 @@
       "writtenOn": "2018-01-02T19:29:08Z",
       "side": 1,
       "message": "while it\u0027s unlikely, I believe this can still result in a NPE because the object can be garbage collected between the two mCallback.get() calls.",
+      "range": {
+        "startLine": 77,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 74
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "197428ad_5d53fdab",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-03T01:12:17Z",
+      "side": 1,
+      "message": "unlikely to happen. Not a good practice but the simplest way is to catch all exceptions.",
+      "parentUuid": "c67d2bb3_317730fe",
       "range": {
         "startLine": 77,
         "startChar": 0,
