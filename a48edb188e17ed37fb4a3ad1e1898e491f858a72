@@ -179,6 +179,30 @@
     },
     {
       "key": {
+        "uuid": "cfe2dcf7_dc5764bf",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-04T23:00:50Z",
+      "side": 1,
+      "message": "@Niraj, the expectation going forward is that the IP Manager will own the addresses... For the PCSCF address, there will be no mix-and-match of modem IMS and vendor IMS, so the same IMS client that gets the address initially will still have it, no?\n\nFor DNS and IP addresses, they won\u0027t change (otherwise it\u0027s not a handover), thus I don\u0027t think the modem needs them in cases where it doesn\u0027t already have them.\n\nMaybe it\u0027s worth having a call with lorenzo@ and jackyu@ to sort out the IP addresses and make sure we\u0027re all on the same page. @Jack, can you set something up?",
+      "parentUuid": "59c24724_00b59f37",
+      "range": {
+        "startLine": 227,
+        "startChar": 14,
+        "endLine": 227,
+        "endChar": 21
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c67d2bb3_317730fe",
         "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
         "patchSetId": 8
