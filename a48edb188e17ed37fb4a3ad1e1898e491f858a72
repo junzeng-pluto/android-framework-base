@@ -131,6 +131,30 @@
     },
     {
       "key": {
+        "uuid": "a90af721_de00b81d",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1062130
+      },
+      "writtenOn": "2018-01-04T20:20:36Z",
+      "side": 1,
+      "message": "I think just boolean won\u0027t be sufficient. To get handover working, we need a few more parameters such as IP address, DNS addresses, PCSCF address,... perhaps more, from an ongoing call if the type is a handover.",
+      "parentUuid": "35fba61b_b8ffca49",
+      "range": {
+        "startLine": 227,
+        "startChar": 14,
+        "endLine": 227,
+        "endChar": 21
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c67d2bb3_317730fe",
         "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
         "patchSetId": 8
