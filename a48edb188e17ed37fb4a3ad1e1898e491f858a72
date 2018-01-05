@@ -247,6 +247,30 @@
       "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50bb3007_7e44aa12",
+        "filename": "telephony/java/android/telephony/data/DataServiceCallback.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-05T18:58:04Z",
+      "side": 1,
+      "message": "Can you hold a strong reference during the operation by doing:\n\nIDataserviceCallback fooBack \u003d mCallback.get();\nif (fooBack !\u003d null) {\n   // do the needful\n}\n\nThen you wouldn\u0027t have to catch all exceptions, which is not a preferable thing to do.",
+      "parentUuid": "197428ad_5d53fdab",
+      "range": {
+        "startLine": 77,
+        "startChar": 0,
+        "endLine": 79,
+        "endChar": 74
+      },
+      "revId": "a48edb188e17ed37fb4a3ad1e1898e491f858a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
