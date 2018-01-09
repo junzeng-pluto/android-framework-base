@@ -16,6 +16,24 @@
       "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f4c95bf_ea78d8fd",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-09T01:12:58Z",
+      "side": 1,
+      "message": "Right. But it\u0027s actually create an instance of DataServiceImpl. May need to rename to eliminate confusion.",
+      "parentUuid": "1221b457_4560ed3b",
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
