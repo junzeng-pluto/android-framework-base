@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1221b457_4560ed3b",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1170206
+      },
+      "writtenOn": "2018-01-09T01:08:54Z",
+      "side": 1,
+      "message": "If service of the slotId already exists, should we still create it?",
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
