@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "546e3d14_eb439385",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0cd78022_ff18d4de",
+      "range": {
+        "startLine": 52,
+        "startChar": 22,
+        "endLine": 52,
+        "endChar": 37
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da30d85c_a541629e",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "Extras keys should be fully qualified, such as\nandroid.telephony.data.extra.SLOT_ID",
+      "range": {
+        "startLine": 55,
+        "startChar": 61,
+        "endLine": 55,
+        "endChar": 69
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2cfb098f_c2901c4d",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da30d85c_a541629e",
       "range": {
         "startLine": 55,
         "startChar": 61,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a1fff9d2_0695debb",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4c19314_bf5d44f5",
+      "range": {
+        "startLine": 98,
+        "startChar": 8,
+        "endLine": 100,
+        "endChar": 9
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "588ac3a0_dbd4a212",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -82,6 +154,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "Should be public.",
+      "range": {
+        "startLine": 116,
+        "startChar": 8,
+        "endLine": 116,
+        "endChar": 36
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63f451f7_4fe17cf3",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "588ac3a0_dbd4a212",
       "range": {
         "startLine": 116,
         "startChar": 8,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "0fa261f9_cf923073",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1fe48d17_4eec9f2b",
+      "range": {
+        "startLine": 134,
+        "startChar": 8,
+        "endLine": 134,
+        "endChar": 17
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9b924daf_2a4e8d73",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -128,6 +248,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "WRong callback?",
+      "range": {
+        "startLine": 138,
+        "startChar": 21,
+        "endLine": 138,
+        "endChar": 50
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1634b98_c9aa1230",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b924daf_2a4e8d73",
       "range": {
         "startLine": 138,
         "startChar": 21,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "c77e84c0_d2a05218",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b46e8f3b_64c8400d",
+      "range": {
+        "startLine": 148,
+        "startChar": 8,
+        "endLine": 148,
+        "endChar": 17
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "47e68b57_9c58afd0",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -174,6 +342,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "It isn\u0027t immediately clear what this method does from the docs.\nMy understanding is the following; is it correct?\nCalled by the system to set the data profile for the data service provider based on the current carrier.",
+      "range": {
+        "startLine": 155,
+        "startChar": 11,
+        "endLine": 155,
+        "endChar": 68
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fae85d7a_b810d0ba",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 155,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "that\u0027s correct.",
+      "parentUuid": "47e68b57_9c58afd0",
       "range": {
         "startLine": 155,
         "startChar": 11,
@@ -255,6 +447,30 @@
     },
     {
       "key": {
+        "uuid": "d31891b9_5a6686bf",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "I understand your point but maybe it\u0027s better to be consistent with the HIDL version https://cs.corp.google.com/android/hardware/interfaces/radio/1.0/IRadio.hal?q\u003diradio.hal\u0026dr\u0026l\u003d730 ?",
+      "parentUuid": "06c8b66c_773e2965",
+      "range": {
+        "startLine": 172,
+        "startChar": 8,
+        "endLine": 172,
+        "endChar": 17
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bfdb4c1f_9e661c44",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -266,6 +482,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "the system that the?",
+      "range": {
+        "startLine": 190,
+        "startChar": 18,
+        "endLine": 190,
+        "endChar": 21
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "040575db_058368d5",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfdb4c1f_9e661c44",
       "range": {
         "startLine": 190,
         "startChar": 18,
@@ -301,6 +541,30 @@
     },
     {
       "key": {
+        "uuid": "3f0c1d0f_5b6b3184",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dcbbeb18_d47df95f",
+      "range": {
+        "startLine": 195,
+        "startChar": 8,
+        "endLine": 195,
+        "endChar": 17
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "445e9dcb_b18d8d9b",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -312,6 +576,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "Don\u0027t expose logging methods in the API.  If the implementer wishes to log, they should use standard android logging.",
+      "range": {
+        "startLine": 213,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 9
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d76034a5_71a91d31",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "445e9dcb_b18d8d9b",
       "range": {
         "startLine": 213,
         "startChar": 8,
@@ -359,6 +647,24 @@
     },
     {
       "key": {
+        "uuid": "9aafc122_19bdca46",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6f4c95bf_ea78d8fd",
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "af1e5dd7_74590da4",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -382,6 +688,30 @@
     },
     {
       "key": {
+        "uuid": "2be35ef0_0ff6e347",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af1e5dd7_74590da4",
+      "range": {
+        "startLine": 375,
+        "startChar": 4,
+        "endLine": 375,
+        "endChar": 43
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ee8a4e2_1b00ee8c",
         "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
         "patchSetId": 10
@@ -393,6 +723,30 @@
       "writtenOn": "2018-01-09T23:30:19Z",
       "side": 1,
       "message": "Should be public if the DataService implementer will implement this method.\n\nYou should also make the docs more clear as to when this will be invoked and by whom:\nE.g.\nOverride this method in your {@link DataService} implementation to facilitate the creation of {@link DataServiceProvider} instances.\nThe system will call this method on your service, once for each slotId active in the device.",
+      "range": {
+        "startLine": 385,
+        "startChar": 4,
+        "endLine": 391,
+        "endChar": 69
+      },
+      "revId": "6b847866b57c145ef636246e1db6d500ccb7c0d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6610de96_d0cef529",
+        "filename": "telephony/java/android/telephony/data/DataServiceBase.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-11T00:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ee8a4e2_1b00ee8c",
       "range": {
         "startLine": 385,
         "startChar": 4,
