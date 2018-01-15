@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "015aa938_2eb1c489",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "nit tab",
+      "range": {
+        "startLine": 53,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 6
+      },
+      "revId": "952f33b0f0ac843b95de0137b4921c458d419a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7acc4e77_a434a037",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "nit: this is a strange place for TAG.",
+      "range": {
+        "startLine": 54,
+        "startChar": 32,
+        "endLine": 54,
+        "endChar": 35
+      },
+      "revId": "952f33b0f0ac843b95de0137b4921c458d419a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79d2392d_d82f4726",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "nit line length",
+      "range": {
+        "startLine": 127,
+        "startChar": 99,
+        "endLine": 127,
+        "endChar": 102
+      },
+      "revId": "952f33b0f0ac843b95de0137b4921c458d419a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5660a741_9203f249",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "nit: tab",
+      "revId": "aa358d267b86facd9bb3594a2e93ca84dfbdb3b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7ac30571_fa67cc04",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "nit spacing. I believe an indent is normal, but not aligning to the line above.",
+      "range": {
+        "startLine": 108,
+        "startChar": 10,
+        "endLine": 108,
+        "endChar": 36
+      },
+      "revId": "aa358d267b86facd9bb3594a2e93ca84dfbdb3b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b06ee1de_5f6d3d27",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2018-01-15T18:58:49Z",
+      "side": 1,
+      "message": "does this get some indent?",
+      "range": {
+        "startLine": 130,
+        "startChar": 11,
+        "endLine": 130,
+        "endChar": 15
+      },
+      "revId": "aa358d267b86facd9bb3594a2e93ca84dfbdb3b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
