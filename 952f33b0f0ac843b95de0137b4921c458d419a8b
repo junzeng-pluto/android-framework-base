@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4ed247e4_a3eaf9c0",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-17T17:48:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "015aa938_2eb1c489",
+      "range": {
+        "startLine": 53,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 6
+      },
+      "revId": "952f33b0f0ac843b95de0137b4921c458d419a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7acc4e77_a434a037",
         "filename": "telephony/java/android/telephony/data/DataService.java",
         "patchSetId": 11
@@ -36,6 +60,30 @@
       "writtenOn": "2018-01-15T18:58:49Z",
       "side": 1,
       "message": "nit: this is a strange place for TAG.",
+      "range": {
+        "startLine": 54,
+        "startChar": 32,
+        "endLine": 54,
+        "endChar": 35
+      },
+      "revId": "952f33b0f0ac843b95de0137b4921c458d419a8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "12b9c2e6_daec0256",
+        "filename": "telephony/java/android/telephony/data/DataService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2018-01-17T17:48:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7acc4e77_a434a037",
       "range": {
         "startLine": 54,
         "startChar": 32,
