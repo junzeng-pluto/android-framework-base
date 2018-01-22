@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "980af150_d61c9c18",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-01-22T12:43:08Z",
+      "side": 1,
+      "message": "2018",
+      "parentUuid": "9dab3c94_665424a3",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6c82c82a_1d9bf3ac",
         "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
         "patchSetId": 5
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "97aef2fd_332621d1",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-01-22T12:43:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6c82c82a_1d9bf3ac",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 49
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6916cf7e_07fb5bde",
         "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
         "patchSetId": 5
@@ -68,6 +116,30 @@
       "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "21ae76d3_50b1bfac",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2018-01-22T12:43:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6916cf7e_07fb5bde",
+      "range": {
+        "startLine": 30,
+        "startChar": 11,
+        "endLine": 30,
+        "endChar": 20
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
