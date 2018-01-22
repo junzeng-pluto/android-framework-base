@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9dab3c94_665424a3",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-01-22T11:39:14Z",
+      "side": 1,
+      "message": "2017",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c82c82a_1d9bf3ac",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-01-22T11:39:14Z",
+      "side": 1,
+      "message": "I think some of these are already in frameworks/base/services/net/java/android/net/util/NetworkConstants.java . I think that\u0027s a better place than here - at the moment, this file seems to contain internal constants for the connectivity stack, as opposed to protocol constants.",
+      "range": {
+        "startLine": 24,
+        "startChar": 0,
+        "endLine": 28,
+        "endChar": 49
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6916cf7e_07fb5bde",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-01-22T11:39:14Z",
+      "side": 1,
+      "message": "constants",
+      "range": {
+        "startLine": 30,
+        "startChar": 11,
+        "endLine": 30,
+        "endChar": 20
+      },
+      "revId": "544315b129ace63e909ac226e0caaf01cdd8f7c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
