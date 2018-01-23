@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b5c7fbc9_48e93910",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-01-23T07:10:40Z",
+      "side": 1,
+      "message": "8",
+      "range": {
+        "startLine": 2,
+        "startChar": 20,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "a3b83dd699da8f30195008f1c0eb7d47bb9ef9d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98eae26d_c8ec39aa",
+        "filename": "services/core/java/com/android/server/connectivity/ConnectivityConstants.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-01-23T07:10:40Z",
+      "side": 1,
+      "message": "Maybe a comment about why @hide isn\u0027t necessary?",
+      "range": {
+        "startLine": 20,
+        "startChar": 63,
+        "endLine": 20,
+        "endChar": 64
+      },
+      "revId": "a3b83dd699da8f30195008f1c0eb7d47bb9ef9d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db64259b_d5c6caac",
+        "filename": "services/core/java/com/android/server/connectivity/KeepalivePacketData.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-01-23T07:10:40Z",
+      "side": 1,
+      "message": "\"import static\" is A-ok with me too, especially if it aids line-length.",
+      "range": {
+        "startLine": 113,
+        "startChar": 53,
+        "endLine": 113,
+        "endChar": 54
+      },
+      "revId": "a3b83dd699da8f30195008f1c0eb7d47bb9ef9d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5883449c_3800d6ff",
+        "filename": "services/core/java/com/android/server/connectivity/KeepalivePacketData.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1000451
+      },
+      "writtenOn": "2018-01-23T07:10:40Z",
+      "side": 1,
+      "message": "ditto here",
+      "range": {
+        "startLine": 133,
+        "startChar": 54,
+        "endLine": 133,
+        "endChar": 55
+      },
+      "revId": "a3b83dd699da8f30195008f1c0eb7d47bb9ef9d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
