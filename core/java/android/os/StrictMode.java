@@ -1387,8 +1387,8 @@ public final class StrictMode {
             startHandlingViolationException(e);
         }
 
-        // Not part of BlockGuard.Policy; just part of StrictMode:
-        void onCustomSlowCall(String name) {
+        // Part of BlockGuard.Policy interface:
+        public void onCustomSlowCall(String name) {
             if ((mPolicyMask & DETECT_CUSTOM) == 0) {
                 return;
             }
