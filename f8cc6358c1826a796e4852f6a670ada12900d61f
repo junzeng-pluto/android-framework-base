@@ -22,6 +22,30 @@
       "revId": "f8cc6358c1826a796e4852f6a670ada12900d61f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "21f38c5d_045c89b9",
+        "filename": "services/core/java/com/android/server/BatteryService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1004277
+      },
+      "writtenOn": "2018-03-02T02:06:33Z",
+      "side": 1,
+      "message": "If anybody has an opinion on this please do chime in.",
+      "parentUuid": "7995777d_45b5b6d7",
+      "range": {
+        "startLine": 239,
+        "startChar": 15,
+        "endLine": 239,
+        "endChar": 41
+      },
+      "revId": "f8cc6358c1826a796e4852f6a670ada12900d61f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
