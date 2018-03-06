@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a0c26dae_d1d99545",
+        "filename": "services/core/java/com/android/server/accounts/TokenCache.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-03-06T11:23:08Z",
+      "side": 1,
+      "message": "FWIW, could probably be moved to after line 140 (this code is not thread safe either way, and that would make it more efficient), but also kind of not this CL\u0027s job :)",
+      "range": {
+        "startLine": 143,
+        "startChar": 0,
+        "endLine": 144,
+        "endChar": 0
+      },
+      "revId": "cbac1e489aab0fba0f71e4123ef8cf3491a29019",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
