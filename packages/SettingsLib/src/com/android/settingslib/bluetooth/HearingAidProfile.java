@@ -136,8 +136,7 @@ public class HearingAidProfile implements LocalBluetoothProfile {
 
     public boolean setActiveDevice(BluetoothDevice device) {
         if (mService == null) return false;
-        mService.setActiveDevice(device);
-        return true;
+        return mService.setActiveDevice(device);
     }
 
     public boolean isActiveDevice(BluetoothDevice device) {
