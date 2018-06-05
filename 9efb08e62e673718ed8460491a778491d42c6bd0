@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "824a561f_d05bb286",
+        "filename": "core/java/android/util/StatsLog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2018-06-05T05:27:47Z",
+      "side": 1,
+      "message": "Out of curiosity, why do you need this? It doesn\u0027t seem to be used in this CL. FWIW, \"This is needed because the original CL that I cherry-picked from internal had this line and I wanted to make sure the change was as similar as possible\" would be an acceptable answer from my point of view.",
+      "range": {
+        "startLine": 49,
+        "startChar": 4,
+        "endLine": 49,
+        "endChar": 78
+      },
+      "revId": "9efb08e62e673718ed8460491a778491d42c6bd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
