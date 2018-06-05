@@ -22,6 +22,30 @@
       "revId": "9efb08e62e673718ed8460491a778491d42c6bd0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a68b483e_121caccf",
+        "filename": "core/java/android/util/StatsLog.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1165283
+      },
+      "writtenOn": "2018-06-05T17:05:36Z",
+      "side": 1,
+      "message": "Good catch. It is supposed to say write_non_chained.",
+      "parentUuid": "824a561f_d05bb286",
+      "range": {
+        "startLine": 49,
+        "startChar": 4,
+        "endLine": 49,
+        "endChar": 78
+      },
+      "revId": "9efb08e62e673718ed8460491a778491d42c6bd0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
