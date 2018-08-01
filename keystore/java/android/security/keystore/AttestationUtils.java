@@ -29,6 +29,7 @@ import android.security.keymaster.KeymasterArguments;
 import android.security.keymaster.KeymasterCertificateChain;
 import android.security.keymaster.KeymasterDefs;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 import android.util.ArraySet;
 
 import java.io.ByteArrayInputStream;
@@ -148,7 +149,7 @@ public abstract class AttestationUtils {
                     break;
                 case ID_TYPE_IMEI: {
                     final String imei = telephonyService.getImei(0);
-                    if (imei == null) {
+                    if (TextUtils.isEmpty(imei)) {
                         throw new DeviceIdAttestationException("Unable to retrieve IMEI");
                     }
                     attestArgs.addBytes(KeymasterDefs.KM_TAG_ATTESTATION_ID_IMEI,
@@ -157,7 +158,7 @@ public abstract class AttestationUtils {
                 }
                 case ID_TYPE_MEID: {
                     final String meid = telephonyService.getMeid(0);
-                    if (meid == null) {
+                    if (TextUtils.isEmpty(meid)) {
                         throw new DeviceIdAttestationException("Unable to retrieve MEID");
                     }
                     attestArgs.addBytes(KeymasterDefs.KM_TAG_ATTESTATION_ID_MEID,
