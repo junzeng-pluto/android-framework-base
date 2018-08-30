@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "973cc288_0514948f",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2018-08-30T00:11:22Z",
+      "side": 1,
+      "message": "proper comment about input parameters?\nadd reference to \"SIM_NOT_INSERTED\"",
+      "range": {
+        "startLine": 1154,
+        "startChar": 8,
+        "endLine": 1154,
+        "endChar": 19
+      },
+      "revId": "1c2a1f9b846f82ba7bb80a80cb8633a4e0880418",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
