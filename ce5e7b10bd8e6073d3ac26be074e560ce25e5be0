@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "41cadb37_e114c7f2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2018-08-30T23:46:13Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 11,
+        "startChar": 2,
+        "endLine": 11,
+        "endChar": 32
+      },
+      "revId": "ce5e7b10bd8e6073d3ac26be074e560ce25e5be0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e30aa444_6c009285",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 5

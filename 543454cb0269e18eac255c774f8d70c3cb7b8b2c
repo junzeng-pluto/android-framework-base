@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "2a15845b_f7e9631b",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2018-08-30T23:46:13Z",
+      "side": 1,
+      "message": "can you explain the difference between these two cases?",
+      "parentUuid": "fce769b2_baaab5a4",
+      "range": {
+        "startLine": 1155,
+        "startChar": 22,
+        "endLine": 1155,
+        "endChar": 38
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3008d3d6_1e2e84fc",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 3
