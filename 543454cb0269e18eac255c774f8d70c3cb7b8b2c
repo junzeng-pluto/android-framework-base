@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "bea7d91b_24108078",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-08-30T21:33:39Z",
+      "side": 1,
+      "message": "I think we should drop this value and just return INVALID_SIM_SLOT_INDEX, but as we discussed you feel pretty strongly that its useful to callers to differentiate them, so just update the values so they\u0027re not both -1.",
+      "range": {
+        "startLine": 1155,
+        "startChar": 22,
+        "endLine": 1155,
+        "endChar": 38
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3008d3d6_1e2e84fc",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 3
@@ -204,6 +227,30 @@
       "writtenOn": "2018-08-30T21:31:57Z",
       "side": 1,
       "message": "What do you mean by saying \"following the pattern\"? get APIs of different areas are different and the CL is written by not following the pattern.",
+      "parentUuid": "b921f361_44c6ef9b",
+      "range": {
+        "startLine": 1156,
+        "startChar": 45,
+        "endLine": 1156,
+        "endChar": 66
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cd926075_142d0787",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1121198
+      },
+      "writtenOn": "2018-08-30T21:33:39Z",
+      "side": 1,
+      "message": "Keep physical v logical internal, in the future we will work only with physical slots, and for Q we will publish some documentation explaining how to use slot index.",
       "parentUuid": "b921f361_44c6ef9b",
       "range": {
         "startLine": 1156,
