@@ -142,6 +142,30 @@
       "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d1ae5bc_dbc63eb6",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1098053
+      },
+      "writtenOn": "2018-08-30T21:09:19Z",
+      "side": 1,
+      "message": "You can not link a hidden field in the public doc, it would need to be made public as well",
+      "parentUuid": "0099bdb7_84c3ae52",
+      "range": {
+        "startLine": 1156,
+        "startChar": 45,
+        "endLine": 1156,
+        "endChar": 66
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
