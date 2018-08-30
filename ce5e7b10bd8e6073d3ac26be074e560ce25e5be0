@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f134a248_97aa5335",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-08-30T23:38:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e30aa444_6c009285",
+      "range": {
+        "startLine": 136,
+        "startChar": 5,
+        "endLine": 136,
+        "endChar": 30
+      },
+      "revId": "ce5e7b10bd8e6073d3ac26be074e560ce25e5be0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b9897a7_b845e160",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2018-08-30T22:52:08Z",
       "side": 1,
       "message": "Please keep this named subId; it\u0027s consistent with how we refer for subIds as a parameter elsewhere in this class and in TelephonyManager.",
+      "range": {
+        "startLine": 1157,
+        "startChar": 39,
+        "endLine": 1157,
+        "endChar": 53
+      },
+      "revId": "ce5e7b10bd8e6073d3ac26be074e560ce25e5be0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81ef97a4_fe5a4deb",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 1157,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-08-30T23:38:04Z",
+      "side": 1,
+      "message": "The context: b/35766624, prefer to rename it.",
+      "parentUuid": "0b9897a7_b845e160",
       "range": {
         "startLine": 1157,
         "startChar": 39,
