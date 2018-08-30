@@ -94,6 +94,30 @@
       "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2401853b_9d8ce4b2",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-08-30T20:47:24Z",
+      "side": 1,
+      "message": "1) Did not see the improper usage of it, so not sure if we need to expose it now.\n2) The concept of \u0027physical\u0027 and \u0027logical\u0027 seems for internal design and a little bit confusing to put in public documentation. The latest patch set had a better wording on this and I think that is sufficient.",
+      "parentUuid": "e3933d22_0a12d8e0",
+      "range": {
+        "startLine": 1156,
+        "startChar": 45,
+        "endLine": 1156,
+        "endChar": 66
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
