@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "fce769b2_baaab5a4",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1155,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-08-30T22:03:31Z",
+      "side": 1,
+      "message": "Yes I prefer to keep both and let the values different.",
+      "parentUuid": "fa8e7562_d955c848",
+      "range": {
+        "startLine": 1155,
+        "startChar": 22,
+        "endLine": 1155,
+        "endChar": 38
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3008d3d6_1e2e84fc",
         "filename": "telephony/java/android/telephony/SubscriptionManager.java",
         "patchSetId": 3
