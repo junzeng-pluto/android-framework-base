@@ -118,6 +118,30 @@
       "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0099bdb7_84c3ae52",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1121193
+      },
+      "writtenOn": "2018-08-30T20:50:35Z",
+      "side": 1,
+      "message": "can you link a hidden field in the public doc?",
+      "parentUuid": "2401853b_9d8ce4b2",
+      "range": {
+        "startLine": 1156,
+        "startChar": 45,
+        "endLine": 1156,
+        "endChar": 66
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
