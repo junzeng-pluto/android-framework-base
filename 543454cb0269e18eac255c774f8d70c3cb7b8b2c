@@ -190,6 +190,30 @@
       "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b211383_678432d1",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1156,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2018-08-30T21:31:57Z",
+      "side": 1,
+      "message": "What do you mean by saying \"following the pattern\"? get APIs of different areas are different and the CL is written by not following the pattern.",
+      "parentUuid": "b921f361_44c6ef9b",
+      "range": {
+        "startLine": 1156,
+        "startChar": 45,
+        "endLine": 1156,
+        "endChar": 66
+      },
+      "revId": "543454cb0269e18eac255c774f8d70c3cb7b8b2c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
