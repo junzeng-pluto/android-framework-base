@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "69ab720e_f9942d8e",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/MapProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1138679
+      },
+      "writtenOn": "2018-09-05T17:27:32Z",
+      "side": 1,
+      "message": "nit: add extra blank",
+      "range": {
+        "startLine": 62,
+        "startChar": 22,
+        "endLine": 62,
+        "endChar": 23
+      },
+      "revId": "892f8db84d323544d4831fb6bfacb801c67fc615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ea8663a_f3e733b6",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/MapProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1138679
+      },
+      "writtenOn": "2018-09-05T17:27:32Z",
+      "side": 1,
+      "message": "nit: add extra blank",
+      "range": {
+        "startLine": 84,
+        "startChar": 22,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "892f8db84d323544d4831fb6bfacb801c67fc615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
