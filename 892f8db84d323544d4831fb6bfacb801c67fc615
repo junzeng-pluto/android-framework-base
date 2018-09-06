@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bf69d9d2_28b09570",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/MapProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1322510
+      },
+      "writtenOn": "2018-09-06T08:57:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69ab720e_f9942d8e",
+      "range": {
+        "startLine": 62,
+        "startChar": 22,
+        "endLine": 62,
+        "endChar": 23
+      },
+      "revId": "892f8db84d323544d4831fb6bfacb801c67fc615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ea8663a_f3e733b6",
         "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/MapProfile.java",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "892f8db84d323544d4831fb6bfacb801c67fc615",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48320bc9_49668cb0",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/bluetooth/MapProfile.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1322510
+      },
+      "writtenOn": "2018-09-06T08:57:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ea8663a_f3e733b6",
+      "range": {
+        "startLine": 84,
+        "startChar": 22,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "892f8db84d323544d4831fb6bfacb801c67fc615",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
