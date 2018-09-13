@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79a5bb53_3c11b732",
+        "filename": "telephony/java/android/telephony/SubscriptionManager.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 1056478
+      },
+      "writtenOn": "2018-09-13T00:42:38Z",
+      "side": 1,
+      "message": "Javadoc comments get rendered as HTML in the API docs, please change to use an HTML ordered list so this renders properly:\n\u003cOL\u003e\n\u003cLI\u003e {@link #INVALID_SUBSCRIPTION_ID} if the supplied subscriptionId is invalid \u003c/LI\u003e\n\u003cLI\u003e {@link #SIM_NOT_INSERTED} if sim is not inserted \u003c/LI\u003e\n\u003cLI\u003e {@link #INVALID_SIM_SLOT_INDEX} if the supplied subscriptionId doesn\u0027t have an associated slot index \u003c/LI\u003e\n\u003c/OL\u003e",
+      "range": {
+        "startLine": 1266,
+        "startChar": 7,
+        "endLine": 1270,
+        "endChar": 0
+      },
+      "revId": "74afcd0b64cfc49bf380a0b29fbf22c2174f9f10",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
