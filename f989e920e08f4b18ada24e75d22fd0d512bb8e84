@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e466d37c_11f46008",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/BearerData.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1112,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2018-10-11T02:22:15Z",
+      "side": 1,
+      "message": "It looks like there are some unnecessary operations as follows.\nLine #1107\nint wantedBits \u003d (offsetSeptets * 7) + (numFields * 7); \u003d\u003d numFields * 7\nLine #1112\ninStream.skip(offsetBits + paddingBits); \u003d\u003d inStream.skip(offsetSeptets * 7)\n\nI think it can be simplified as follows.\n\n-            offset *\u003d 8;\n-            StringBuffer strBuf \u003d new StringBuffer(numFields);\n             BitwiseInputStream inStream \u003d new BitwiseInputStream(data);\n-            int wantedBits \u003d (offset * 8) + (numFields * 7);\n+            int wantedBits \u003d numFields * 7;\n             if (inStream.available() \u003c wantedBits) {\n                 throw new CodingException(\"insufficient data (wanted \" + wantedBits +\n                                           \" bits, but only have \" + inStream.available() + \")\");\n             }\n-            inStream.skip(offset);\n+            int offsetBits \u003d offset * 8;\n+            int offsetSeptets \u003d (offsetBits + 6) / 7;\n+            numFields -\u003d offsetSeptets;\n+            StringBuffer strBuf \u003d new StringBuffer(numFields);\n+            inStream.skip(offsetSeptets * 7);",
+      "range": {
+        "startLine": 1100,
+        "startChar": 0,
+        "endLine": 1112,
+        "endChar": 52
+      },
+      "revId": "f989e920e08f4b18ada24e75d22fd0d512bb8e84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
