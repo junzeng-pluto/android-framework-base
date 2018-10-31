@@ -18,6 +18,8 @@ package android.net;
 
 import android.app.PendingIntent;
 import android.net.ConnectionInfo;
+import android.net.IIpClientCallbacks;
+import android.net.INetworkMonitorCallback;
 import android.net.LinkProperties;
 import android.net.Network;
 import android.net.NetworkCapabilities;
@@ -27,6 +29,8 @@ import android.net.NetworkQuotaInfo;
 import android.net.NetworkRequest;
 import android.net.NetworkState;
 import android.net.ProxyInfo;
+import android.net.dhcp.DhcpServingParams;
+import android.net.dhcp.IDhcpServerCallbacks;
 import android.os.IBinder;
 import android.os.Messenger;
 import android.os.ParcelFileDescriptor;
@@ -166,6 +170,11 @@ interface IConnectivityManager
     void startCaptivePortalApp(in Network network);
 
     int getMultipathPreference(in Network Network);
+
+    void makeDhcpServer(in String ifName, in DhcpServingParams params, in IDhcpServerCallbacks cb);
+    void makeIpClient(in String ifName, in IIpClientCallbacks cb);
+    void makeNetworkMonitor(in Network network, in NetworkRequest defaultRequest,
+            in INetworkMonitorCallback cb);
 
     int getRestoreDefaultNetworkDelay(int networkType);
 

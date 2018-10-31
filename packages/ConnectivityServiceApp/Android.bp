@@ -14,16 +14,28 @@
 // limitations under the License.
 //
 
-android_app {
-    name: "connectivity-service",
-    platform_apis: true,
-    certificate: "platform",
-    privileged: true,
+java_library {
+    name: "networking-service-core",
     srcs: [
         "src/**/*.java",
     ],
+}
+
+java_library {
+    name: "networking-service-lib",
+    installable: true,
+    static_libs: [
+        "networking-service-core"
+    ],
+}
+
+android_app {
+    name: "networking-service",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    static_libs: [
+        "networking-service-core"
+    ],
     manifest: "AndroidManifest.xml",
-    dex_preopt: {
-        enabled: false,
-    },
 }

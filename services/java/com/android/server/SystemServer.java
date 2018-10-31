@@ -1892,7 +1892,7 @@ public final class SystemServer {
                 reportWtf("Notifying CountryDetectorService running", e);
             }
             traceEnd();
-            traceBeginAndSlog("MakeNetworkTimeUpdateReady");
+            traceBeginAndSlog("MakeConnectivityServiceRunning");
             try {
                 if (networkTimeUpdaterF != null) networkTimeUpdaterF.systemRunning();
             } catch (Throwable e) {

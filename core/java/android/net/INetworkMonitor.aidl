@@ -20,6 +20,7 @@ import android.net.PrivateDnsConfig;
 
 /** @hide */
 oneway interface INetworkMonitor {
+    void start();
     void launchCaptivePortalApp();
     void forceReevaluation(int uid);
     void notifyPrivateDnsChanged(in PrivateDnsConfig config);

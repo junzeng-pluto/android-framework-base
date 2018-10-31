@@ -15,12 +15,17 @@
  */
 package android.net;
 
+import android.net.IIpClientCallbacks;
 import android.net.INetworkMonitorCallback;
 import android.net.Network;
 import android.net.NetworkRequest;
+import android.net.dhcp.DhcpServingParams;
+import android.net.dhcp.IDhcpServerCallbacks;
 
 /** @hide */
 oneway interface IConnectivityAppConnector {
-    void startNetworkMonitor(in Network network, in NetworkRequest defaultRequest,
+    void makeNetworkMonitor(in Network network, in NetworkRequest defaultRequest,
             in INetworkMonitorCallback cb);
+    void makeIpClient(in String ifName, in IIpClientCallbacks callbacks);
+    void makeDhcpServer(in String ifName, in DhcpServingParams params, in IDhcpServerCallbacks cb);
 }

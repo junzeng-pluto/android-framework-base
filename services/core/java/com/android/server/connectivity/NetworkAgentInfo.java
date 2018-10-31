@@ -22,12 +22,7 @@ import static com.android.server.ConnectivityService.EVENT_PROVISIONING_NOTIFICA
 
 import android.annotation.Nullable;
 import android.app.PendingIntent;
-import android.content.ComponentName;
 import android.content.Context;
-import android.content.Intent;
-import android.content.ServiceConnection;
-import android.content.pm.ResolveInfo;
-import android.content.pm.ServiceInfo;
 import android.net.IConnectivityAppConnector;
 import android.net.INetworkMonitor;
 import android.net.INetworkMonitorCallback;
@@ -42,7 +37,6 @@ import android.net.PrivateDnsConfig;
 import android.os.Handler;
 import android.os.IBinder;
 import android.os.INetworkManagementService;
-import android.os.Message;
 import android.os.Messenger;
 import android.os.RemoteException;
 import android.os.SystemClock;
@@ -54,8 +48,6 @@ import com.android.internal.util.WakeupMessage;
 import com.android.server.ConnectivityService;
 
 import java.io.PrintWriter;
-import java.util.ArrayList;
-import java.util.List;
 import java.util.Objects;
 import java.util.SortedSet;
 import java.util.TreeSet;
@@ -214,6 +206,12 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
      */
     public static final int EVENT_NETWORK_LINGER_COMPLETE = 1001;
 
+    /**
+     * Inform ConnectivityService that the NetworkAgentInfo is initialized, after obtaining a
+     * NetworkMonitor in particular.
+     */
+    public static final int EVENT_NETWORK_AGENT_INFO_READY = 1002;
+
     // All linger timers for this network, sorted by expiry time. A linger timer is added whenever
     // a request is moved to a network with a better score, regardless of whether the network is or
     // was lingering or not.
@@ -258,9 +256,7 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
     public Nat464Xlat clatd;
 
     private final NetworkRequest defaultRequest;
-    private IConnectivityAppConnector appConnector;
-    private INetworkMonitor networkMonitor;
-    private final ArrayList<Message> pendingMonitorMessages = new ArrayList<>();
+    public INetworkMonitor networkMonitor;
 
     private static final String TAG = ConnectivityService.class.getSimpleName();
     private static final boolean VDBG = false;
@@ -269,29 +265,15 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
     private final Context mContext;
     private final Handler mHandler;
 
-    private final ServiceConnection mServiceConnection = new ServiceConnection() {
-        @Override
-        public void onServiceConnected(ComponentName name, IBinder service) {
-            appConnector = IConnectivityAppConnector.Stub.asInterface(service);
-            try {
-                appConnector.startNetworkMonitor(network, defaultRequest, mNetworkMonitorCallback);
-            } catch (RemoteException e) {
-                Log.e(TAG, "Error starting NetworkMonitor");
-            }
-        }
-
-        @Override
-        public void onServiceDisconnected(ComponentName name) {
-            appConnector = null;
-            networkMonitor = null;
-        }
-    };
-
     private class NetworkMonitorCallback extends INetworkMonitorCallback.Stub {
         @Override
         public void onNetworkMonitorCreated(IBinder networkMonitor) {
-            mHandler.post(() -> NetworkAgentInfo.this.networkMonitor =
-                            INetworkMonitor.Stub.asInterface(networkMonitor));
+            mHandler.post(() -> {
+                NetworkAgentInfo.this.networkMonitor =
+                        INetworkMonitor.Stub.asInterface(networkMonitor);
+                mHandler.sendMessage(mHandler.obtainMessage(EVENT_NETWORK_AGENT_INFO_READY,
+                        NetworkAgentInfo.this));
+            });
         }
 
         @Override
@@ -339,6 +321,8 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
         networkMisc = misc;
         defaultRequest = defaultReq;
         mNetworkMonitorCallback = new NetworkMonitorCallback();
+
+        mConnService.makeNetworkMonitor(network, defaultRequest, mNetworkMonitorCallback);
     }
 
     public ConnectivityService connService() {
@@ -354,70 +338,11 @@ public class NetworkAgentInfo implements Comparable<NetworkAgentInfo> {
     }
 
     public void startNetworkMonitor() {
-        // final Intent intent = new Intent("com.android.server.connectivity.START_NETWORK_MONITOR");
-        final Intent intent = new Intent(IConnectivityAppConnector.class.getName());
-
-        //*
-        List<ResolveInfo> matches = mContext.getPackageManager().queryIntentServices(intent, 0);
-        if (matches.size() != 1) {
-            Log.e(TAG, "Invalid number of NetworkMonitor matches: " + matches.size());
-            return;
-        }
-
-        final ServiceInfo svcInfo = matches.get(0).serviceInfo;
-        intent.setComponent(new ComponentName(
-                svcInfo.applicationInfo.packageName,
-                svcInfo.name));
-        //*/
-        /*
-        final ComponentName comp = intent.resolveSystemService(mContext.getPackageManager(), 0);
-        intent.setComponent(comp);
-        //*/
-
-        // if (comp == null || !mContext.bindServiceAsUser(intent, mServiceConnection,
-        if (!mContext.bindServiceAsUser(intent, mServiceConnection,
-                Context.BIND_AUTO_CREATE, mHandler, mContext.getUser())) {
-            Log.e(TAG, "Could not bind to NetworkMonitor service with " + intent);
-        }
-    }
-
-    private void sendOrQueueNetworkMonitorMessage(Message message) {
-        if (networkMonitor == null) {
-            pendingMonitorMessages.add(message);
-        } else {
-            sendNetworkMonitorMessage(networkMonitor, message);
-        }
-    }
-
-    private static void sendNetworkMonitorMessage(INetworkMonitor monitor, Message message) {
         try {
-            switch (message.what) {
-                case CMD_LAUNCH_CAPTIVE_PORTAL_APP:
-                    monitor.launchCaptivePortalApp();
-                    break;
-                case CMD_FORCE_REEVALUATION:
-                    monitor.forceReevaluation(message.arg1);
-                    break;
-                case CMD_NOTIFY_PRIVDNS_CHANGED:
-                    monitor.notifyPrivateDnsChanged((PrivateDnsConfig) message.obj);
-                    break;
-            }
+            networkMonitor.start();
         } catch (RemoteException e) {
-            Log.e(TAG, "Error sending NetworkMonitor message: " + message, e);
+            e.rethrowAsRuntimeException();
         }
-    }
-
-    public void launchCaptivePortalApp() {
-        // TODO: is this the right way to create the messages ?
-        sendOrQueueNetworkMonitorMessage(mHandler.obtainMessage(CMD_LAUNCH_CAPTIVE_PORTAL_APP));
-    }
-
-    public void forceNetworkMonitorReevaluation(int uid) {
-        sendOrQueueNetworkMonitorMessage(mHandler.obtainMessage(CMD_FORCE_REEVALUATION, uid));
-    }
-
-    public void notifyPrivateDnsSettingsChanged(PrivateDnsConfig config) {
-        sendOrQueueNetworkMonitorMessage(mHandler.obtainMessage(CMD_FORCE_REEVALUATION, config));
     }
 
     // Functions for manipulating the requests satisfied by this network.

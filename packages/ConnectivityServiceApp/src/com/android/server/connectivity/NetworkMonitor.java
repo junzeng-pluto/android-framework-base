@@ -248,7 +248,6 @@ public class NetworkMonitor extends StateMachine {
     private final URL[] mCaptivePortalFallbackUrls;
     @Nullable
     private final CaptivePortalProbeSpec[] mCaptivePortalFallbackSpecs;
-    private final MonitoringEndedCallback mMonitoringEndedCallback;
 
     private NetworkCapabilities mNetworkCapabilities;
     private LinkProperties mLinkProperties;
@@ -292,19 +291,13 @@ public class NetworkMonitor extends StateMachine {
     private int mEvaluateAttempts = 0;
 
     public NetworkMonitor(Context context, INetworkMonitorCallback cb, Network network,
-            NetworkRequest defaultRequest, MonitoringEndedCallback callback) {
-        this(context, cb, network, defaultRequest, callback, new IpConnectivityLog(),
-                Dependencies.DEFAULT);
-    }
-
-    public interface MonitoringEndedCallback {
-        void onMonitoringEnded();
+            NetworkRequest defaultRequest) {
+        this(context, cb, network, defaultRequest, new IpConnectivityLog(), Dependencies.DEFAULT);
     }
 
     @VisibleForTesting
     protected NetworkMonitor(Context context, INetworkMonitorCallback cb, Network network,
-            NetworkRequest defaultRequest, MonitoringEndedCallback callback,
-            IpConnectivityLog logger, Dependencies deps) {
+            NetworkRequest defaultRequest, IpConnectivityLog logger, Dependencies deps) {
         // Add suffix indicating which NetworkMonitor we're talking about.
         super(TAG + "network_" + network.netId);
 
@@ -322,7 +315,6 @@ public class NetworkMonitor extends StateMachine {
         mWifiManager = (WifiManager) context.getSystemService(Context.WIFI_SERVICE);
         mCm = (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
         mDefaultRequest = defaultRequest;
-        mMonitoringEndedCallback = callback;
 
         addState(mWaitingForNetworkState);
         addState(mDefaultState);
@@ -342,8 +334,6 @@ public class NetworkMonitor extends StateMachine {
         mCaptivePortalFallbackUrls = makeCaptivePortalFallbackUrls();
         mCaptivePortalFallbackSpecs = makeCaptivePortalFallbackProbeSpecs();
         mRandom = deps.getRandom();
-
-        start();
         mCm.registerNetworkCallback(
                 new NetworkRequest.Builder().build(), mNetworkCallback, getHandler());
     }
@@ -417,9 +407,11 @@ public class NetworkMonitor extends StateMachine {
     }
 
     private final NetworkCallback mNetworkCallback = new NetworkCallback() {
+
+
         @Override
         public void onAvailable(Network network, NetworkCapabilities networkCapabilities,
-                LinkProperties linkProperties) {
+                LinkProperties linkProperties, boolean blocked) {
             if (!network.equals(mNetwork)) {
                 return;
             }
@@ -486,7 +478,6 @@ public class NetworkMonitor extends StateMachine {
                     }
                     quit();
                     mCm.unregisterNetworkCallback(mNetworkCallback);
-                    mMonitoringEndedCallback.onMonitoringEnded();
                     return HANDLED;
                 case CMD_FORCE_REEVALUATION:
                 case CMD_CAPTIVE_PORTAL_RECHECK:

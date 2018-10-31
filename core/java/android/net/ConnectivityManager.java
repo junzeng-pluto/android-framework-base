@@ -26,6 +26,8 @@ import android.annotation.UnsupportedAppUsage;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
+import android.net.dhcp.DhcpServingParams;
+import android.net.dhcp.IDhcpServerCallbacks;
 import android.os.Binder;
 import android.os.Build.VERSION_CODES;
 import android.os.Bundle;
@@ -2025,6 +2027,34 @@ public class ConnectivityManager {
     @UnsupportedAppUsage
     public static ConnectivityManager from(Context context) {
         return (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
+    }
+
+    /** @hide */
+    public void makeDhcpServer(String ifName, DhcpServingParams params, IDhcpServerCallbacks cb) {
+        try {
+            mService.makeDhcpServer(ifName, params, cb);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /** @hide */
+    public void makeIpClient(String ifName, IIpClientCallbacks cb) {
+        try {
+            mService.makeIpClient(ifName, cb);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /** @hide */
+    public void makeNetworkMonitor(Network network, NetworkRequest defaultRequest,
+            INetworkMonitorCallback cb) {
+        try {
+            mService.makeNetworkMonitor(network, defaultRequest, cb);
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
     }
 
     /* TODO: These permissions checks don't belong in client-side code. Move them to

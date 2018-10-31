@@ -16,14 +16,12 @@
 
 package android.net.util;
 
-import android.net.dhcp.DhcpPacket;
 import android.net.MacAddress;
 
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
-import java.util.Arrays;
 import java.util.StringJoiner;
 
 import static android.system.OsConstants.*;
@@ -328,10 +326,13 @@ public class ConnectivityPacketSummary {
         mPacket.position(previous + UDP_HEADER_LEN);
         if (srcPort == DHCP4_CLIENT_PORT || dstPort == DHCP4_CLIENT_PORT) {
             sj.add("dhcp4");
-            parseDHCPv4(sj);
+            // TODO: figure out what to do with this
+            // parseDHCPv4(sj);
         }
     }
 
+    // TODO: have a good replacement !
+    /*
     private void parseDHCPv4(StringJoiner sj) {
         final DhcpPacket dhcpPacket;
         try {
@@ -340,7 +341,7 @@ public class ConnectivityPacketSummary {
         } catch (DhcpPacket.ParseException e) {
             sj.add("parse error: " + e);
         }
-    }
+    }*/
 
     private static String getIPv4AddressString(ByteBuffer ipv4) {
         return getIpAddressString(ipv4, IPV4_ADDR_LEN);

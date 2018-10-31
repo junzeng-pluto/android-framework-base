@@ -17,6 +17,8 @@
 package com.android.server;
 
 import static android.Manifest.permission.RECEIVE_DATA_ACTIVITY_CHANGE;
+import static android.content.pm.PackageManager.MATCH_DIRECT_BOOT_UNAWARE;
+import static android.content.pm.PackageManager.MATCH_SYSTEM_ONLY;
 import static android.content.pm.PackageManager.PERMISSION_GRANTED;
 import static android.net.ConnectivityManager.CONNECTIVITY_ACTION;
 import static android.net.ConnectivityManager.NETID_UNSET;
@@ -49,16 +51,23 @@ import android.app.BroadcastOptions;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
+import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.ServiceConnection;
+import android.content.pm.ResolveInfo;
+import android.content.pm.ServiceInfo;
 import android.content.res.Configuration;
 import android.database.ContentObserver;
 import android.net.ConnectionInfo;
 import android.net.ConnectivityManager;
 import android.net.ConnectivityManager.PacketKeepalive;
+import android.net.IConnectivityAppConnector;
+import android.net.IConnectivityAppRequest;
 import android.net.IConnectivityManager;
+import android.net.IIpClientCallbacks;
 import android.net.IIpConnectivityMetrics;
 import android.net.INetd;
 import android.net.INetdEventCallback;
@@ -90,11 +99,15 @@ import android.net.RouteInfo;
 import android.net.UidRange;
 import android.net.Uri;
 import android.net.VpnService;
+import android.net.dhcp.DhcpServingParams;
+import android.net.dhcp.IDhcpServerCallbacks;
 import android.net.metrics.IpConnectivityLog;
 import android.net.metrics.NetworkEvent;
 import android.net.netlink.InetDiagMessage;
+import android.net.util.InterfaceParams;
 import android.net.util.MultinetworkPolicyTracker;
 import android.net.util.NetdService;
+import android.net.util.SharedLog;
 import android.os.Binder;
 import android.os.Build;
 import android.os.Bundle;
@@ -327,12 +340,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
     private static final int EVENT_REGISTER_NETWORK_FACTORY = 17;
 
     /**
-     * used internally when registering NetworkAgents
-     * obj = Messenger
-     */
-    private static final int EVENT_REGISTER_NETWORK_AGENT = 18;
-
-    /**
      * used to add a network request
      * includes a NetworkRequestInfo
      */
@@ -458,6 +465,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
      */
     public static final int EVENT_PROVISIONING_NOTIFICATION = 43;
 
+    public static final int EVENT_CONNECTIVITY_APP_REQUEST = 44;
+
     private static String eventName(int what) {
         return sMagicDecoderRing.get(what, Integer.toString(what));
     }
@@ -556,6 +565,8 @@ public class ConnectivityService extends IConnectivityManager.Stub
 
     @VisibleForTesting
     final MultipathPolicyTracker mMultipathPolicyTracker;
+
+    private IConnectivityAppConnector mAppConnector;
 
     /**
      * Implements support for the legacy "one network per network type" model.
@@ -1954,6 +1965,111 @@ public class ConnectivityService extends IConnectivityManager.Stub
         }
     }
 
+    private final ArrayList<IConnectivityAppRequest> mPendingConnAppRequests = new ArrayList<>();
+
+    private void handleConnectivityAppRequest(IConnectivityAppRequest req) {
+        if (mAppConnector != null) {
+            try {
+                req.onConnectivityAppConnected(mAppConnector.asBinder());
+            } catch (RemoteException e) {
+                Log.e(TAG, "Error handling ConnectivityAppRequest", e);
+            }
+        } else {
+            mPendingConnAppRequests.add(req);
+        }
+    }
+
+    private void requestConnectivityApp(IConnectivityAppRequest.Stub req) {
+        final IConnectivityAppRequest reqInterface = IConnectivityAppRequest.Stub.asInterface(req);
+        mHandler.sendMessage(mHandler.obtainMessage(EVENT_CONNECTIVITY_APP_REQUEST, reqInterface));
+    }
+
+    public void makeDhcpServer(String ifName, DhcpServingParams params, IDhcpServerCallbacks cb) {
+        requestConnectivityApp(new IConnectivityAppRequest.Stub() {
+            @Override
+            public void onConnectivityAppConnected(IBinder connector) throws RemoteException {
+                IConnectivityAppConnector.Stub.asInterface(connector)
+                        .makeDhcpServer(ifName, params, cb);
+            }
+        });
+    }
+
+    public void makeIpClient(String ifName, IIpClientCallbacks cb) {
+        requestConnectivityApp(new IConnectivityAppRequest.Stub() {
+            @Override
+            public void onConnectivityAppConnected(IBinder connector) throws RemoteException {
+                IConnectivityAppConnector.Stub.asInterface(connector)
+                        .makeIpClient(ifName, cb);
+            }
+        });
+    }
+
+    public void makeNetworkMonitor(Network network, NetworkRequest defaultRequest,
+            INetworkMonitorCallback cb) {
+        requestConnectivityApp(new IConnectivityAppRequest.Stub() {
+            @Override
+            public void onConnectivityAppConnected(IBinder connector) throws RemoteException {
+                IConnectivityAppConnector.Stub.asInterface(connector)
+                        .makeNetworkMonitor(network, defaultRequest, cb);
+            }
+        });
+    }
+
+    private void notifyAppConnected(IBinder service) {
+        for (IConnectivityAppRequest r : mPendingConnAppRequests) {
+            try {
+                r.onConnectivityAppConnected(service);
+            } catch (RemoteException e) {
+                Log.e(TAG, "Error handling pending ConnectivityAppRequest", e);
+            }
+        }
+        mPendingConnAppRequests.clear();
+    }
+
+    private final ServiceConnection mServiceConnection = new ServiceConnection() {
+        @Override
+        public void onServiceConnected(ComponentName name, IBinder service) {
+            mAppConnector = IConnectivityAppConnector.Stub.asInterface(service);
+
+            Log.i(TAG, "ConnectivityApp service connected");
+            notifyAppConnected(service);
+        }
+
+        @Override
+        public void onServiceDisconnected(ComponentName name) {
+            Log.wtf(TAG, "Lost ConnectivityServiceApp");
+        }
+    };
+
+    private void startConnectivityApp() {
+        IBinder connector = null;
+        try {
+          final Class service = Class.forName(
+              "com.android.server.connectivity.ConnectivityAppService");
+          connector = (IBinder) service.getMethod("getConnector", Context.class)
+                  .invoke(null, mContext);
+        } catch (ReflectiveOperationException e) {
+          // Fall through
+        }
+
+        if (connector != null) {
+            Log.i(TAG, "ConnectivityAppConnector created in-process");
+            mAppConnector = IConnectivityAppConnector.Stub.asInterface(connector);
+            notifyAppConnected(mAppConnector.asBinder());
+        } else {
+            final Intent intent = new Intent(IConnectivityAppConnector.class.getName());
+            final ComponentName comp = intent.resolveSystemService(mContext.getPackageManager(), 0);
+            intent.setComponent(comp);
+
+            if (comp == null || !mContext.bindServiceAsUser(intent, mServiceConnection,
+                Context.BIND_AUTO_CREATE | Context.BIND_IMPORTANT, mHandler, UserHandle.SYSTEM)) {
+                Log.e(TAG, "Could not bind to ConnectivityApp service with " + intent);
+            } else {
+                Log.i(TAG, "Sent request to bind to ConnectivityServiceApp");
+            }
+        }
+    }
+
     void systemReady() {
         mProxyTracker.loadGlobalProxy();
         registerNetdEventCallback();
@@ -1976,6 +2092,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         mHandler.sendMessage(mHandler.obtainMessage(EVENT_SYSTEM_READY));
 
         mPermissionMonitor.startMonitoring();
+        startConnectivityApp();
     }
 
     /**
@@ -2554,6 +2671,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     }
                     break;
                 }
+                case NetworkAgentInfo.EVENT_NETWORK_AGENT_INFO_READY: {
+                    NetworkAgentInfo nai = (NetworkAgentInfo) msg.obj;
+                    handleRegisterNetworkAgent(nai);
+                    break;
+                }
             }
             return true;
         }
@@ -2602,7 +2724,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
         // Notify the NetworkMonitor thread in case it needs to cancel or
         // schedule DNS resolutions. If a DNS resolution is required the
         // result will be sent back to us.
-        nai.notifyPrivateDnsSettingsChanged(cfg);
+        try {
+            nai.networkMonitor.notifyPrivateDnsChanged(cfg);
+        } catch (RemoteException e) {
+            e.rethrowFromSystemServer();
+        }
 
         // With Private DNS bypass support, we can proceed to update the
         // Private DNS config immediately, even if we're in strict mode
@@ -3091,7 +3217,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
             NetworkAgentInfo nai = getNetworkAgentInfoForNetwork(network);
             if (nai == null) return;
             if (!nai.networkCapabilities.hasCapability(NET_CAPABILITY_CAPTIVE_PORTAL)) return;
-            nai.launchCaptivePortalApp();
+            try {
+                nai.networkMonitor.launchCaptivePortalApp();
+            } catch (RemoteException e) {
+                e.rethrowFromSystemServer();
+            }
         });
     }
 
@@ -3241,10 +3371,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     handleUnregisterNetworkFactory((Messenger)msg.obj);
                     break;
                 }
-                case EVENT_REGISTER_NETWORK_AGENT: {
-                    handleRegisterNetworkAgent((NetworkAgentInfo)msg.obj);
-                    break;
-                }
                 case EVENT_REGISTER_NETWORK_REQUEST:
                 case EVENT_REGISTER_NETWORK_LISTENER: {
                     handleRegisterNetworkRequest((NetworkRequestInfo) msg.obj);
@@ -3299,9 +3425,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     break;
                 }
                 case EVENT_SYSTEM_READY: {
-                    for (NetworkAgentInfo nai : mNetworkAgentInfos.values()) {
-                        nai.startNetworkMonitor();
-                    }
                     mMultipathPolicyTracker.start();
                     break;
                 }
@@ -3321,6 +3444,9 @@ public class ConnectivityService extends IConnectivityManager.Stub
                     break;
                 case EVENT_DATA_SAVER_CHANGED:
                     handleRestrictBackgroundChanged(toBool(msg.arg1));
+                    break;
+                case EVENT_CONNECTIVITY_APP_REQUEST:
+                    handleConnectivityAppRequest((IConnectivityAppRequest) msg.obj);
                     break;
             }
         }
@@ -3572,7 +3698,11 @@ public class ConnectivityService extends IConnectivityManager.Stub
         if (isNetworkWithLinkPropertiesBlocked(lp, uid, false)) {
             return;
         }
-        nai.forceNetworkMonitorReevaluation(uid);
+        try {
+            nai.networkMonitor.forceReevaluation(uid);
+        } catch (RemoteException e) {
+            e.rethrowFromSystemServer();
+        }
     }
 
     @Override
@@ -4720,16 +4850,13 @@ public class ConnectivityService extends IConnectivityManager.Stub
                 mContext, mTrackerHandler, new NetworkMisc(networkMisc), mDefaultRequest, this);
         // Make sure the network capabilities reflect what the agent info says.
         nai.networkCapabilities = mixInCapabilities(nai, nc);
-        if (mSystemReady) {
-            nai.startNetworkMonitor();
-        }
         final String extraInfo = networkInfo.getExtraInfo();
         final String name = TextUtils.isEmpty(extraInfo)
                 ? nai.networkCapabilities.getSSID() : extraInfo;
         // TODO: move validation logs out of NetworkMonitor
         // addValidationLogs(nai.networkMonitor.getValidationLogs(), nai.network, name);
         if (DBG) log("registerNetworkAgent " + nai);
-        mHandler.sendMessage(mHandler.obtainMessage(EVENT_REGISTER_NETWORK_AGENT, nai));
+        // EVENT_NETWORK_AGENT_INFO_READY sent by NetworkAgentInfo after initializing
         return nai.network.netId;
     }
 
@@ -4744,6 +4871,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
         nai.networkInfo = null;
         updateNetworkInfo(nai, networkInfo);
         updateUids(nai, null, nai.networkCapabilities);
+        nai.startNetworkMonitor();
     }
 
     private void updateLinkProperties(NetworkAgentInfo networkAgent, LinkProperties oldLp) {
