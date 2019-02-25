@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b4aa5c3c_1570372a",
+        "filename": "core/res/res/values/themes_device_defaults.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1450,
+      "author": {
+        "id": 1122613
+      },
+      "writtenOn": "2019-02-25T18:27:12Z",
+      "side": 1,
+      "message": "statusBarColor should already by default be set to to ?attr/colorPrimaryDark, which should resolve to exactly this color for Theme.DeviceDefault.Settings. Please revert this line. The other change LGTM.",
+      "revId": "77ab4908d9219059e79b10e1264d1c1d17667d3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
