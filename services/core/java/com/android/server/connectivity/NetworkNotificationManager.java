@@ -237,9 +237,17 @@ public class NetworkNotificationManager {
                     + getTransportName(transportType));
             return;
         }
-
-        final String channelId = highPriority ? SystemNotificationChannels.NETWORK_ALERTS :
-                SystemNotificationChannels.NETWORK_STATUS;
+        // Expectation is that silently update the notification without alerting user again if there
+        // is a existing notification for the network shown in the status bar. Note that
+        // setOnlyAlertOnce() will only work for the same id. The id used here is the
+        // NotificationType which is different in every type of notification. The possible identical
+        // id will be network id but network id can not be used here due to the the id field in a
+        // notification will be part of the notification metrics.
+        // TODO(b/133831034):  Fix the metrics to use their own scheme instead.
+        final boolean hasPreviousNotification = previousNotifyType != null;
+        final String channelId = (highPriority && !hasPreviousNotification)
+                ? SystemNotificationChannels.NETWORK_ALERTS
+                : SystemNotificationChannels.NETWORK_STATUS;
         Notification.Builder builder = new Notification.Builder(mContext, channelId)
                 .setWhen(System.currentTimeMillis())
                 .setShowWhen(notifyType == NotificationType.NETWORK_SWITCH)
