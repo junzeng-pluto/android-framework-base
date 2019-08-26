@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a40ab76c_e013b8b8",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/BearerData.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1054648
+      },
+      "writtenOn": "2019-08-26T20:33:57Z",
+      "side": 1,
+      "message": "Why only this? Why not ENCODING_GSM_7BIT_ALPHABET as well? And are there other encodings that are not in multiple of 8 bits?",
+      "range": {
+        "startLine": 745,
+        "startChar": 51,
+        "endLine": 745,
+        "endChar": 70
+      },
+      "revId": "72e43f7f28f8e52917b7bf314b1b7c2b487c7a4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
