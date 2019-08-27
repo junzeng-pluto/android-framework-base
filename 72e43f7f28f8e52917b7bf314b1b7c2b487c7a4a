@@ -22,6 +22,30 @@
       "revId": "72e43f7f28f8e52917b7bf314b1b7c2b487c7a4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c9147e1_7f074953",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/BearerData.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-08-27T07:56:00Z",
+      "side": 1,
+      "message": "Only ENCODING_7BIT_ASCII has this problem.\n\nIn case of ENCODING_GSM_7BIT_ALPHABET, padding bits are appended from the MSB(Most Significant Bit) instead.\n\nFor ENCODING_7BIT_ASCII, the MSB of 2nd septet is moved to the LSB(Least Significant Bit) of 1st byte.\nFor ENCODING_GSM_7BIT_ALPHABET, the LSB of 2nd septet is moved to the MSB of 1st byte.",
+      "parentUuid": "a40ab76c_e013b8b8",
+      "range": {
+        "startLine": 745,
+        "startChar": 51,
+        "endLine": 745,
+        "endChar": 70
+      },
+      "revId": "72e43f7f28f8e52917b7bf314b1b7c2b487c7a4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
