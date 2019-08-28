@@ -46,6 +46,30 @@
       "revId": "72e43f7f28f8e52917b7bf314b1b7c2b487c7a4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5a213b2_51ca3d4c",
+        "filename": "telephony/java/com/android/internal/telephony/cdma/BearerData.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 745,
+      "author": {
+        "id": 1121603
+      },
+      "writtenOn": "2019-08-28T09:25:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c9147e1_7f074953",
+      "range": {
+        "startLine": 745,
+        "startChar": 51,
+        "endLine": 745,
+        "endChar": 70
+      },
+      "revId": "72e43f7f28f8e52917b7bf314b1b7c2b487c7a4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
