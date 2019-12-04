@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "80edce82_a8e9135c",
+        "filename": "api/current.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 44450,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T18:51:57Z",
+      "side": 1,
+      "message": "I think we need to keep this hidden.",
+      "range": {
+        "startLine": 44450,
+        "startChar": 26,
+        "endLine": 44450,
+        "endChar": 45
+      },
+      "revId": "9285953c5d5330cafb6a725103fdb4e37b9ce509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2724bf25_d91eff07",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2019-12-04T18:51:57Z",
+      "side": 1,
+      "message": "I\u0027m pretty worried about exposing this. As an example, Verizon specifies for LTE that the formula to be used is min(level(rsrp), level(rssnr)), and trying to describe that via the API isn\u0027t practical. Moreover, we want to discourage people from using getLevel() as anything other than signal bars. Apps that are intelligent should just get the specific measurements directly rather than trying to digest the getLevel() info.",
+      "range": {
+        "startLine": 255,
+        "startChar": 19,
+        "endLine": 255,
+        "endChar": 38
+      },
+      "revId": "9285953c5d5330cafb6a725103fdb4e37b9ce509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
