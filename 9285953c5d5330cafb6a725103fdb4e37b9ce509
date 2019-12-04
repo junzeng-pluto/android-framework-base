@@ -45,6 +45,30 @@
       "revId": "9285953c5d5330cafb6a725103fdb4e37b9ce509",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e7b4a609_36c379cb",
+        "filename": "telephony/java/android/telephony/CellSignalStrengthNr.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1131623
+      },
+      "writtenOn": "2019-12-04T20:50:49Z",
+      "side": 1,
+      "message": "OK. yeah, I will make it hidden.\n\nPlease move to the internal master mirror CL for reviews, because AOSP CL has merge conflict at this time.\n\nI will keep AOSP CLs updated for Sony folks, even there is a merge conflict.",
+      "parentUuid": "2724bf25_d91eff07",
+      "range": {
+        "startLine": 255,
+        "startChar": 19,
+        "endLine": 255,
+        "endChar": 38
+      },
+      "revId": "9285953c5d5330cafb6a725103fdb4e37b9ce509",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
