@@ -22,6 +22,30 @@
       "revId": "b047699389b3256c5a50d32e6404eea8f453ddc6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90d830d5_b5cfdad6",
+        "filename": "services/core/java/com/android/server/timedetector/SimpleTimeDetectorStrategy.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-10T09:49:46Z",
+      "side": 1,
+      "message": "Whoops! Yes. Thanks!",
+      "parentUuid": "09850132_5ca49a72",
+      "range": {
+        "startLine": 121,
+        "startChar": 31,
+        "endLine": 121,
+        "endChar": 38
+      },
+      "revId": "b047699389b3256c5a50d32e6404eea8f453ddc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
