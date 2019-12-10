@@ -18,12 +18,13 @@ package com.android.internal.telephony;
 
 import android.content.Intent;
 import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 
 /**
  * The intents that the telephony services broadcast.
  *
  * <p class="warning">
- * THESE ARE NOT THE API!  Use the {@link android.telephony.TelephonyManager} class.
+ * THESE ARE NOT THE API!  Use the {@link TelephonyManager} class.
  * DON'T LISTEN TO THESE DIRECTLY.
  */
 public class TelephonyIntents {
@@ -148,28 +149,11 @@ public class TelephonyIntents {
      */
     public static final String ACTION_SIGNAL_STRENGTH_CHANGED = "android.intent.action.SIG_STR";
 
-
     /**
-     * Broadcast Action: The data connection state has changed for any one of the
-     * phone's mobile data connections (eg, default, MMS or GPS specific connection).
-     * The intent will have the following extra values:</p>
-     * <dl>
-     *   <dt>phoneName</dt><dd>A string version of the phone name.</dd>
-     *   <dt>state</dt><dd>One of {@code CONNECTED}, {@code CONNECTING},
-     *      or {@code DISCONNECTED}.</dd>
-     *   <dt>apn</dt><dd>A string that is the APN associated with this connection.</dd>
-     *   <dt>apnType</dt><dd>A string array of APN types associated with this connection.
-     *      The APN type {@code *} is a special type that means this APN services all types.</dd>
-     * </dl>
-     *
-     * <p class="note">
-     * Requires the READ_PHONE_STATE permission.
-     *
-     * <p class="note">This is a protected intent that can only be sent
-     * by the system.
+     * @see TelephonyManager#ACTION_ANY_DATA_CONNECTION_STATE_CHANGED
      */
-    public static final String ACTION_ANY_DATA_CONNECTION_STATE_CHANGED
-            = "android.intent.action.ANY_DATA_STATE";
+    public static final String ACTION_ANY_DATA_CONNECTION_STATE_CHANGED =
+            TelephonyManager.ACTION_ANY_DATA_CONNECTION_STATE_CHANGED;
 
     /**
      * Broadcast Action: An attempt to establish a data connection has failed.

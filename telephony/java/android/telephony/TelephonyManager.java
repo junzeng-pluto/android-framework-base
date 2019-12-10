@@ -753,30 +753,6 @@ public class TelephonyManager {
 
     /**
      * The lookup key used with the {@link #ACTION_PRECISE_DATA_CONNECTION_STATE_CHANGED} broadcast
-     * for an String containing the data APN type.
-     *
-     * <p class="note">
-     * Retrieve with
-     * {@link android.content.Intent#getStringExtra(String name)}.
-     *
-     * @hide
-     */
-    public static final String EXTRA_DATA_APN_TYPE = PhoneConstants.DATA_APN_TYPE_KEY;
-
-    /**
-     * The lookup key used with the {@link #ACTION_PRECISE_DATA_CONNECTION_STATE_CHANGED} broadcast
-     * for an String containing the data APN.
-     *
-     * <p class="note">
-     * Retrieve with
-     * {@link android.content.Intent#getStringExtra(String name)}.
-     *
-     * @hide
-     */
-    public static final String EXTRA_DATA_APN = PhoneConstants.DATA_APN_KEY;
-
-    /**
-     * The lookup key used with the {@link #ACTION_PRECISE_DATA_CONNECTION_STATE_CHANGED} broadcast
      * for an String representation of the data interface.
      *
      * <p class="note">
@@ -1448,6 +1424,48 @@ public class TelephonyManager {
      */
     public static final String EXTRA_SIM_COMBINATION_NAMES =
             "android.telephony.extra.SIM_COMBINATION_NAMES";
+
+    /**
+     * Broadcast Action: The data connection state has changed for any one of the
+     * phone's mobile data connections (eg, default, MMS or GPS specific connection).
+     * The intent will have the following extra values:</p>
+     * <dl>
+     *   <dt>{@link TelephonyManager#EXTRA_STATE}</dt><dd>One of {@code CONNECTED},
+     *      {@code CONNECTING}, or {@code DISCONNECTED}.</dd>
+     *   <dt>{@link #EXTRA_DATA_APN}}</dt><dd>A string that is the APN associated with this
+     *      connection.</dd>
+     *   <dt>{@link #EXTRA_DATA_APN_TYPE}</dt><dd>A bitmask of APN types associated with
+     *      this connection.</dd>
+     * </dl>
+     *
+     * <p class="note">
+     * Requires the READ_PHONE_STATE permission.
+     *
+     * <p class="note">This is a protected intent that can only be sent
+     * by the system.
+     *
+     * @hide
+     */
+    @SystemApi
+    @SdkConstant(SdkConstantType.BROADCAST_INTENT_ACTION)
+    @RequiresPermission(android.Manifest.permission.READ_PHONE_STATE)
+    public static final String ACTION_ANY_DATA_CONNECTION_STATE_CHANGED =
+            "android.intent.action.ANY_DATA_STATE";
+
+    /**
+     * The lookup key used with the {@link #ACTION_ANY_DATA_CONNECTION_STATE_CHANGED} broadcast
+     * for an integer that is a bitmask of the data APN types, represented by
+     * {@link ApnSetting.TYPE_*} constants.
+     *
+     * <p class="note">
+     * Retrieve with
+     * {@link android.content.Intent#getIntExtra(String name)}.
+     *
+     * @hide
+     */
+    @SystemApi
+    public static final String EXTRA_DATA_APN_TYPE = PhoneConstants.DATA_APN_TYPE_KEY;
+
     //
     //
     // Device Info
