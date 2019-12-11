@@ -798,6 +798,7 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
 
     @UnsupportedAppUsage
     private TextDirectionHeuristic mTextDir;
+    private TextDirectionHeuristic mHintTextDir;
 
     private InputFilter[] mFilters = NO_FILTERS;
 
@@ -8975,6 +8976,9 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
         if (mTextDir == null) {
             mTextDir = getTextDirectionHeuristic();
         }
+        if (mHintTextDir == null) {
+            mHintTextDir = mTextDir;
+        }
 
         mLayout = makeSingleLayout(wantWidth, boring, ellipsisWidth, alignment, shouldEllipsize,
                 effectiveEllipsize, effectiveEllipsize == mEllipsize);
@@ -8992,7 +8996,7 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
             if (shouldEllipsize) hintWidth = wantWidth;
 
             if (hintBoring == UNKNOWN_BORING) {
-                hintBoring = BoringLayout.isBoring(mHint, mTextPaint, mTextDir,
+                hintBoring = BoringLayout.isBoring(mHint, mTextPaint, mHintTextDir,
                                                    mHintBoring);
                 if (hintBoring != null) {
                     mHintBoring = hintBoring;
@@ -9032,7 +9036,7 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
                 StaticLayout.Builder builder = StaticLayout.Builder.obtain(mHint, 0,
                         mHint.length(), mTextPaint, hintWidth)
                         .setAlignment(alignment)
-                        .setTextDirection(mTextDir)
+                        .setTextDirection(mHintTextDir)
                         .setLineSpacing(mSpacingAdd, mSpacingMult)
                         .setIncludePad(mIncludePad)
                         .setUseLineSpacingFromFallbacks(mUseFallbackLineSpacing)
@@ -9308,7 +9312,7 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
                 }
 
                 if (hintDes < 0) {
-                    hintBoring = BoringLayout.isBoring(mHint, mTextPaint, mTextDir, mHintBoring);
+                    hintBoring = BoringLayout.isBoring(mHint, mTextPaint, mHintTextDir, mHintBoring);
                     if (hintBoring != null) {
                         mHintBoring = hintBoring;
                     }
@@ -12797,7 +12801,9 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
     public @NonNull TextDirectionHeuristic getTextDirectionHeuristic() {
         if (hasPasswordTransformationMethod()) {
             // passwords fields should be LTR
-            return TextDirectionHeuristics.LTR;
+            mTextDir = TextDirectionHeuristics.LTR;
+            mHintTextDir = TextDirectionHeuristics.LOCALE;
+            return mTextDir;
         }
 
         if (mEditor != null
@@ -12814,10 +12820,12 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
             final byte digitDirection = Character.getDirectionality(firstCodepoint);
             if (digitDirection == Character.DIRECTIONALITY_RIGHT_TO_LEFT
                     || digitDirection == Character.DIRECTIONALITY_RIGHT_TO_LEFT_ARABIC) {
-                return TextDirectionHeuristics.RTL;
+                mTextDir = TextDirectionHeuristics.RTL;
             } else {
-                return TextDirectionHeuristics.LTR;
+                mTextDir = TextDirectionHeuristics.LTR;
             }
+            mHintTextDir = TextDirectionHeuristics.LOCALE;
+            return mTextDir;
         }
 
         // Always need to resolve layout direction first
@@ -12827,21 +12835,29 @@ public class TextView extends View implements ViewTreeObserver.OnPreDrawListener
         switch (getTextDirection()) {
             default:
             case TEXT_DIRECTION_FIRST_STRONG:
-                return (defaultIsRtl ? TextDirectionHeuristics.FIRSTSTRONG_RTL :
-                        TextDirectionHeuristics.FIRSTSTRONG_LTR);
+                mTextDir = TextDirectionHeuristics.FIRSTSTRONG_LTR;
+                break;
             case TEXT_DIRECTION_ANY_RTL:
-                return TextDirectionHeuristics.ANYRTL_LTR;
+                mTextDir = TextDirectionHeuristics.ANYRTL_LTR;
+                break;
             case TEXT_DIRECTION_LTR:
-                return TextDirectionHeuristics.LTR;
+                mTextDir = TextDirectionHeuristics.LTR;
+                break;
             case TEXT_DIRECTION_RTL:
-                return TextDirectionHeuristics.RTL;
+                mTextDir = TextDirectionHeuristics.RTL;
+                break;
             case TEXT_DIRECTION_LOCALE:
-                return TextDirectionHeuristics.LOCALE;
+                mTextDir = TextDirectionHeuristics.LOCALE;
+                break;
             case TEXT_DIRECTION_FIRST_STRONG_LTR:
-                return TextDirectionHeuristics.FIRSTSTRONG_LTR;
+                mTextDir = TextDirectionHeuristics.FIRSTSTRONG_LTR;
+                break;
             case TEXT_DIRECTION_FIRST_STRONG_RTL:
-                return TextDirectionHeuristics.FIRSTSTRONG_RTL;
+                mTextDir = TextDirectionHeuristics.FIRSTSTRONG_RTL;
+                break;
         }
+        mHintTextDir = mTextDir;
+        return mTextDir;
     }
 
     /**
