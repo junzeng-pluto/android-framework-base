@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "65fabedc_9b57c28d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-12-19T15:03:24Z",
+      "side": 1,
+      "message": "nit: extra y here? TimeZoneDetectorStrategy ?",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 25
+      },
+      "revId": "1217b0f652efcab72f7d46bfd4c7eda8bb552fb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52d5ef6c_b63dceb9",
+        "filename": "services/core/java/com/android/server/timezonedetector/ArrayMapWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-12-19T15:03:24Z",
+      "side": 1,
+      "message": "nit: I think frameworks has @IntRange annotation. May consider to annotate it as @IntRange(from \u003d 1)",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7da590a5_41dfa568",
+        "filename": "services/core/java/com/android/server/timezonedetector/ArrayMapWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-12-19T15:03:24Z",
+      "side": 1,
+      "message": "Can we change the constructor of ReferenceWithHistory to avoid this, i.e. adding initial value as an argument ReferenceWithHistory(int maxHistorySize, V initialValue)? If I read it correctly, line 68 is the only callsite, and it effectively combine line 68, and line 74, to avoid no initial value in ReferenceWithHistory.\n\nOr is there a use case of no history count?",
+      "range": {
+        "startLine": 71,
+        "startChar": 12,
+        "endLine": 71,
+        "endChar": 77
+      },
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36b7535c_ffa100c3",
+        "filename": "services/core/java/com/android/server/timezonedetector/ReferenceWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-12-19T15:03:24Z",
+      "side": 1,
+      "message": "May add @IntRange here.",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f000f38_945c7fa9",
+        "filename": "services/tests/servicestests/src/com/android/server/timedetector/ArrayMapWithHistoryTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-12-19T15:03:24Z",
+      "side": 1,
+      "message": "nit: I think historyMap.size() \u003d\u003d 0 here? May add assertEquals(0, historyMap.size()) here.\n\nIt would be great if it could test the return value of keyAt and valueAt when the map is empty.",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
