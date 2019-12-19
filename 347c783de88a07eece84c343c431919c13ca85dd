@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "18358d79_51639a54",
+        "filename": "services/core/java/com/android/server/timezonedetector/ArrayMapWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-19T19:24:18Z",
+      "side": 1,
+      "message": "Yeah - I haven\u0027t seen too many people using these for internal code. Happy to add in this case, though.",
+      "parentUuid": "52d5ef6c_b63dceb9",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7da590a5_41dfa568",
         "filename": "services/core/java/com/android/server/timezonedetector/ArrayMapWithHistory.java",
         "patchSetId": 6
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "82cdf8c3_59f342f2",
+        "filename": "services/core/java/com/android/server/timezonedetector/ArrayMapWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-19T19:24:18Z",
+      "side": 1,
+      "message": "There is a usecase where the value is unset - it\u0027s being added in a follow-up change.",
+      "parentUuid": "7da590a5_41dfa568",
+      "range": {
+        "startLine": 71,
+        "startChar": 12,
+        "endLine": 71,
+        "endChar": 77
+      },
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36b7535c_ffa100c3",
         "filename": "services/core/java/com/android/server/timezonedetector/ReferenceWithHistory.java",
         "patchSetId": 6
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "06cc69b3_8e3d0659",
+        "filename": "services/core/java/com/android/server/timezonedetector/ReferenceWithHistory.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-19T19:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36b7535c_ffa100c3",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f000f38_945c7fa9",
         "filename": "services/tests/servicestests/src/com/android/server/timedetector/ArrayMapWithHistoryTest.java",
         "patchSetId": 6
@@ -70,6 +130,24 @@
       "writtenOn": "2019-12-19T15:03:24Z",
       "side": 1,
       "message": "nit: I think historyMap.size() \u003d\u003d 0 here? May add assertEquals(0, historyMap.size()) here.\n\nIt would be great if it could test the return value of keyAt and valueAt when the map is empty.",
+      "revId": "347c783de88a07eece84c343c431919c13ca85dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8de0989e_9dba49d3",
+        "filename": "services/tests/servicestests/src/com/android/server/timedetector/ArrayMapWithHistoryTest.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2019-12-19T19:24:18Z",
+      "side": 1,
+      "message": "I figured there\u0027s no real need to assert the actual value - it\u0027s ok to assume that ArrayMap is well tested, and even if it isn\u0027t I\u0027m shooting for identical behavior.\n\nI\u0027m happy to add the keyAt(0) / valueAt(0) because they could conceivably differ.\nI added a few more at the same time and hit bug 146563025 (!)\n\nI\u0027ve refactored this class and ReferenceWithHistory to avoid quite so much duplication.",
+      "parentUuid": "4f000f38_945c7fa9",
       "revId": "347c783de88a07eece84c343c431919c13ca85dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
