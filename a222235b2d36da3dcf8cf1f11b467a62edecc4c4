@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ae4a40c_441521b9",
+        "filename": "core/java/android/net/NetworkStats.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 892,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-01-06T14:50:55Z",
+      "side": 1,
+      "message": "Does this mean the code above whose comment starts with:\n\n    // Subtract xt_qtaguid 464lat rx traffic seen for the root UID on the current base\n    // interface.\n\nis incorrect? If so, can we add a TODO to this comment to remove or fix it?",
+      "range": {
+        "startLine": 891,
+        "startChar": 0,
+        "endLine": 892,
+        "endChar": 98
+      },
+      "revId": "a222235b2d36da3dcf8cf1f11b467a62edecc4c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
