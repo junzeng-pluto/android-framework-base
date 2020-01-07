@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "16aa399e_bb7c56e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2020-01-07T07:49:36Z",
+      "side": 1,
+      "message": "nit: IIUC this might be not needed if you are already the author?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 52
+      },
+      "revId": "a222235b2d36da3dcf8cf1f11b467a62edecc4c4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5ae4a40c_441521b9",
         "filename": "core/java/android/net/NetworkStats.java",
         "patchSetId": 3
