@@ -27,6 +27,7 @@ import static android.provider.Settings.Global.PRIVATE_DNS_DEFAULT_MODE;
 import static android.provider.Settings.Global.PRIVATE_DNS_MODE;
 import static android.provider.Settings.Global.PRIVATE_DNS_SPECIFIER;
 
+import android.annotation.NonNull;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
@@ -383,6 +384,18 @@ public class DnsManager {
             setNetDnsProperty(i, "");
         }
         mNumDnsEntries = last;
+    }
+
+    /**
+     * Pass transport types to resolver.
+     */
+    public void setTransportTypesForNet(int netId, @NonNull int[] transportTypes) {
+        try {
+            mDnsResolver.setTransportTypes(netId, transportTypes);
+        } catch (RemoteException | ServiceSpecificException e) {
+            Slog.e(TAG, "Error setting transport types: " + e);
+            return;
+        }
     }
 
     private void flushVmDnsCache() {
