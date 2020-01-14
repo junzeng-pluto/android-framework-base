@@ -22,6 +22,30 @@
       "revId": "8078d1ce88cf323ac199ce33095037efdef77952",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9b8f4a0_0abf0fd2",
+        "filename": "packages/Tethering/src/com/android/server/connectivity/tethering/EntitlementManager.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1308504
+      },
+      "writtenOn": "2020-01-14T04:50:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc983033_53435e1e",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 84
+      },
+      "revId": "8078d1ce88cf323ac199ce33095037efdef77952",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
