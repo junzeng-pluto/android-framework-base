@@ -9866,6 +9866,7 @@ package android.content {
     field public static final String RESTRICTIONS_SERVICE = "restrictions";
     field public static final String ROLE_SERVICE = "role";
     field public static final String SEARCH_SERVICE = "search";
+    field public static final String SECURE_ELEMENT_SERVICE = "secure_element";
     field public static final String SENSOR_SERVICE = "sensor";
     field public static final String SHORTCUT_SERVICE = "shortcut";
     field public static final String STORAGE_SERVICE = "storage";
@@ -40885,6 +40886,7 @@ package android.se.omapi {
   public final class Reader {
     method public void closeSessions();
     method @NonNull public String getName();
+    method @NonNull public android.se.omapi.SecureElementManager getSEManager();
     method @NonNull public android.se.omapi.SEService getSEService();
     method public boolean isSecureElementPresent();
     method @NonNull public android.se.omapi.Session openSession() throws java.io.IOException;
@@ -40900,6 +40902,13 @@ package android.se.omapi {
 
   public static interface SEService.OnConnectedListener {
     method public void onConnected();
+  }
+
+  public final class SecureElementManager {
+    method @NonNull public android.se.omapi.Reader[] getReaders();
+    method @NonNull public android.se.omapi.Reader getUiccReader(int);
+    method @NonNull public String getVersion();
+    method public boolean isConnected();
   }
 
   public final class Session {

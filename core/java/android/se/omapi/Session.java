@@ -43,9 +43,21 @@ public final class Session {
 
     private final Object mLock = new Object();
     private final SEService mService;
+    private final SecureElementManager mSeManager;
     private final Reader mReader;
     private final ISecureElementSession mSession;
     private static final String TAG = "OMAPI.Session";
+
+    Session(@NonNull SecureElementManager seManager, @NonNull ISecureElementSession session,
+            @NonNull Reader reader) {
+        if (seManager == null || reader == null || session == null) {
+            throw new IllegalArgumentException("Parameters cannot be null");
+        }
+        mService = null;
+        mSeManager = seManager;
+        mReader = reader;
+        mSession = session;
+    }
 
     Session(@NonNull SEService service, @NonNull ISecureElementSession session,
             @NonNull Reader reader) {
@@ -53,6 +65,7 @@ public final class Session {
             throw new IllegalArgumentException("Parameters cannot be null");
         }
         mService = service;
+        mSeManager = null;
         mReader = reader;
         mSession = session;
     }
@@ -76,7 +89,7 @@ public final class Session {
      * @return the ATR as a byte array or null.
      */
     public @Nullable byte[] getATR() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
         try {
@@ -91,7 +104,7 @@ public final class Session {
      * channels opened by this application with this Secure Element.
      */
     public void close() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             Log.e(TAG, "service not connected to system");
             return;
         }
@@ -122,7 +135,7 @@ public final class Session {
      * Close any channel opened on this session.
      */
     public void closeChannels() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             Log.e(TAG, "service not connected to system");
             return;
         }
@@ -198,18 +211,29 @@ public final class Session {
      */
     public @Nullable Channel openBasicChannel(@Nullable byte[] aid, @Nullable byte p2)
             throws IOException {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
 
         synchronized (mLock) {
             try {
-                ISecureElementChannel channel = mSession.openBasicChannel(aid, p2,
-                        mReader.getSEService().getListener());
-                if (channel == null) {
+                if (mService != null) {
+                    ISecureElementChannel channel = mSession.openBasicChannel(aid, p2,
+                            mReader.getSEService().getListener());
+                    if (channel == null) {
+                        return null;
+                    }
+                    return new Channel(mService, this, channel);
+                } else if (mSeManager != null) {
+                    ISecureElementChannel channel = mSession.openBasicChannel(aid, p2,
+                            mReader.getSEManager().getListener());
+                    if (channel == null) {
+                        return null;
+                    }
+                    return new Channel(mSeManager, this, channel);
+                } else {
                     return null;
                 }
-                return new Channel(mService, this, channel);
             } catch (ServiceSpecificException e) {
                 if (e.errorCode == SEService.IO_ERROR) {
                     throw new IOException(e.getMessage());
@@ -304,19 +328,32 @@ public final class Session {
      */
     public @Nullable Channel openLogicalChannel(@Nullable byte[] aid, @Nullable byte p2)
             throws IOException {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
         synchronized (mLock) {
             try {
-                ISecureElementChannel channel = mSession.openLogicalChannel(
+                if (mService != null) {
+                    ISecureElementChannel channel = mSession.openLogicalChannel(
                         aid,
                         p2,
                         mReader.getSEService().getListener());
-                if (channel == null) {
+                    if (channel == null) {
+                        return null;
+                    }
+                    return new Channel(mService, this, channel);
+                } else if (mSeManager != null) {
+                    ISecureElementChannel channel = mSession.openLogicalChannel(
+                            aid,
+                            p2,
+                            mReader.getSEManager().getListener());
+                    if (channel == null) {
+                        return null;
+                    }
+                    return new Channel(mSeManager, this, channel);
+                } else {
                     return null;
                 }
-                return new Channel(mService, this, channel);
             } catch (ServiceSpecificException e) {
                 if (e.errorCode == SEService.IO_ERROR) {
                     throw new IOException(e.getMessage());
@@ -357,5 +394,14 @@ public final class Session {
      */
     public @Nullable Channel openLogicalChannel(@Nullable byte[] aid) throws IOException {
         return openLogicalChannel(aid, (byte) 0x00);
+    }
+
+    private boolean isServiceConnected() {
+        if (mService != null) {
+            return mService.isConnected();
+        } else if (mSeManager != null) {
+            return mSeManager.isConnected();
+        }
+        return false;
     }
 }

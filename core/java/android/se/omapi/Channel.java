@@ -45,7 +45,19 @@ public final class Channel implements java.nio.channels.Channel {
     private Session mSession;
     private final ISecureElementChannel mChannel;
     private final SEService mService;
+    private final SecureElementManager mSeManager;
     private final Object mLock = new Object();
+
+    Channel(@NonNull SecureElementManager seManager, @NonNull Session session,
+            @NonNull ISecureElementChannel channel) {
+        if (seManager == null || session == null || channel == null) {
+            throw new IllegalArgumentException("Parameters cannot be null");
+        }
+        mService = null;
+        mSeManager = seManager;
+        mSession = session;
+        mChannel = channel;
+    }
 
     Channel(@NonNull SEService service, @NonNull Session session,
             @NonNull ISecureElementChannel channel) {
@@ -53,6 +65,7 @@ public final class Channel implements java.nio.channels.Channel {
             throw new IllegalArgumentException("Parameters cannot be null");
         }
         mService = service;
+        mSeManager = null;
         mSession = session;
         mChannel = channel;
     }
@@ -82,7 +95,7 @@ public final class Channel implements java.nio.channels.Channel {
      *         <code>true</code> otherwise.
      */
     public boolean isOpen() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             Log.e(TAG, "service not connected to system");
             return false;
         }
@@ -101,7 +114,7 @@ public final class Channel implements java.nio.channels.Channel {
      *         this channel is a logical channel.
      */
     public boolean isBasicChannel() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
         try {
@@ -160,7 +173,7 @@ public final class Channel implements java.nio.channels.Channel {
      * @throws NullPointerException if command is NULL.
      */
     public @NonNull byte[] transmit(@NonNull byte[] command) throws IOException {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
         synchronized (mLock) {
@@ -198,7 +211,7 @@ public final class Channel implements java.nio.channels.Channel {
      * response can not be retrieved by the reader implementation.
      */
     public @Nullable byte[] getSelectResponse() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
 
@@ -241,7 +254,7 @@ public final class Channel implements java.nio.channels.Channel {
      * @throws UnsupportedOperationException if this operation is not supported by the card.
      */
     public boolean selectNext() throws IOException {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service not connected to system");
         }
         try {
@@ -253,5 +266,14 @@ public final class Channel implements java.nio.channels.Channel {
         } catch (RemoteException e) {
             throw new IllegalStateException(e.getMessage());
         }
+    }
+
+    private boolean isServiceConnected() {
+        if (mService != null) {
+            return mService.isConnected();
+        } else if (mSeManager != null) {
+            return mSeManager.isConnected();
+        }
+        return false;
     }
 }

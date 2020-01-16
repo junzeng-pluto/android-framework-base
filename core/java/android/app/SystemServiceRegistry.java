@@ -164,6 +164,9 @@ import android.permission.PermissionControllerManager;
 import android.permission.PermissionManager;
 import android.print.IPrintManager;
 import android.print.PrintManager;
+import android.se.omapi.SecureElementManager;
+import android.security.FileIntegrityManager;
+import android.security.IFileIntegrityService;
 import android.service.oemlock.IOemLockService;
 import android.service.oemlock.OemLockManager;
 import android.service.persistentdata.IPersistentDataBlockService;
@@ -295,6 +298,13 @@ final class SystemServiceRegistry {
             @Override
             public BluetoothManager createService(ContextImpl ctx) {
                 return new BluetoothManager(ctx);
+            }});
+
+        registerService(Context.SECURE_ELEMENT_SERVICE, SecureElementManager.class,
+                new CachedServiceFetcher<SecureElementManager>() {
+            @Override
+            public SecureElementManager createService(ContextImpl ctx) {
+                return new SecureElementManager(ctx);
             }});
 
         registerService(Context.HDMI_CONTROL_SERVICE, HdmiControlManager.class,

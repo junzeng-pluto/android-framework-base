@@ -4799,9 +4799,7 @@ public abstract class Context {
      * {@link android.se.omapi.ISecureElementService}
      * for accessing the SecureElementService.
      *
-     * @hide
      */
-    @SystemApi
     public static final String SECURE_ELEMENT_SERVICE = "secure_element";
 
     /**

@@ -42,9 +42,21 @@ public final class Reader {
     private static final String TAG = "OMAPI.Reader";
     private final String mName;
     private final SEService mService;
+    private final SecureElementManager mSeManager;
     private ISecureElementReader mReader;
     private final Object mLock = new Object();
 
+
+    Reader(@NonNull SecureElementManager seManager, @NonNull String name,
+            @NonNull ISecureElementReader reader) {
+        if (reader == null || seManager == null || name == null) {
+            throw new IllegalArgumentException("Parameters cannot be null");
+        }
+        mName = name;
+        mService = null;
+        mSeManager = seManager;
+        mReader = reader;
+    }
 
     Reader(@NonNull SEService service, @NonNull String name, @NonNull ISecureElementReader reader) {
         if (reader == null || service == null || name == null) {
@@ -52,6 +64,7 @@ public final class Reader {
         }
         mName = name;
         mService = service;
+        mSeManager = null;
         mReader = reader;
     }
 
@@ -88,7 +101,7 @@ public final class Reader {
      * @return a Session object to be used to create Channels.
      */
     public @NonNull Session openSession() throws IOException {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service is not connected");
         }
 
@@ -104,7 +117,13 @@ public final class Reader {
             if (session == null) {
                 throw new IOException("service session is null.");
             }
-            return new Session(mService, session, this);
+            if (mService != null) {
+                return new Session(mService, session, this);
+            } else if (mSeManager != null) {
+                return new Session(mSeManager, session, this);
+            } else {
+                throw new IOException("service is null.");
+            }
         }
     }
 
@@ -115,7 +134,7 @@ public final class Reader {
      * @return <code>true</code> if the SE is present, <code>false</code> otherwise.
      */
     public boolean isSecureElementPresent() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             throw new IllegalStateException("service is not connected");
         }
 
@@ -136,11 +155,20 @@ public final class Reader {
     }
 
     /**
+     * Return the Secure Element service this reader is bound to.
+     *
+     * @return the SecureElementManager object.
+     */
+    public @NonNull SecureElementManager getSEManager() {
+        return mSeManager;
+    }
+
+    /**
      * Close all the sessions opened on this reader.
      * All the channels opened by all these sessions will be closed.
      */
     public void closeSessions() {
-        if (!mService.isConnected()) {
+        if (!isServiceConnected()) {
             Log.e(TAG, "service is not connected");
             return;
         }
@@ -149,5 +177,14 @@ public final class Reader {
                 mReader.closeSessions();
             } catch (RemoteException ignore) { }
         }
+    }
+
+    private boolean isServiceConnected() {
+        if (mService != null) {
+            return mService.isConnected();
+        } else if (mSeManager != null) {
+            return mSeManager.isConnected();
+        }
+        return false;
     }
 }
