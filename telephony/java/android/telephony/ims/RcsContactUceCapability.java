@@ -206,6 +206,16 @@ public final class RcsContactUceCapability implements Parcelable {
         }
 
         /**
+         * Add an optional reason why requesting this contact's capabilities has ended in failure.
+         * @param reason if set, the reason why requesting this contact's capabilities has ended in
+         *         failure.
+         */
+        public @NonNull Builder setFailedReason(@NonNull String reason) {
+            mCapabilities.mFailedReason = reason;
+            return this;
+        }
+
+        /**
          * @return the constructed instance.
          */
         public @NonNull RcsContactUceCapability build() {
@@ -217,6 +227,7 @@ public final class RcsContactUceCapability implements Parcelable {
     private long mCapabilities;
     private List<String> mExtensionTags = new ArrayList<>();
     private Map<Long, Uri> mServiceMap = new HashMap<>();
+    private String mFailedReason = null;
 
     /**
      * Use {@link Builder} to build an instance of this interface.
@@ -236,6 +247,7 @@ public final class RcsContactUceCapability implements Parcelable {
         for (int i = 0; i < mapSize; i++) {
             mServiceMap.put(in.readLong(), in.readParcelable(Uri.class.getClassLoader()));
         }
+        mFailedReason = in.readString();
     }
 
     public static final @NonNull Creator<RcsContactUceCapability> CREATOR =
@@ -263,6 +275,7 @@ public final class RcsContactUceCapability implements Parcelable {
             out.writeLong(key);
             out.writeParcelable(mServiceMap.get(key), 0);
         }
+        out.writeString(mFailedReason);
     }
 
     @Override
@@ -320,5 +333,13 @@ public final class RcsContactUceCapability implements Parcelable {
      */
     public @NonNull Uri getContactUri() {
         return mContactUri;
+    }
+
+    /**
+     * @return a non-null, non-empty reason if requesting the capabilities of this contact has
+     * resulted in a failure.
+     */
+    public @Nullable String getCapabilityRequestFailureReason() {
+        return mFailedReason;
     }
 }

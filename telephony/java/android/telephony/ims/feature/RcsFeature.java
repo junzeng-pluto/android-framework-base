@@ -182,14 +182,12 @@ public class RcsFeature extends ImsFeature {
 
     /**
      * Contains the capabilities defined and supported by a {@link RcsFeature} in the
-     * form of a bitmask. The capabilities that are used in the RcsFeature are
-     * defined as:
-     * {@link RcsImsCapabilityFlag#CAPABILITY_TYPE_OPTIONS_UCE}
+     * form of a bitmask. The capability that is used in the RcsFeature is defined as:
      * {@link RcsImsCapabilityFlag#CAPABILITY_TYPE_PRESENCE_UCE}
      *
-     * The enabled capabilities of this RcsFeature will be set by the framework
+     * The enabled capability of this RcsFeature will be set by the framework
      * using {@link #changeEnabledCapabilities(CapabilityChangeRequest, CapabilityCallbackProxy)}.
-     * After the capabilities have been set, the RcsFeature may then perform the necessary bring up
+     * After the capability has been set, the RcsFeature may then perform the necessary bring up
      * of the capability and notify the capability status as true using
      * {@link #notifyCapabilitiesStatusChanged(RcsImsCapabilities)}. This will signal to the
      * framework that the capability is available for usage.
@@ -213,6 +211,7 @@ public class RcsFeature extends ImsFeature {
          * This carrier supports User Capability Exchange using SIP OPTIONS as defined by the
          * framework. If set, the RcsFeature should support capability exchange using SIP OPTIONS.
          * If not set, this RcsFeature should not service capability requests.
+         * @hide
          */
         public static final int CAPABILITY_TYPE_OPTIONS_UCE = 1 << 0;
 
@@ -349,6 +348,7 @@ public class RcsFeature extends ImsFeature {
      *
      * @return An instance of {@link RcsSipOptionsImplBase} that implements SIP options exchange if
      * it is supported by the device.
+     * @hide
      */
     public @NonNull RcsSipOptionsImplBase getOptionsExchangeImpl() {
         // Base Implementation, override to implement functionality

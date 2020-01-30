@@ -1789,6 +1789,7 @@ public class CarrierConfigManager {
     /**
      * Flag indicating whether the carrier supports RCS SIP OPTIONS indication for
      * User Capability Exchange (UCE).
+     * @hide
      */
     public static final String KEY_USE_RCS_SIP_OPTIONS_BOOL = "use_rcs_sip_options_bool";
 

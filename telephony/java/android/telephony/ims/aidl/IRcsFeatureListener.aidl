@@ -29,9 +29,10 @@ interface IRcsFeatureListener {
     //RcsCapabilityExchange specific
     oneway void onCommandUpdate(int commandCode, int operationToken);
     // RcsPresenceExchangeImplBase Specific
-    oneway void onNetworkResponse(int code, in String reason, int operationToken);
-    oneway void onCapabilityRequestResponsePresence(in List<RcsContactUceCapability> infos,
-    int operationToken);
+    oneway void onNetworkResponse(int code, in String reason, int retryAfterSec,
+            int operationToken);
+    oneway void onCapabilityRequestResponsePresence(boolean isCompleted,
+            in List<RcsContactUceCapability> infos, int operationToken);
     oneway void onNotifyUpdateCapabilities(int publishTriggerType);
     oneway void onUnpublish();
     // RcsSipOptionsImplBase specific
