@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e9f7b285_b097e383",
+        "filename": "services/core/java/com/android/server/am/ActivityManagerShellCommand.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2918,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-28T13:26:45Z",
+      "side": 1,
+      "message": "this is not accurate (enable-all 28 would not enable changes that are enabled after 29). Please refine the text, maybe gated by?",
+      "range": {
+        "startLine": 2917,
+        "startChar": 61,
+        "endLine": 2918,
+        "endChar": 53
+      },
+      "revId": "077eb5249b378738a68c9740addb8ece50a91e65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7fe39020_f8c00b9d",
+        "filename": "services/core/java/com/android/server/compat/CompatConfig.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-28T13:26:45Z",
+      "side": 1,
+      "message": "The way it\u0027s implemented on a public release if a package targets 29 and tries to override all changes after 28 would not get any error, but no override would be applied.\nMaybe we can return the number of changes we added an override to, and print that number in the shell?",
+      "range": {
+        "startLine": 283,
+        "startChar": 19,
+        "endLine": 283,
+        "endChar": 60
+      },
+      "revId": "077eb5249b378738a68c9740addb8ece50a91e65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
