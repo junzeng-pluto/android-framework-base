@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1b4f9092_75191b52",
+        "filename": "core/java/com/android/internal/compat/IPlatformCompat.aidl",
+        "patchSetId": 4
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1463094
+      },
+      "writtenOn": "2020-02-28T14:39:50Z",
+      "side": 1,
+      "message": "(assuming they can be overriden according to the policy)",
+      "range": {
+        "startLine": 168,
+        "startChar": 43,
+        "endLine": 168,
+        "endChar": 44
+      },
+      "revId": "e4c9cb09b083ee1fb3b0c1f4a739e80386300712",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
