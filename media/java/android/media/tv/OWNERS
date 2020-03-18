@@ -3,3 +3,7 @@ nchalko@google.com
 shubang@google.com
 quxiangfang@google.com
 
+# For android remote service
+per-file ITvRemoteServiceInput.aidl = skill@google.com
+per-file ITvRemoteProvider.aidl = skill@google.com
+
