@@ -745,7 +745,11 @@ public class PduComposer {
             return PDU_COMPOSE_CONTENT_ERROR;
         }
 
-        // X-Mms-Report-Allowed Optional (not support)
+        // X-Mms-Report-Allowed
+        if (appendHeader(PduHeaders.REPORT_ALLOWED) != PDU_COMPOSE_SUCCESS) {
+            return PDU_COMPOSE_CONTENT_ERROR;
+        }
+
         return PDU_COMPOSE_SUCCESS;
     }
 
