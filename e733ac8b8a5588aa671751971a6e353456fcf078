@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bc360019_072aa36b",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-14T14:50:52Z",
+      "side": 1,
+      "message": "I think this is correct but isn\u0027t it a shortcut ? stop() above is guaranteed to have moved out of the RUNNING and STARTED state, so maybe it\u0027s safer to just call update().",
+      "range": {
+        "startLine": 303,
+        "startChar": 12,
+        "endLine": 305,
+        "endChar": 13
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dbddc554_e35bf359",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-14T14:50:52Z",
+      "side": 1,
+      "message": "Can we rename this method ? Now that we have the FromDns and the InUse readers need to look it up every time.\nAlternatively, do we actually need to have this method instead of just using the member directly ? After all the member and the method are both private.",
+      "range": {
+        "startLine": 353,
+        "startChar": 21,
+        "endLine": 353,
+        "endChar": 35
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d3eb8963_96bab310",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-14T14:50:52Z",
+      "side": 1,
+      "message": "Sounds like you want mNat64PrefixInUse here, at least that\u0027s what the semantics of this class suggest.\nGranted, as all this code runs on the CS thread I don\u0027t think it\u0027s actually possible for this to come here at such a time where there would be a difference ? But if there is, that will means we\u0027ll fixup an outdated prefix if this happens to come at the right moment, which I think that\u0027s WAI as this means clat is on its way down and will be brought up with the right prefix immediately after.",
+      "range": {
+        "startLine": 367,
+        "startChar": 26,
+        "endLine": 367,
+        "endChar": 40
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
