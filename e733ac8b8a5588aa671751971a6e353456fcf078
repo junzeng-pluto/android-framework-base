@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2d4ffb82_09fad755",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-04-15T15:21:30Z",
+      "side": 1,
+      "message": "It makes me nervous to call update() from update(). But you\u0027re right it\u0027s probably better. For more safety I made sure that startPrefixDiscovery and stopPrefixDiscovery always change state even if netd throws an exception.",
+      "parentUuid": "bc360019_072aa36b",
+      "range": {
+        "startLine": 303,
+        "startChar": 12,
+        "endLine": 305,
+        "endChar": 13
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "dbddc554_e35bf359",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 6
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "bd56f942_a5642388",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-04-15T15:21:30Z",
+      "side": 1,
+      "message": "It exists because in future change will introduce a second source for this prefix, so picking the prefix will not be the same as   The accessor seemed like as simple way to make that future change easy to review.",
+      "parentUuid": "dbddc554_e35bf359",
+      "range": {
+        "startLine": 353,
+        "startChar": 21,
+        "endLine": 353,
+        "endChar": 35
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d3eb8963_96bab310",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 6
@@ -59,6 +107,30 @@
       "writtenOn": "2020-04-14T14:50:52Z",
       "side": 1,
       "message": "Sounds like you want mNat64PrefixInUse here, at least that\u0027s what the semantics of this class suggest.\nGranted, as all this code runs on the CS thread I don\u0027t think it\u0027s actually possible for this to come here at such a time where there would be a difference ? But if there is, that will means we\u0027ll fixup an outdated prefix if this happens to come at the right moment, which I think that\u0027s WAI as this means clat is on its way down and will be brought up with the right prefix immediately after.",
+      "range": {
+        "startLine": 367,
+        "startChar": 26,
+        "endLine": 367,
+        "endChar": 40
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b10d6b62_4b1576bf",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-04-15T15:21:30Z",
+      "side": 1,
+      "message": "Unfortunately that\u0027s not correct. When the prefix is discovered, handleNat64PrefixEvent calls into nai.clatd to set the prefix, and then calls updateLinkProperties. This calls fixupLinkProperties, and because the prefix is now non-null, shouldStartClat returns true and clat will be started. If this code used mNat64PrefixInUse, then fixupLinkProperties would not set the NAT64 prefix because clatd is not running, and clatd would not start when the prefix is discovered. Added a comment to explain.\n\nThis is definitely confusing. I think the core problem is that the state required to decide whether clatd should start is spread between NetworkAgentInfo (which doesn\u0027t have the prefix) and Nat464Xlat (which doesn\u0027t have the network transports, the linkproperties, or the networkagent configuration). I\u0027ll look at ways of fixing this.",
+      "parentUuid": "d3eb8963_96bab310",
       "range": {
         "startLine": 367,
         "startChar": 26,
