@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "62e33b3d_a8024233",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T06:52:44Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "2d4ffb82_09fad755",
+      "range": {
+        "startLine": 303,
+        "startChar": 12,
+        "endLine": 305,
+        "endChar": 13
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dbddc554_e35bf359",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 6
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "It exists because in future change will introduce a second source for this prefix, so picking the prefix will not be the same as   The accessor seemed like as simple way to make that future change easy to review.",
       "parentUuid": "dbddc554_e35bf359",
+      "range": {
+        "startLine": 353,
+        "startChar": 21,
+        "endLine": 353,
+        "endChar": 35
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbdf154c_9075654a",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T06:52:44Z",
+      "side": 1,
+      "message": "I see. Then it\u0027s fine to have the accessor, thanks for the context.\nDo you want to either rename or document what it returns ? I do think it\u0027s confusing to have a getNat64Prefix() accessor when there are multiple meanings of a NAT64 prefix in the file.",
+      "parentUuid": "bd56f942_a5642388",
       "range": {
         "startLine": 353,
         "startChar": 21,

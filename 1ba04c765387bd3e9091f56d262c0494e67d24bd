@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64b6c0de_ead2b8d5",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T06:52:44Z",
+      "side": 1,
+      "message": "This is a difficult call to make. The characteristics of this are fairly different on exception, but the old semantics were broken (if exception, you don\u0027t enter DISCOVERING and updates stop) and the new semantics are broken (if exception, you enter DISCOVERING and you can\u0027t get out of it) but in a different way.\n\nI think I like the new code better for the reason you mention in maybeHandleNat64PrefixChange (it lowers the risk of an infinite loop).",
+      "range": {
+        "startLine": 285,
+        "startChar": 23,
+        "endLine": 285,
+        "endChar": 34
+      },
+      "revId": "1ba04c765387bd3e9091f56d262c0494e67d24bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5bb0484a_a9f733f8",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-04-16T06:52:44Z",
+      "side": 1,
+      "message": "Okay. I guess what that means is in the long run it might be better to move this function out of Nat464Xlat, as after all the only thing that matters to this is the cache from what netd told us.\n\nFine for now, it\u0027s not like we\u0027re introducing this and it\u0027s not super clear how to make it significantly better.",
+      "range": {
+        "startLine": 368,
+        "startChar": 8,
+        "endLine": 369,
+        "endChar": 29
+      },
+      "revId": "1ba04c765387bd3e9091f56d262c0494e67d24bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
