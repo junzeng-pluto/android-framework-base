@@ -144,6 +144,30 @@
     },
     {
       "key": {
+        "uuid": "769c9a99_0064174a",
+        "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2020-04-16T07:14:53Z",
+      "side": 1,
+      "message": "It is renamed to selectNat64Prefix in an upcoming patch. So for now I think we can keep it as is.",
+      "parentUuid": "fbdf154c_9075654a",
+      "range": {
+        "startLine": 353,
+        "startChar": 21,
+        "endLine": 353,
+        "endChar": 35
+      },
+      "revId": "e733ac8b8a5588aa671751971a6e353456fcf078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d3eb8963_96bab310",
         "filename": "services/core/java/com/android/server/connectivity/Nat464Xlat.java",
         "patchSetId": 6
