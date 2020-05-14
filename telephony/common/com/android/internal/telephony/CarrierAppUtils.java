@@ -86,10 +86,11 @@ public final class CarrierAppUtils {
                 config.getDisabledUntilUsedPreinstalledCarrierApps();
         ArrayMap<String, List<String>> systemCarrierAssociatedAppsDisabledUntilUsed =
                 config.getDisabledUntilUsedPreinstalledCarrierAssociatedApps();
+        Set<String> defaultPermissionCarrierApps = config.getDefaultPermissionCarrierApps();
         ContentResolver contentResolver = getContentResolverForUser(context, userId);
         disableCarrierAppsUntilPrivileged(callingPackage, packageManager, telephonyManager,
                 contentResolver, userId, systemCarrierAppsDisabledUntilUsed,
-                systemCarrierAssociatedAppsDisabledUntilUsed);
+                systemCarrierAssociatedAppsDisabledUntilUsed, defaultPermissionCarrierApps);
     }
 
     /**
@@ -115,10 +116,12 @@ public final class CarrierAppUtils {
 
         ArrayMap<String, List<String>> systemCarrierAssociatedAppsDisabledUntilUsed =
                 config.getDisabledUntilUsedPreinstalledCarrierAssociatedApps();
+        Set<String> defaultPermissionCarrierApps = config.getDefaultPermissionCarrierApps();
         ContentResolver contentResolver = getContentResolverForUser(context, userId);
         disableCarrierAppsUntilPrivileged(callingPackage, packageManager,
                 null /* telephonyManager */, contentResolver, userId,
-                systemCarrierAppsDisabledUntilUsed, systemCarrierAssociatedAppsDisabledUntilUsed);
+                systemCarrierAppsDisabledUntilUsed, systemCarrierAssociatedAppsDisabledUntilUsed,
+                defaultPermissionCarrierApps);
     }
 
     private static ContentResolver getContentResolverForUser(Context context, int userId) {
@@ -137,7 +140,8 @@ public final class CarrierAppUtils {
             IPackageManager packageManager, @Nullable TelephonyManager telephonyManager,
             ContentResolver contentResolver, int userId,
             ArraySet<String> systemCarrierAppsDisabledUntilUsed,
-            ArrayMap<String, List<String>> systemCarrierAssociatedAppsDisabledUntilUsed) {
+            ArrayMap<String, List<String>> systemCarrierAssociatedAppsDisabledUntilUsed,
+            ArraySet<String> defaultPermissionCarrierApps) {
         List<ApplicationInfo> candidates = getDefaultNotUpdatedCarrierAppCandidatesHelper(
                 packageManager, userId, systemCarrierAppsDisabledUntilUsed);
         if (candidates == null || candidates.isEmpty()) {
@@ -275,9 +279,10 @@ public final class CarrierAppUtils {
                 Settings.Secure.putInt(contentResolver, Settings.Secure.CARRIER_APPS_HANDLED, 1);
             }
 
+            enabledCarrierPackages.retainAll(defaultPermissionCarrierApps);
             if (!enabledCarrierPackages.isEmpty()) {
-                // Since we enabled at least one app, ensure we grant default permissions to those
-                // apps.
+                // Since we enabled at least one app in the permission grant whitelist, ensure we
+                // grant default permissions to those apps.
                 String[] packageNames = new String[enabledCarrierPackages.size()];
                 enabledCarrierPackages.toArray(packageNames);
                 packageManager.grantDefaultPermissionsToEnabledCarrierApps(packageNames, userId);

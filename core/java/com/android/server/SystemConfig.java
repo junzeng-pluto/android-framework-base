@@ -181,10 +181,13 @@ public class SystemConfig {
     // 2. Pre-installed
     // 3. In the default state (enabled but not explicitly)
     // And SubscriptionInfoUpdater undoes this and marks the app enabled when a SIM is inserted
-    // that marks the app as carrier privileged. It also grants the app default permissions
-    // for Phone and Location. As such, apps MUST only ever be added to this list if they
-    // obtain user consent to access their location through other means.
+    // that marks the app as carrier privileged.
     final ArraySet<String> mDisabledUntilUsedPreinstalledCarrierApps = new ArraySet<>();
+
+    // The list of carrier applications which should be granted default permissions for Phone and
+    // Location. As such, apps MUST only ever be added to this list if they obtain user consent to
+    // access their location through other means.
+    final ArraySet<String> mDefaultPermissionCarrierApps = new ArraySet<>();
 
     // These are the packages of carrier-associated apps which should be disabled until used until
     // a SIM is inserted which grants carrier privileges to that carrier app.
@@ -301,6 +304,10 @@ public class SystemConfig {
 
     public ArraySet<String> getDisabledUntilUsedPreinstalledCarrierApps() {
         return mDisabledUntilUsedPreinstalledCarrierApps;
+    }
+
+    public ArraySet<String> getDefaultPermissionCarrierApps() {
+        return mDefaultPermissionCarrierApps;
     }
 
     public ArrayMap<String, List<String>> getDisabledUntilUsedPreinstalledCarrierAssociatedApps() {
@@ -882,6 +889,22 @@ public class SystemConfig {
                                                 + parser.getPositionDescription());
                             } else {
                                 mDisabledUntilUsedPreinstalledCarrierApps.add(pkgname);
+                            }
+                        } else {
+                            logNotAllowedInPartition(name, permFile, parser);
+                        }
+                        XmlUtils.skipCurrentTag(parser);
+                    } break;
+                    case "default-permission-carrier-app": {
+                        if (allowAppConfigs) {
+                            String pkgname = parser.getAttributeValue(null, "package");
+                            if (pkgname == null) {
+                                Slog.w(TAG,
+                                        "<" + name + "> without "
+                                                + "package in " + permFile + " at "
+                                                + parser.getPositionDescription());
+                            } else {
+                                mDefaultPermissionCarrierApps.add(pkgname);
                             }
                         } else {
                             logNotAllowedInPartition(name, permFile, parser);
