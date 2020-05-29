@@ -1375,8 +1375,6 @@ public class ConnectivityService extends IConnectivityManager.Stub
             return;
         }
         String action = blocked ? "BLOCKED" : "UNBLOCKED";
-        log(String.format("Blocked status changed to %s for %d(%d) on netId %d", blocked,
-                nri.mUid, nri.request.requestId, net.netId));
         mNetworkInfoBlockingLogs.log(action + " " + nri.mUid);
     }
 
