@@ -388,7 +388,8 @@ public class StatusBarIconView extends AnimatedImageView implements StatusIconDi
     }
 
     private Drawable getIcon(StatusBarIcon icon) {
-        return getIcon(getContext(), icon);
+        return getIcon(mNotification != null ? mNotification.getPackageContext(getContext())
+                : getContext(), icon);
     }
 
     /**
