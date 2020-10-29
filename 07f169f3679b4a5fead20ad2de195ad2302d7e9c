@@ -1,0 +1,47 @@
+{
+  "comments": [
+    {
+      "robotId": "ayeaye",
+      "robotRunId": "AR00000000000005804633",
+      "url": "https://android-build.googleplex.com/builds/treetop/android-review/1478963?revision\u003d1",
+      "fixSuggestions": [
+        {
+          "fixId": "97e08208_4dce7112",
+          "description": "Change to \"core/java/android/net/OemNetworkPreferences.java\"",
+          "replacements": [
+            {
+              "path": "core/java/android/net/OemNetworkPreferences.java",
+              "range": {
+                "startLine": 36,
+                "startChar": 49,
+                "endLine": 36,
+                "endChar": 59
+              },
+              "replacement": "Equivalent"
+            }
+          ]
+        }
+      ],
+      "key": {
+        "uuid": "4b227551_93872b36",
+        "filename": "core/java/android/net/OemNetworkPreferences.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1757831
+      },
+      "writtenOn": "2020-10-29T04:55:44Z",
+      "side": 1,
+      "message": "Common typo found: \"Equivilent\" -- should it be \"Equivalent\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027NO_TYPO_CHECK\u003d\u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 36,
+        "startChar": 49,
+        "endLine": 36,
+        "endChar": 59
+      },
+      "revId": "07f169f3679b4a5fead20ad2de195ad2302d7e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
