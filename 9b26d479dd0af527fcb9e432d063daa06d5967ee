@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fca0447_03ed6ad0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-12T02:32:00Z",
+      "side": 1,
+      "message": "Nit: separate (also below)",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 8
+      },
+      "revId": "9b26d479dd0af527fcb9e432d063daa06d5967ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27352fb1_c1bdfb92",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-12T02:32:00Z",
+      "side": 1,
+      "message": "typo: Android",
+      "range": {
+        "startLine": 23,
+        "startChar": 42,
+        "endLine": 23,
+        "endChar": 49
+      },
+      "revId": "9b26d479dd0af527fcb9e432d063daa06d5967ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bafbe8f_a0dd5807",
+        "filename": "tests/net/common/java/android/net/MatchAllNetworkSpecifierTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-12T02:32:00Z",
+      "side": 1,
+      "message": "Nit: parent",
+      "range": {
+        "startLine": 58,
+        "startChar": 54,
+        "endLine": 58,
+        "endChar": 61
+      },
+      "revId": "9b26d479dd0af527fcb9e432d063daa06d5967ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61c8dc17_0eb649cc",
+        "filename": "tests/net/common/java/android/net/MatchAllNetworkSpecifierTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-12T02:32:00Z",
+      "side": 1,
+      "message": "Nit: just \"false\"",
+      "range": {
+        "startLine": 60,
+        "startChar": 76,
+        "endLine": 60,
+        "endChar": 85
+      },
+      "revId": "9b26d479dd0af527fcb9e432d063daa06d5967ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b47b95a4_9efcbaf0",
+        "filename": "tests/net/common/java/android/net/MatchAllNetworkSpecifierTest.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-12T02:32:00Z",
+      "side": 1,
+      "message": "Nit: \"still needs to be verified\"",
+      "range": {
+        "startLine": 61,
+        "startChar": 77,
+        "endLine": 62,
+        "endChar": 19
+      },
+      "revId": "9b26d479dd0af527fcb9e432d063daa06d5967ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
