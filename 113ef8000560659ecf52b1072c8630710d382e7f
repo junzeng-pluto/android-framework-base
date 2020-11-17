@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8de82b7_eb03cd64",
+        "filename": "tests/net/common/java/android/net/MatchAllNetworkSpecifierTest.kt",
+        "patchSetId": 4
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2020-11-17T07:43:47Z",
+      "side": 1,
+      "message": "Technically this should be \"Until R\", because we could have a \"R MR1\" SDK bump before S for example (but no need to change this)",
+      "range": {
+        "startLine": 57,
+        "startChar": 29,
+        "endLine": 57,
+        "endChar": 36
+      },
+      "revId": "113ef8000560659ecf52b1072c8630710d382e7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
