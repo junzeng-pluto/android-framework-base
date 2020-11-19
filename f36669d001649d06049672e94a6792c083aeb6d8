@@ -46,6 +46,30 @@
       },
       "revId": "f36669d001649d06049672e94a6792c083aeb6d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14d7c50b_350e2092",
+        "filename": "services/core/java/com/android/server/ConnectivityService.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 1381,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2020-11-19T10:27:03Z",
+      "side": 1,
+      "message": "I see. What you say makes sense, it\u0027s not really useful to log all the ids. And the ID of any request will actually identify the NRI uniquely.\n\nIn fact this is a function of the UID and the network, and it\u0027s called per-callback, meaning per-NRI and not per request, so really I think here we should print something that identifies the NRI rather than the specific request. Maybe we should move the ID from the request to the NRI...\n\nAnyway I tend to agree that the logic you had makes most sense in principle : the request that\u0027s being satisfied is the best here, and if none print use the ID of the first request. Hopefully if you\u0027re coming here it\u0027s that the request has a satisfier, so maybe we don\u0027t need to care for the case where there isn\u0027t. But in any case, I really don\u0027t think it\u0027s going to be a common case to get the request being satisfied, and otherwise the first one by default. So I think that logic should not be in a getRequest() method, but rather inline here, where you\u0027d call getSatisfiedRequest() and if that\u0027s null then the first one.",
+      "parentUuid": "2d239798_10e9ed3d",
+      "range": {
+        "startLine": 1381,
+        "startChar": 59,
+        "endLine": 1381,
+        "endChar": 85
+      },
+      "revId": "f36669d001649d06049672e94a6792c083aeb6d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
