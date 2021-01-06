@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ce01a87_dd6e164c",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Great catch, really an interesting case.\n\nI search the spec and find the range actually updated:\n1. In TS 36.133 9.1.7, version 12.6.0, It is said \"The reporting range of RSRQ is defined from -19.5 dB to -3 with 0.5 dB resolution.\"\n(https://www.etsi.org/deliver/etsi_ts/136100_136199/136133/12.06.00_60/ts_136133v120600p.pdf) \n\n2. But check latest version 16.7.0, it is updated to \"The reporting range of RSRQ is defined from -34 dB to 2.5 dB with 0.5 dB resolution.\"\n\n(https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId\u003d2420\n\nSSRSRQ has similar problem.\n\nThe java range here is updated to match the HAL range which match latest spec.",
+      "parentUuid": "1be71e80_edd10933",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 62,
+        "endChar": 30
+      },
+      "revId": "a0e0c02620e908523152d0ae913ffc36bea7a7cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d8d1b4a_61461ed0",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-06T19:11:28Z",
       "side": 1,
       "message": "I assume this is set to false because of the alignment the platform will do under the hood, which may or may not actually use some of the specified values? Add more to the comment to indicate that.",
+      "range": {
+        "startLine": 172,
+        "startChar": 74,
+        "endLine": 172,
+        "endChar": 82
+      },
+      "revId": "a0e0c02620e908523152d0ae913ffc36bea7a7cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfe90469_5ba5fe2b",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Yes, that\u0027s exactly the case. Updated the comments to try to remove the possible confusion.",
+      "parentUuid": "9d8d1b4a_61461ed0",
       "range": {
         "startLine": 172,
         "startChar": 74,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d9954ce_97ff9e8b",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a14b3ba1_760187d9",
+      "range": {
+        "startLine": 226,
+        "startChar": 52,
+        "endLine": 226,
+        "endChar": 55
+      },
+      "revId": "a0e0c02620e908523152d0ae913ffc36bea7a7cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5179a87f_bf4383d5",
@@ -93,6 +165,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "724d8ec6_e4789596",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5179a87f_bf4383d5",
+      "range": {
+        "startLine": 233,
+        "startChar": 52,
+        "endLine": 233,
+        "endChar": 54
+      },
+      "revId": "a0e0c02620e908523152d0ae913ffc36bea7a7cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d191b517_ce38fb3e",
@@ -106,6 +202,30 @@
       "writtenOn": "2021-01-06T19:11:28Z",
       "side": 1,
       "message": "This one is a bit wonky. Apps will never see a null value here, but the platform might. Is there a better way to express this? If not, not a huge deal. Just a bit strange for the public SDK docs.",
+      "range": {
+        "startLine": 375,
+        "startChar": 5,
+        "endLine": 375,
+        "endChar": 13
+      },
+      "revId": "a0e0c02620e908523152d0ae913ffc36bea7a7cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2abff62_729f05af",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 6
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Yeah. It is a bit awkward. We have to accept that the system caller will have different behavior from application caller.\n\nI will keep the @Nullable here. With SignalThresholdInfo expose to public, other API may report the object which may be constructed from system. Leave the @Nullable is safer to let caller perform the NPE check.",
+      "parentUuid": "d191b517_ce38fb3e",
       "range": {
         "startLine": 375,
         "startChar": 5,

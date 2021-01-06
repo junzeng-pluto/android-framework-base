@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a36c175_8c41d8ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-06T23:56:12Z",
+      "side": 1,
+      "message": "Hunter, thanks for all the suggestion. Patch updated.",
+      "revId": "e07610cff22482865948a36c3afe7c924e81bd4e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
