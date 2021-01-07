@@ -94,6 +94,30 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d397b3e2_b1ebc985",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-07T20:54:35Z",
+      "side": 1,
+      "message": "In this way, we will ask apps to explicitly specify the RAN.\n\nRAN info will NOT added into SignalThresholdInfo class which well maps with HAL SignalThresholdInfo structure. We want to introduce neither inconsistence nor additional HAL change.\n\nThen SignalStrengthUpdateRequest is the best place to specify RAN for each SignalThresholdInfo. I will update SignalStrengthUpdateRequest (aosp/1532958) if you both agree.\n\nThanks!",
+      "parentUuid": "f2446572_6c5e0b6a",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
