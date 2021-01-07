@@ -70,6 +70,30 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2446572_6c5e0b6a",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-07T20:17:37Z",
+      "side": 1,
+      "message": "As an example, RSSI is valid for all measurement types. We need to distinguish at the time the thresholds are set. Since the values for each are different for the same signal quality (since each technology has a different noise floor), it\u0027s nonsensical to try and guess, and it\u0027s wasteful to just apply the values universally. PTAL at the HAL API.",
+      "parentUuid": "2816b05b_ae08a6e8",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
