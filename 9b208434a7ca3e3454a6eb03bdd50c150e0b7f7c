@@ -22,6 +22,30 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d5a976c_712038e9",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-07T20:01:08Z",
+      "side": 1,
+      "message": "Yeah. This info is missing in the API surface.\nI am starting to get trouble when calling mPhone#setSignalStrengthReportingCriteria. All other RAN can infer from SignalMeasurementType. But RSSI may apply to both GERAN and CDMA2000.\n\nI am struggling to pick up from the solutions:\n1. Implicit ran inference. Infer to GERAN or CDMA2000 from eg. subId. \nIn this way, caller app don\u0027t need to explicitly specify the RAN for the request. I am not 100% sure if this works yet.\n\n2. Explicit specified in SignalThresholdInfo here\n\n3. Explicit specified in SignalStrengthUpdateRequest (aosp/1532958)\nReplace the Collection\u003cSignalThresholdInfo\u003e in the request with Map\u003cRAN, SignalThresholdInfo\u003e. This seems a bit cleaner than #2.\n\nAny suggestion?",
+      "parentUuid": "9f4208cb_1b22b132",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
