@@ -118,6 +118,30 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e931a23a_0ccdbbaf",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2021-01-07T21:25:06Z",
+      "side": 1,
+      "message": "Ah, I see now. Let\u0027s put the RAN into SignalThresholdInfo directly. The RAN*measurement validation should occur at the same time that we do the bounds checking for individual threshold values.\n\nIt is an inconsistency with the HAL, but a pretty trivial one. It seems the HAL\u0027s setSignalStrengthReportingCriteria_1_5 method consolidated most params from the 1.2 version of the method into SignalThresholdInfo but didn\u0027t include the AccessNetwork in the new struct, and there\u0027s no particularly strong historical reasoning there, so I think the Java version of SigThreshInfo should just include it all together.\n\nMoving RAN into SigThreshInfo also lets us (later) clean up a small bit of the RILJ code where there\u0027s currently a dangling RAN parameter in CommandsInterface#setSignalStrengthReportingCriteria.",
+      "parentUuid": "f2446572_6c5e0b6a",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
