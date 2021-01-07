@@ -46,6 +46,30 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2816b05b_ae08a6e8",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2021-01-07T20:11:35Z",
+      "side": 1,
+      "message": "Can we not infer GERAN vs. CDMA2000 by checking {TelMan,Phone}#getPhoneType at runtime? Then we can leave the API surface alone and just document this edge case.\n\nI agree it\u0027s a bit weird, but I suppose this comes down to whether the difference between 3G GSM and CDMA thresholds is something that carrier apps really care about. I\u0027d say if Fi doesn\u0027t care about it, nobody will at this point.",
+      "parentUuid": "2d5a976c_712038e9",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
