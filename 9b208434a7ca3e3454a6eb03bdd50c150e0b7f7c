@@ -142,6 +142,29 @@
       },
       "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dd4308b_026980ba",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2021-01-07T22:01:00Z",
+      "side": 1,
+      "message": "Interesting behavior I just noticed here - this is saying [-110, -80] !\u003d [-80, -110], but the HAL doesn\u0027t mandate that the thresholds have to be in any particular order in its documentation.\n\nWe may need to confirm that order does/doesn\u0027t matter for this and we may want to update accordingly.",
+      "range": {
+        "startLine": 415,
+        "startChar": 19,
+        "endLine": 415,
+        "endChar": 64
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
