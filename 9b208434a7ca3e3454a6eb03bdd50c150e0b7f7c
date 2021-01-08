@@ -144,6 +144,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "738660a1_ce34af8d",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T02:23:14Z",
+      "side": 1,
+      "message": "Ok, RAN info is introduced into SignalThresholdInfo. We will have separate CL to clear up \nCI.setSignalStrengthReportingCriteria (and similar if have).",
+      "parentUuid": "e931a23a_0ccdbbaf",
+      "range": {
+        "startLine": 325,
+        "startChar": 11,
+        "endLine": 325,
+        "endChar": 30
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4dd4308b_026980ba",
@@ -157,6 +181,30 @@
       "writtenOn": "2021-01-07T22:01:00Z",
       "side": 1,
       "message": "Interesting behavior I just noticed here - this is saying [-110, -80] !\u003d [-80, -110], but the HAL doesn\u0027t mandate that the thresholds have to be in any particular order in its documentation.\n\nWe may need to confirm that order does/doesn\u0027t matter for this and we may want to update accordingly.",
+      "range": {
+        "startLine": 415,
+        "startChar": 19,
+        "endLine": 415,
+        "endChar": 64
+      },
+      "revId": "9b208434a7ca3e3454a6eb03bdd50c150e0b7f7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d9dd871_7b96ef44",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T02:23:14Z",
+      "side": 1,
+      "message": "I guess it was used by system only and all usage (mainly the Carrier Config items) resume the \"right\" ordered.\nBut since we expose the API, I prefer to explicitly call out the order does not mater. Javadoc and with UT case added to cover it.\nThanks",
+      "parentUuid": "4dd4308b_026980ba",
       "range": {
         "startLine": 415,
         "startChar": 19,
