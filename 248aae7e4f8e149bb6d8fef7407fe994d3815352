@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe02b176_63941b94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T16:06:50Z",
+      "side": 1,
+      "message": "Jack/Sarah, would you please help to review the starting patch for the triggered signal strength reporting feature (go/signalstrength-s-dd)?\nThanks",
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
