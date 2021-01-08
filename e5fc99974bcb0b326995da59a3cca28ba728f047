@@ -41,6 +41,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "79774817_25088c9e",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T04:02:10Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "97e58793_2acc1de7",
+      "range": {
+        "startLine": 432,
+        "startChar": 8,
+        "endLine": 432,
+        "endChar": 19
+      },
+      "revId": "e5fc99974bcb0b326995da59a3cca28ba728f047",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f51f753d_eac0c7c2",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-01-08T02:57:48Z",
       "side": 1,
       "message": "Nit: not needed? should compile fine without this",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 37
+      },
+      "revId": "e5fc99974bcb0b326995da59a3cca28ba728f047",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0eace49_473a3b3b",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T04:02:10Z",
+      "side": 1,
+      "message": "Double check style guild (https://engdoc.corp.google.com/eng/doc/devguide/java/style/index.md?cl\u003dhead). It does not need fall through comment in this case. Removed.\nThanks",
+      "parentUuid": "f51f753d_eac0c7c2",
       "range": {
         "startLine": 522,
         "startChar": 33,
