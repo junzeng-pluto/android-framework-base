@@ -58,6 +58,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "118da831_e3e3b2eb",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "914a8221_bde80cdc",
+      "range": {
+        "startLine": 114,
+        "startChar": 4,
+        "endLine": 114,
+        "endChar": 11
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cdf0344_0a2484cc",
@@ -71,6 +95,30 @@
       "writtenOn": "2021-01-08T19:45:35Z",
       "side": 1,
       "message": "suggest not to mix+max assignment in the constructor with assignment here; (likely source of bugs).",
+      "range": {
+        "startLine": 141,
+        "startChar": 33,
+        "endLine": 141,
+        "endChar": 37
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac69341a_2a36176d",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9cdf0344_0a2484cc",
       "range": {
         "startLine": 141,
         "startChar": 33,
@@ -104,6 +152,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9e18881_a7228cd8",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c88ca0a8_b86ab1b3",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 11
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe4ec2fb_11127361",
@@ -117,6 +189,30 @@
       "writtenOn": "2021-01-08T19:45:35Z",
       "side": 1,
       "message": "nit",
+      "range": {
+        "startLine": 332,
+        "startChar": 24,
+        "endLine": 332,
+        "endChar": 25
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "313dd207_1c3a5a06",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe4ec2fb_11127361",
       "range": {
         "startLine": 332,
         "startChar": 24,
@@ -150,6 +246,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8bbfcec3_bd6c0eb6",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1db4c78f_e4d32934",
+      "range": {
+        "startLine": 335,
+        "startChar": 83,
+        "endLine": 335,
+        "endChar": 86
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "78f0166b_40fde872",
@@ -163,6 +283,30 @@
       "writtenOn": "2021-01-08T19:45:35Z",
       "side": 1,
       "message": "if it\u0027s relatively easy to do (it is), this constructor should call the other constructor, and all the range checking and everything can happen there. That way, all of the constructors are consistent.",
+      "range": {
+        "startLine": 338,
+        "startChar": 11,
+        "endLine": 338,
+        "endChar": 30
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9fdb9505_17444d0a",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Unfortunately, the constructor for system diverses too much from constructor for applications:\n1. System allow to construct empty thresholds, but apps can\u0027t.\n2. System will reset hysteresisMs/hysteresisDb to 0 (disabled) when input is negative value. But we have to pick up a negative value (-1) for app to distinguish unused value from disabled value.\n\nSo I separate the validation and perform only necessary ones in each constructor.",
+      "parentUuid": "78f0166b_40fde872",
       "range": {
         "startLine": 338,
         "startChar": 11,
@@ -196,6 +340,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1eaa99b2_b6de7da3",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64892646_13d93abc",
+      "range": {
+        "startLine": 404,
+        "startChar": 5,
+        "endLine": 404,
+        "endChar": 13
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d103151e_9b1c610d",
@@ -209,6 +377,30 @@
       "writtenOn": "2021-01-08T19:45:35Z",
       "side": 1,
       "message": "RSSI is valid for UTRAN, EUTRAN, and NGRAN (at least in theory). The original API didn\u0027t bother to support that since RSSI is a terrible idea, but can you confirm that the current-gen lower layer API doesn\u0027t support it?",
+      "range": {
+        "startLine": 517,
+        "startChar": 17,
+        "endLine": 517,
+        "endChar": 28
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee12659f_56184d4f",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-08T21:49:12Z",
+      "side": 1,
+      "message": "The table comes from HAL1.5 doc:\nhttps://source.corp.google.com/android/hardware/interfaces/radio/1.5/types.hal;l\u003d70\n\nI will keep it consistent with HAL behavior if this is not terribly wrong.",
+      "parentUuid": "d103151e_9b1c610d",
       "range": {
         "startLine": 517,
         "startChar": 17,
