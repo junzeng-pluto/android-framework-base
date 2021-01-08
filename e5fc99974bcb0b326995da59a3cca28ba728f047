@@ -16,6 +16,52 @@
       "message": "Patch updated to support RAN and explicitly call out the order of thresholds values doesn\u0027t matter.\nThanks",
       "revId": "e5fc99974bcb0b326995da59a3cca28ba728f047",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97e58793_2acc1de7",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2021-01-08T02:57:48Z",
+      "side": 1,
+      "message": "Nit: we should probably sort this too just to be extra careful",
+      "range": {
+        "startLine": 432,
+        "startChar": 8,
+        "endLine": 432,
+        "endChar": 19
+      },
+      "revId": "e5fc99974bcb0b326995da59a3cca28ba728f047",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f51f753d_eac0c7c2",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 1124543
+      },
+      "writtenOn": "2021-01-08T02:57:48Z",
+      "side": 1,
+      "message": "Nit: not needed? should compile fine without this",
+      "range": {
+        "startLine": 522,
+        "startChar": 33,
+        "endLine": 522,
+        "endChar": 37
+      },
+      "revId": "e5fc99974bcb0b326995da59a3cca28ba728f047",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
