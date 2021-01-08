@@ -16,6 +16,207 @@
       "message": "Jack/Sarah, would you please help to review the starting patch for the triggered signal strength reporting feature (go/signalstrength-s-dd)?\nThanks",
       "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1aa1f570_c59159fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "As mentioned earlier, I suggest to leave everything in this CL @hide and do an API-only CL on top that exposes what should be exposed. That CL can do fixups as per tgunn@\u0027s feedback.",
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "914a8221_bde80cdc",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "let\u0027s make all of these final.",
+      "range": {
+        "startLine": 114,
+        "startChar": 4,
+        "endLine": 114,
+        "endChar": 11
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cdf0344_0a2484cc",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "suggest not to mix+max assignment in the constructor with assignment here; (likely source of bugs).",
+      "range": {
+        "startLine": 141,
+        "startChar": 33,
+        "endLine": 141,
+        "endChar": 37
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c88ca0a8_b86ab1b3",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "nit final",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 11
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe4ec2fb_11127361",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "nit",
+      "range": {
+        "startLine": 332,
+        "startChar": 24,
+        "endLine": 332,
+        "endChar": 25
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1db4c78f_e4d32934",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "nit RAN",
+      "range": {
+        "startLine": 335,
+        "startChar": 83,
+        "endLine": 335,
+        "endChar": 86
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78f0166b_40fde872",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "if it\u0027s relatively easy to do (it is), this constructor should call the other constructor, and all the range checking and everything can happen there. That way, all of the constructors are consistent.",
+      "range": {
+        "startLine": 338,
+        "startChar": 11,
+        "endLine": 338,
+        "endChar": 30
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64892646_13d93abc",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "why nullable? generally an empty array is preferable.",
+      "range": {
+        "startLine": 404,
+        "startChar": 5,
+        "endLine": 404,
+        "endChar": 13
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d103151e_9b1c610d",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 13
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-08T19:45:35Z",
+      "side": 1,
+      "message": "RSSI is valid for UTRAN, EUTRAN, and NGRAN (at least in theory). The original API didn\u0027t bother to support that since RSSI is a terrible idea, but can you confirm that the current-gen lower layer API doesn\u0027t support it?",
+      "range": {
+        "startLine": 517,
+        "startChar": 17,
+        "endLine": 517,
+        "endChar": 28
+      },
+      "revId": "248aae7e4f8e149bb6d8fef7407fe994d3815352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
