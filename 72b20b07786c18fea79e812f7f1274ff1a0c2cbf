@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30c6a51e_d881e887",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T17:29:40Z",
+      "side": 1,
+      "message": "Jack, thanks for help offline. The last unresolved comments is now resolved. Please help to take a look the CL again.",
+      "revId": "72b20b07786c18fea79e812f7f1274ff1a0c2cbf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

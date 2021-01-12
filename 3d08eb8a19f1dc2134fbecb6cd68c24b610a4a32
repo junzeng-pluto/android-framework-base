@@ -95,6 +95,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "75981ba3_d218afa9",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T17:29:40Z",
+      "side": 1,
+      "message": "The patch is refactored to replace with the Builder class and mark constructor private. UT (aosp/1540591) also updated accordingly.",
+      "parentUuid": "2c404f19_b65aeaed",
+      "range": {
+        "startLine": 350,
+        "startChar": 0,
+        "endLine": 351,
+        "endChar": 90
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f7dcd12c_0d5cbc1f",
