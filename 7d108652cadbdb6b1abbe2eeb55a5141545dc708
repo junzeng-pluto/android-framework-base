@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e65a2fc6_e5075736",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T21:16:07Z",
+      "side": 1,
+      "message": "Objects.requireNonNull(thresholds)",
+      "range": {
+        "startLine": 305,
+        "startChar": 22,
+        "endLine": 305,
+        "endChar": 32
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7eee9025_1201b4d5",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T21:16:07Z",
+      "side": 1,
+      "message": "In theory, I think you have to clone() first and then sort the clone(). I\u0027m sure this is done incorrectly all the time, including by me.\n\nNote, if you clone in the builder, you don\u0027t have to do it here.",
+      "range": {
+        "startLine": 305,
+        "startChar": 8,
+        "endLine": 305,
+        "endChar": 41
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "275561f5_4a512d64",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T21:16:07Z",
+      "side": 1,
+      "message": "Objects.requireNonNull().\n\nThen we can clone() and sort() here.",
+      "range": {
+        "startLine": 382,
+        "startChar": 12,
+        "endLine": 382,
+        "endChar": 23
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92cb687b_eaaa3fd9",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T21:16:07Z",
+      "side": 1,
+      "message": "We shouldn\u0027t have to sort on unparcel. If we sort the array initially at build() then it shall remain sorted.",
+      "range": {
+        "startLine": 483,
+        "startChar": 12,
+        "endLine": 483,
+        "endChar": 37
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
