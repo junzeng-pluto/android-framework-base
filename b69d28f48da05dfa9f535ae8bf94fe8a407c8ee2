@@ -16,6 +16,29 @@
       "message": "Nathan, thanks for the suggestion on the thresholds management. Now the thresholds will validate/sort in the builder and all remain logic will get a sorted array. ",
       "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17d51f2e_8db1fd6d",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:38:00Z",
+      "side": 1,
+      "message": "Please don\u0027t fix it here/now, but I have just realized that these values not only can\u0027t be per-request but also shouldn\u0027t be per-measurement type. Really, they should be removed from this structure entirely. We can ask Sooraj, but I sincerely doubt that it\u0027s acceptable for them to be diffrent for RSRP vs RSRQ, for instance, even if it\u0027s the system setting them once per measurement type. I\u0027m pretty sure this is a HAL bug introduced in 1.5. 😞",
+      "range": {
+        "startLine": 318,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 34
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
