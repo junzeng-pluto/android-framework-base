@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "84294f8d_07a3d43a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 22
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:54:44Z",
+      "side": 1,
+      "message": "Just nits. If Hunter has already +1\u0027d this is ready for Jack.",
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "17d51f2e_8db1fd6d",
@@ -36,6 +53,98 @@
         "startChar": 0,
         "endLine": 319,
         "endChar": 34
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6c72954_e2d1fb8d",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:54:44Z",
+      "side": 1,
+      "message": "nit: suggest to add \"a value of zero disabled dB-based hysteresis restrictions.\"",
+      "range": {
+        "startLine": 361,
+        "startChar": 11,
+        "endLine": 361,
+        "endChar": 89
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "deb629cb_8232305f",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:54:44Z",
+      "side": 1,
+      "message": "nit: Are we requiring the caller do it (in which case throw) or if we\u0027re willing to sort it ourselves, then we don\u0027t need to tell them implementation details.",
+      "range": {
+        "startLine": 375,
+        "startChar": 77,
+        "endLine": 376,
+        "endChar": 42
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf0ed1e3_a40cd10e",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:54:44Z",
+      "side": 1,
+      "message": "nit, no \".\" here.",
+      "range": {
+        "startLine": 379,
+        "startChar": 57,
+        "endLine": 379,
+        "endChar": 58
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6627b86_8e90140e",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1060151
+      },
+      "writtenOn": "2021-01-12T23:54:44Z",
+      "side": 1,
+      "message": "nit \"t\"",
+      "range": {
+        "startLine": 379,
+        "startChar": 19,
+        "endLine": 379,
+        "endChar": 20
       },
       "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
