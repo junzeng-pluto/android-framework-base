@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd3bac7d_a09a24a7",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "All @hide are not needed because the class is already @hide.",
+      "range": {
+        "startLine": 41,
+        "startChar": 7,
+        "endLine": 41,
+        "endChar": 12
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79c44537_bc10f474",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "Instead of creating multiple constructor, we should use the Builder model and make constructor private. Android studio can generate the builder in one click.",
+      "range": {
+        "startLine": 350,
+        "startChar": 0,
+        "endLine": 351,
+        "endChar": 90
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f7dcd12c_0d5cbc1f",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "Just set it to false. Defining IS_ENABLED_UNUSED does not really help readability.",
+      "range": {
+        "startLine": 364,
+        "startChar": 21,
+        "endLine": 364,
+        "endChar": 38
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9901c118_e1556615",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "include ran and type in the message.",
+      "range": {
+        "startLine": 545,
+        "startChar": 48,
+        "endLine": 545,
+        "endChar": 88
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09fbe9b9_9745565b",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "null should be illegal arg as well.",
+      "range": {
+        "startLine": 551,
+        "startChar": 8,
+        "endLine": 551,
+        "endChar": 33
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9b78858_a63cd7ca",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 17
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-12T01:28:55Z",
+      "side": 1,
+      "message": "include type and threshold into the message.",
+      "range": {
+        "startLine": 555,
+        "startChar": 29,
+        "endLine": 555,
+        "endChar": 74
+      },
+      "revId": "3d08eb8a19f1dc2134fbecb6cd68c24b610a4a32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
