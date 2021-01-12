@@ -47,6 +47,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7a0c64b_c2a6efba",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T22:21:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e65a2fc6_e5075736",
+      "range": {
+        "startLine": 305,
+        "startChar": 22,
+        "endLine": 305,
+        "endChar": 32
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be7da1b9_549baca4",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T22:21:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7eee9025_1201b4d5",
+      "range": {
+        "startLine": 305,
+        "startChar": 8,
+        "endLine": 305,
+        "endChar": 41
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "275561f5_4a512d64",
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d9cd53a_03b39dfb",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T22:21:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "275561f5_4a512d64",
+      "range": {
+        "startLine": 382,
+        "startChar": 12,
+        "endLine": 382,
+        "endChar": 23
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "92cb687b_eaaa3fd9",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-12T21:16:07Z",
       "side": 1,
       "message": "We shouldn\u0027t have to sort on unparcel. If we sort the array initially at build() then it shall remain sorted.",
+      "range": {
+        "startLine": 483,
+        "startChar": 12,
+        "endLine": 483,
+        "endChar": 37
+      },
+      "revId": "7d108652cadbdb6b1abbe2eeb55a5141545dc708",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c39eba9e_e019bdbd",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 21
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T22:21:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92cb687b_eaaa3fd9",
       "range": {
         "startLine": 483,
         "startChar": 12,

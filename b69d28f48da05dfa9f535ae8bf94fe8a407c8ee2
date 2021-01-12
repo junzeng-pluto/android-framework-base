@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc24a32d_7904bbd2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 22
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-12T22:21:37Z",
+      "side": 1,
+      "message": "Nathan, thanks for the suggestion on the thresholds management. Now the thresholds will validate/sort in the builder and all remain logic will get a sorted array. ",
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
