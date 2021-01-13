@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3f4e750_d593a0bb",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1081638
+      },
+      "writtenOn": "2021-01-13T22:08:55Z",
+      "side": 1,
+      "message": "SIGNAL_MEASUREMENT_TYPE_UNKNOWN. API council will ask you to add anyway for backward compatibility reason.",
+      "range": {
+        "startLine": 316,
+        "startChar": 45,
+        "endLine": 316,
+        "endChar": 46
+      },
+      "revId": "2ec5817ad0c205db58457b02e8ba7756e92d3516",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
