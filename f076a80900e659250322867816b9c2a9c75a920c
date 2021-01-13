@@ -22,6 +22,30 @@
       },
       "revId": "f076a80900e659250322867816b9c2a9c75a920c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af2dac3b_66102a40",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 23
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T19:48:49Z",
+      "side": 1,
+      "message": "Done. In this case, although 0/null/false is the default value we want. It is still good to explicitly providing default value.\n\nThanks for the suggestion.",
+      "parentUuid": "00969f4d_1ce519ec",
+      "range": {
+        "startLine": 316,
+        "startChar": 0,
+        "endLine": 321,
+        "endChar": 35
+      },
+      "revId": "f076a80900e659250322867816b9c2a9c75a920c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
