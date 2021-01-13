@@ -60,6 +60,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "56e9ef8e_737c65aa",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T00:29:03Z",
+      "side": 1,
+      "message": "Fortunately, they are @hide and will not expose to pollute our API surface. We can clear them up after HAL structure fix. So far, we have to count on them to compose HAL structure.",
+      "parentUuid": "17d51f2e_8db1fd6d",
+      "range": {
+        "startLine": 318,
+        "startChar": 0,
+        "endLine": 319,
+        "endChar": 34
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a6c72954_e2d1fb8d",
         "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
         "patchSetId": 22
@@ -71,6 +95,30 @@
       "writtenOn": "2021-01-12T23:54:44Z",
       "side": 1,
       "message": "nit: suggest to add \"a value of zero disabled dB-based hysteresis restrictions.\"",
+      "range": {
+        "startLine": 361,
+        "startChar": 11,
+        "endLine": 361,
+        "endChar": 89
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e721065_d3e66ee2",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T00:29:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6c72954_e2d1fb8d",
       "range": {
         "startLine": 361,
         "startChar": 11,
@@ -94,6 +142,30 @@
       "writtenOn": "2021-01-12T23:54:44Z",
       "side": 1,
       "message": "nit: Are we requiring the caller do it (in which case throw) or if we\u0027re willing to sort it ourselves, then we don\u0027t need to tell them implementation details.",
+      "range": {
+        "startLine": 375,
+        "startChar": 77,
+        "endLine": 376,
+        "endChar": 42
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85df78f5_cd55964f",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T00:29:03Z",
+      "side": 1,
+      "message": "It is the later one (we sort it ourselves). The description is removed now.",
+      "parentUuid": "deb629cb_8232305f",
       "range": {
         "startLine": 375,
         "startChar": 77,
@@ -145,6 +217,54 @@
         "startChar": 19,
         "endLine": 379,
         "endChar": 20
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "756a33dd_afdfd0a8",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T00:29:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6627b86_8e90140e",
+      "range": {
+        "startLine": 379,
+        "startChar": 19,
+        "endLine": 379,
+        "endChar": 20
+      },
+      "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db75abf5_f3c4bb66",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 22
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T00:29:03Z",
+      "side": 1,
+      "message": "Remove all the \".\" after the @return annotation. Double check java standard libs do not end with dot in the end of \"@param/@return/@throws\". But many our telephony javadoc do.",
+      "parentUuid": "cf0ed1e3_a40cd10e",
+      "range": {
+        "startLine": 379,
+        "startChar": 57,
+        "endLine": 379,
+        "endChar": 58
       },
       "revId": "b69d28f48da05dfa9f535ae8bf94fe8a407c8ee2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
