@@ -22,6 +22,30 @@
       },
       "revId": "2ec5817ad0c205db58457b02e8ba7756e92d3516",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30f1b7e4_3c8831c5",
+        "filename": "telephony/java/android/telephony/SignalThresholdInfo.java",
+        "patchSetId": 25
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2021-01-13T22:26:21Z",
+      "side": 1,
+      "message": "Sure. this is quite reasonable. I was hesitating when I write the hard-code value 0. \nThanks for catching it before council.",
+      "parentUuid": "a3f4e750_d593a0bb",
+      "range": {
+        "startLine": 316,
+        "startChar": 45,
+        "endLine": 316,
+        "endChar": 46
+      },
+      "revId": "2ec5817ad0c205db58457b02e8ba7756e92d3516",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
