@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "508ce5b9_735d668e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2021-02-03T17:27:06Z",
+      "side": 1,
+      "message": "@kweku PTAL? Note it\u0027s AOSP.",
+      "revId": "49de1300d717dd4ca7e1260cbd70168853aff8a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
