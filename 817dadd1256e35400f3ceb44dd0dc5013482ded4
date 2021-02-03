@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a930c5ac_973ae279",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1288034
+      },
+      "writtenOn": "2021-02-03T10:24:52Z",
+      "side": 1,
+      "message": "Also explain why your changes do the right thing: NetworkCapabilities should be built through their builder, not mutated.",
+      "range": {
+        "startLine": 10,
+        "startChar": 24,
+        "endLine": 11,
+        "endChar": 61
+      },
+      "revId": "817dadd1256e35400f3ceb44dd0dc5013482ded4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
