@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "839eb8c9_c2076159",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1059872
+      },
+      "writtenOn": "2021-02-04T16:22:32Z",
+      "side": 1,
+      "message": "What errors do you see?",
+      "parentUuid": "3d318f53_a5acfed4",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 69
+      },
+      "revId": "49de1300d717dd4ca7e1260cbd70168853aff8a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "508ce5b9_735d668e",
