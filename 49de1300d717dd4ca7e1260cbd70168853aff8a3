@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d318f53_a5acfed4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1364839
+      },
+      "writtenOn": "2021-02-04T14:05:01Z",
+      "side": 1,
+      "message": "I try the test CtsJobSchedulerTestCases and see following errors when I build the code without my commit.\nSo, I can not test those items.\n\naosp master:\nandroid.jobscheduler.cts.IdleConstraintTest#testIdleJobStartsOnlyWhenIdle_carEndsIdle\nandroid.jobscheduler.cts.IdleConstraintTest#testScreenOnDeviceOnDockChangeState\nandroid.jobscheduler.cts.JobThrottlingTest#testRestrictedJobAllowedWhenUidActive\n\ninternal master:\n android.jobscheduler.cts.IdleConstraintTest#testScreenOnDeviceOnDockChangeState: \n\nThat means I try w \u0026 w/o the commit, above are all fail, others are all pass.",
+      "parentUuid": "8b1c41b5_f08478c6",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 69
+      },
+      "revId": "49de1300d717dd4ca7e1260cbd70168853aff8a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "508ce5b9_735d668e",
