@@ -70,6 +70,9 @@ public class HdmiCecLocalDeviceAudioSystem extends HdmiCecLocalDeviceSource {
 
     private static final String TAG = "HdmiCecLocalDeviceAudioSystem";
 
+    private static final int MAX_CHANNELS = 8;
+    private static final int MAX_SAMPLING_RATE = 192;
+
     private static final boolean WAKE_ON_HOTPLUG =
             SystemProperties.getBoolean(Constants.PROPERTY_WAKE_ON_HOTPLUG, false);
 
@@ -688,7 +691,8 @@ public class HdmiCecLocalDeviceAudioSystem extends HdmiCecLocalDeviceSource {
         return true;
     }
 
-    private byte[] getSupportedShortAudioDescriptors(
+    @VisibleForTesting
+    byte[] getSupportedShortAudioDescriptors(
             AudioDeviceInfo deviceInfo, @AudioCodec int[] audioFormatCodes) {
         ArrayList<byte[]> sads = new ArrayList<>(audioFormatCodes.length);
         for (@AudioCodec int audioFormatCode : audioFormatCodes) {
@@ -755,39 +759,147 @@ public class HdmiCecLocalDeviceAudioSystem extends HdmiCecLocalDeviceSource {
      * audioFormatCode is not supported.
      */
     @Nullable
-    private byte[] getSupportedShortAudioDescriptor(
+    @VisibleForTesting
+    byte[] getSupportedShortAudioDescriptor(
             AudioDeviceInfo deviceInfo, @AudioCodec int audioFormatCode) {
-        switch (audioFormatCode) {
-            case Constants.AUDIO_CODEC_NONE: {
-                return null;
-            }
-            case Constants.AUDIO_CODEC_LPCM: {
-                return getLpcmShortAudioDescriptor(deviceInfo);
-            }
-            // TODO(b/80297701): implement the rest of the codecs
-            case Constants.AUDIO_CODEC_DD:
-            case Constants.AUDIO_CODEC_MPEG1:
-            case Constants.AUDIO_CODEC_MP3:
-            case Constants.AUDIO_CODEC_MPEG2:
-            case Constants.AUDIO_CODEC_AAC:
-            case Constants.AUDIO_CODEC_DTS:
-            case Constants.AUDIO_CODEC_ATRAC:
-            case Constants.AUDIO_CODEC_ONEBITAUDIO:
-            case Constants.AUDIO_CODEC_DDP:
-            case Constants.AUDIO_CODEC_DTSHD:
-            case Constants.AUDIO_CODEC_TRUEHD:
-            case Constants.AUDIO_CODEC_DST:
-            case Constants.AUDIO_CODEC_WMAPRO:
-            default: {
-                return null;
+        byte[] shortAudioDescriptor = new byte[3];
+        HashMap<Integer, Integer> audioCodecsMap = mapAudioCodecWithAudioFormat();
+
+        // Get the list of supported audio format codecs.
+        int[] supportedCodecs = deviceInfo.getEncodings();
+        for (int supportedCodec : supportedCodecs) {
+            if (audioCodecsMap.get(audioFormatCode) == supportedCodec) {
+                // Intialise the first two bytes of short audio descriptor.
+                shortAudioDescriptor[0] = getFirstByteOfSAD(deviceInfo, audioFormatCode);
+                shortAudioDescriptor[1] = getSecondByteOfSAD(deviceInfo);
+                switch (audioFormatCode) {
+                    case Constants.AUDIO_CODEC_NONE: {
+                        return null;
+                    }
+                    case Constants.AUDIO_CODEC_LPCM: {
+                        // Here we are assuming that LPCM codec supports 24, 20 and 16 bit
+                        // rates.
+                        shortAudioDescriptor[2] = (byte) 0x07;
+                        return shortAudioDescriptor;
+                    }
+                    case Constants.AUDIO_CODEC_DD:
+                    case Constants.AUDIO_CODEC_MPEG1:
+                    case Constants.AUDIO_CODEC_MP3:
+                    case Constants.AUDIO_CODEC_MPEG2:
+                    case Constants.AUDIO_CODEC_AAC:
+                    case Constants.AUDIO_CODEC_DTS:
+                    case Constants.AUDIO_CODEC_ATRAC: {
+                        shortAudioDescriptor[2] = getThirdSadByteForCodecs2Through8(deviceInfo);
+                        return shortAudioDescriptor;
+                    }
+                    case Constants.AUDIO_CODEC_ONEBITAUDIO:
+                    case Constants.AUDIO_CODEC_DDP:
+                    case Constants.AUDIO_CODEC_DTSHD:
+                    case Constants.AUDIO_CODEC_TRUEHD:
+                    case Constants.AUDIO_CODEC_DST:
+                    case Constants.AUDIO_CODEC_WMAPRO: {
+                        // Default value is 0x0 unless defined by Audio Codec Vendor.
+                        shortAudioDescriptor[2] = (byte) 0x00;
+                        return shortAudioDescriptor;
+                    }
+                    default: {
+                        return null;
+                    }
+                }
             }
         }
+        return null;
     }
 
-    @Nullable
-    private byte[] getLpcmShortAudioDescriptor(AudioDeviceInfo deviceInfo) {
-        // TODO(b/80297701): implement
-        return null;
+    private HashMap<Integer, Integer> mapAudioCodecWithAudioFormat() {
+        // Mapping the values of @AudioCodec codecs with @AudioFormat codecs.
+        HashMap<Integer, Integer> audioCodecsMap = new HashMap<Integer, Integer>();
+        audioCodecsMap.put(Constants.AUDIO_CODEC_NONE, AudioFormat.ENCODING_DEFAULT);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_LPCM, AudioFormat.ENCODING_PCM_16BIT);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_DD, AudioFormat.ENCODING_AC3);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_MPEG1, AudioFormat.ENCODING_AAC_HE_V1);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_MPEG2, AudioFormat.ENCODING_AAC_HE_V2);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_MP3, AudioFormat.ENCODING_MP3);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_AAC, AudioFormat.ENCODING_AAC_LC);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_DTS, AudioFormat.ENCODING_DTS);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_DDP, AudioFormat.ENCODING_E_AC3);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_DTSHD, AudioFormat.ENCODING_DTS_HD);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_TRUEHD, AudioFormat.ENCODING_DOLBY_TRUEHD);
+        /*
+         * Mapping the below four audio format codecs to @AudioFormat Encoding_Invalid since these
+         * codecs are not mentioned in AudioFormat class. If the AudioFormat class doesn't have
+         * these mapping values, then we may not get them as a supported audio format at all.
+         */
+        audioCodecsMap.put(Constants.AUDIO_CODEC_ATRAC, AudioFormat.ENCODING_INVALID);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_ONEBITAUDIO, AudioFormat.ENCODING_INVALID);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_DST, AudioFormat.ENCODING_INVALID);
+        audioCodecsMap.put(Constants.AUDIO_CODEC_WMAPRO, AudioFormat.ENCODING_INVALID);
+
+        return audioCodecsMap;
+    }
+
+    private byte getFirstByteOfSAD(AudioDeviceInfo deviceInfo, @AudioCodec int audioFormatCode) {
+        byte firstByte = 0;
+        int maxNumberOfChannels = getMaxNumberOfChannels(deviceInfo);
+
+        // Fill bits 0-2 of the first byte.
+        firstByte |= (maxNumberOfChannels - 1);
+
+        // Fill bits 3-6 of the first byte.
+        firstByte |= (audioFormatCode << 3);
+
+        return firstByte;
+    }
+
+    private byte getSecondByteOfSAD(AudioDeviceInfo deviceInfo) {
+        ArrayList<Integer> samplingRates =
+                new ArrayList<Integer>(Arrays.asList(32, 44, 48, 88, 96, 176, 192));
+        int[] samplingRatesDeviceSupports = deviceInfo.getSampleRates();
+        if (samplingRatesDeviceSupports == null || samplingRatesDeviceSupports.length == 0) {
+            Slog.e(TAG, "Device supports arbitrary rates");
+            // Since device supports arbitrary rates, we will return 0x7f since bit 7 is reserved.
+            return (byte) 0x7f;
+        }
+        byte secondByte = 0;
+        for (int supportedSampleRate : samplingRatesDeviceSupports) {
+            if (samplingRates.contains(supportedSampleRate)) {
+                int index = samplingRates.indexOf(supportedSampleRate);
+                // Setting the bit of a sample rate which is being supported.
+                secondByte |= (1 << index);
+            }
+        }
+
+        return secondByte;
+    }
+
+    /**
+     * Empty array from deviceInfo.getChannelCounts() implies device supports arbitrary channel
+     * counts and hence we assume max channels are supported by the device.
+     */
+    private int getMaxNumberOfChannels(AudioDeviceInfo deviceInfo) {
+        int maxNumberOfChannels = MAX_CHANNELS;
+        int[] channelCounts = deviceInfo.getChannelCounts();
+        if (channelCounts.length != 0) {
+            maxNumberOfChannels = channelCounts[channelCounts.length - 1];
+            maxNumberOfChannels =
+                    (maxNumberOfChannels > MAX_CHANNELS ? MAX_CHANNELS : maxNumberOfChannels);
+        }
+        return maxNumberOfChannels;
+    }
+
+    private byte getThirdSadByteForCodecs2Through8(AudioDeviceInfo deviceInfo) {
+        /*
+         * Here, we are assuming that max bit rate is closely equals to the max sampling rate the
+         * device supports.
+         */
+        int maxSamplingRate = MAX_SAMPLING_RATE;
+        int[] samplingRatesDeviceSupports = deviceInfo.getSampleRates();
+        if (samplingRatesDeviceSupports != null && samplingRatesDeviceSupports.length != 0) {
+            Arrays.sort(samplingRatesDeviceSupports);
+            maxSamplingRate = samplingRatesDeviceSupports[samplingRatesDeviceSupports.length - 1];
+        }
+
+        return (byte) (maxSamplingRate / 8);
     }
 
     @Nullable
