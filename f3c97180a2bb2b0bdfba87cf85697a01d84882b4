@@ -16,6 +16,23 @@
       "message": "Given the approvals on ag/1970550 were also inside the TV team, I\u0027m OK with approving this.\n\n+Jsharkey FYI",
       "revId": "f3c97180a2bb2b0bdfba87cf85697a01d84882b4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4d64465_87e85f02",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1013508
+      },
+      "writtenOn": "2021-03-10T20:57:29Z",
+      "side": 1,
+      "message": "I\u0027ve +cc\u0027ed roxy@ on the bug, since she\u0027s the PM for Storage related things and can help confirm these strings.",
+      "revId": "f3c97180a2bb2b0bdfba87cf85697a01d84882b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
