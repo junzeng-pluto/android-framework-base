@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3be5ac59_395185f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1076971
+      },
+      "writtenOn": "2021-03-23T21:26:50Z",
+      "side": 1,
+      "message": "Nice, it failed on android.security.identity.cts.UserAuthTest#testUserAuth b/c aosp/1650428 wasn\u0027t included at the time the test started (I think). So retrying again since that CL since landed...",
+      "revId": "9c83ce34ae12e761137a073d0caed8a9c42c0e88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
