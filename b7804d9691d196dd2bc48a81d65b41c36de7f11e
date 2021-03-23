@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df2b7b17_329ca9ea",
+        "filename": "core/java/android/os/RecoverySystem.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1420,
+      "author": {
+        "id": 1286860
+      },
+      "writtenOn": "2021-03-23T23:35:04Z",
+      "side": 1,
+      "message": "SecurityException as well ?",
+      "range": {
+        "startLine": 1420,
+        "startChar": 35,
+        "endLine": 1420,
+        "endChar": 51
+      },
+      "revId": "b7804d9691d196dd2bc48a81d65b41c36de7f11e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
