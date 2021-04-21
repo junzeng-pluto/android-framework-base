@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "802229ab_49fa761e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1347854
+      },
+      "writtenOn": "2021-04-21T18:36:23Z",
+      "side": 1,
+      "message": "This is a clean cherry-pick from https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/13712889",
+      "revId": "1f8dc651a802bf94eaf9c02ef1dfcdbdf3d6b2d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
