@@ -29232,6 +29232,7 @@ package android.os {
   public class Binder implements android.os.IBinder {
     ctor public Binder();
     ctor public Binder(@Nullable String);
+    method public static final void addCheckedPermission(@Nullable String);
     method public void attachInterface(@Nullable android.os.IInterface, @Nullable String);
     method public static final long clearCallingIdentity();
     method public static final long clearCallingWorkSource();

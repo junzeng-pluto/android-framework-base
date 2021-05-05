@@ -290,6 +290,8 @@ public class Binder implements IBinder {
     @CriticalNative
     public static final native int getCallingPid();
 
+    public static final native void addCheckedPermission(@Nullable String permission);
+
     /**
      * Return the Linux uid assigned to the process that sent you the
      * current transaction that is being processed.  This uid can be used with

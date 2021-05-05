@@ -1996,6 +1996,7 @@ class ContextImpl extends Context {
         if (permission == null) {
             throw new IllegalArgumentException("permission is null");
         }
+	Binder.addCheckedPermission(permission);
         return PermissionManager.checkPermission(permission, pid, uid);
     }
 

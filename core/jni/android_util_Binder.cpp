@@ -954,6 +954,16 @@ static jint android_os_Binder_getCallingPid()
     return IPCThreadState::self()->getCallingPid();
 }
 
+static void android_os_Binder_addCheckedPermission(JNIEnv* env, jobject clazz, jstring permission)
+{
+    const jchar* permChars = env->GetStringChars(permission, nullptr);
+    const char16_t* rawPerm = reinterpret_cast<const char16_t*>(permChars);
+    jsize rawPermLen = env->GetStringLength(permission);
+    String16 cPerm = String16(rawPerm, rawPermLen);
+    env->ReleaseStringChars(permission, permChars);
+    IPCThreadState::self()->addCheckedPermission(cPerm);
+}
+
 static jint android_os_Binder_getCallingUid()
 {
     return IPCThreadState::self()->getCallingUid();
@@ -1071,6 +1081,7 @@ static const JNINativeMethod gBinderMethods[] = {
     { "getCallingPid", "()I", (void*)android_os_Binder_getCallingPid },
     // @CriticalNative
     { "getCallingUid", "()I", (void*)android_os_Binder_getCallingUid },
+    { "addCheckedPermission", "(Ljava/lang/String;)V", (void*)android_os_Binder_addCheckedPermission },
     // @CriticalNative
     { "isHandlingTransaction", "()Z", (void*)android_os_Binder_isHandlingTransaction },
     // @CriticalNative
