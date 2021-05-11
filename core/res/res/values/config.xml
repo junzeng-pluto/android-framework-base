@@ -4397,4 +4397,7 @@
 
     <!-- Whether to allow the caching of the SIM PIN for verification after unattended reboot -->
     <bool name="config_allow_pin_storage_for_unattended_reboot">true</bool>
+
+    <!-- Configure emergency apn -->
+    <string name="config_emergency_apn" translatable="false">sos</string>
 </resources>
