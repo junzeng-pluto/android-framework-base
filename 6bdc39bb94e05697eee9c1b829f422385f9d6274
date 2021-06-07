@@ -33,6 +33,24 @@
       "message": "Hi Timi,\n\nCan you tell me more about what you\u0027re trying to change here and why?",
       "revId": "6bdc39bb94e05697eee9c1b829f422385f9d6274",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b1dd568_b997c89c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1815899
+      },
+      "writtenOn": "2021-06-07T16:02:40Z",
+      "side": 1,
+      "message": "Hi,\nidea is to make the power-off action more consistent. Earlier it would use wrongly themed ProgressDialog for the uncrypt action, then show the (new) shutting down -screen. The ProgressDialog is mainly used for crashing systemUI.",
+      "parentUuid": "4cf47726_0f745c80",
+      "revId": "6bdc39bb94e05697eee9c1b829f422385f9d6274",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
