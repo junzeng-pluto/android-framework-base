@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d31a917_d9dc3be5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885771
+      },
+      "writtenOn": "2021-07-02T10:17:56Z",
+      "side": 1,
+      "message": "Hi, are we going to merge this CL?\nWe may need it for pi-arc branch too.\nThanks.",
+      "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
