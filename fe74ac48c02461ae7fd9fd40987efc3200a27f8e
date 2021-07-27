@@ -16,6 +16,23 @@
       "message": "Hi, are we going to merge this CL?\nWe may need it for pi-arc branch too.\nThanks.",
       "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bcce20a_19622c44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885771
+      },
+      "writtenOn": "2021-07-27T07:29:10Z",
+      "side": 1,
+      "message": "Friendly ping. We may need it for pi-arc branch too.\nWould appreciate it if we can get this reviewed. Thanks!",
+      "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
