@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d3483ba_a9f1da88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1890322
+      },
+      "writtenOn": "2021-08-02T14:32:23Z",
+      "side": 1,
+      "message": "Dear sir/madam, \nI have fixed the typos in comments of these Java files. Looking forward for your review.\n\nThank you\nMadhu",
+      "revId": "7137c7b4dfb9ffc09201248b41e5c4bfae82146d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
