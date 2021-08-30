@@ -403,6 +403,10 @@ public class TelephonyManager {
         }
     }
 
+    private String getCallingPackage() {
+        return mContext == null ? null : mContext.getPackageName();
+    }
+
     private String getAttributionTag() {
         // For legacy reasons the TelephonyManager has API for getting
         // a static instance with no context set preventing us from
@@ -15057,7 +15061,7 @@ public class TelephonyManager {
         try {
             ITelephony service = getITelephony();
             if (service != null) {
-                return service.prepareForUnattendedReboot();
+                return service.prepareForUnattendedReboot(getCallingPackage());
             }
         } catch (RemoteException e) {
             Log.e(TAG, "Telephony#prepareForUnattendedReboot RemoteException", e);
