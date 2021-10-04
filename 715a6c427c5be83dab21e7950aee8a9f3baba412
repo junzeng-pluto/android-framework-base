@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f2590c8_954896af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2021-10-04T23:16:41Z",
+      "side": 1,
+      "message": "Does this tidy flag name exist previously or will this change have to be merged simultaneously as part of the update?",
+      "revId": "715a6c427c5be83dab21e7950aee8a9f3baba412",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
