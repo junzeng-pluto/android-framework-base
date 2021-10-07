@@ -16,6 +16,41 @@
       "message": "Does this tidy flag name exist previously or will this change have to be merged simultaneously as part of the update?",
       "revId": "715a6c427c5be83dab21e7950aee8a9f3baba412",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a1e9b60_443eb09f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2021-10-07T00:37:43Z",
+      "side": 1,
+      "message": "This is a new check, but clang-tidy does not complain if the check list contains non-existing check names.",
+      "parentUuid": "0f2590c8_954896af",
+      "revId": "715a6c427c5be83dab21e7950aee8a9f3baba412",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "556e0e3b_0776e8fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2021-10-07T00:37:43Z",
+      "side": 1,
+      "message": "Friendly ping owner reviewers.\n",
+      "revId": "715a6c427c5be83dab21e7950aee8a9f3baba412",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
