@@ -160,6 +160,7 @@ import com.android.server.pm.OtaDexoptService;
 import com.android.server.pm.PackageManagerService;
 import com.android.server.pm.ShortcutService;
 import com.android.server.pm.UserManagerService;
+import com.android.server.pm.dex.IsolatedCompilationService;
 import com.android.server.pm.dex.SystemServerDexLoadReporter;
 import com.android.server.pm.verify.domain.DomainVerificationService;
 import com.android.server.policy.AppOpsPolicy;
@@ -2390,6 +2391,14 @@ public final class SystemServer implements Dumpable {
                 }
                 t.traceEnd();
             }
+
+            t.traceBegin("StartIsolatedCompilationService");
+            try {
+                IsolatedCompilationService.schedule(context);
+            } catch (Throwable e) {
+                reportWtf("starting IsolatedCompilationService", e);
+            }
+            t.traceEnd();
 
             if (!isWatch) {
                 t.traceBegin("StartPruneInstantAppsJobService");

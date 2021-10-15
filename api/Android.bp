@@ -432,6 +432,7 @@ genrule {
 genrule {
     name: "frameworks-base-api-system-server-current.txt",
     srcs: [
+        ":service-compos{.system-server.api.txt}",
         ":service-media-s{.system-server.api.txt}",
         ":service-permission{.system-server.api.txt}",
         ":non-updatable-system-server-current.txt",
@@ -459,6 +460,7 @@ genrule {
 genrule {
     name: "frameworks-base-api-system-server-removed.txt",
     srcs: [
+        ":service-compos{.system-server.removed-api.txt}",
         ":service-media-s{.system-server.removed-api.txt}",
         ":service-permission{.system-server.removed-api.txt}",
         ":non-updatable-system-server-removed.txt",

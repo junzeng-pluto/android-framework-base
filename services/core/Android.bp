@@ -122,6 +122,7 @@ java_library_static {
         "android.hardware.vibrator-V2-java",
         "app-compat-annotations",
         "framework-tethering.stubs.module_lib",
+        "service-compos.stubs.system_server",
         "service-permission.stubs.system_server",
     ],
 
