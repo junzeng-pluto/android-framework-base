@@ -105,6 +105,7 @@ filegroup {
 filegroup {
     name: "framework-connectivity-ipsec-sources",
     srcs: [
+        ":net-utils-annotations-srcs",
         "src/android/net/IIpSecService.aidl",
         "src/android/net/IpSec*.*",
     ],
@@ -128,6 +129,16 @@ filegroup {
     path: "src",
     visibility: [
         "//visibility:private",
+    ],
+}
+
+filegroup {
+    name: "net-utils-annotations-srcs",
+    srcs: [
+        "src/android/net/annotations/PolicyDirection.java",
+    ],
+    visibility: [
+        "//frameworks/base",
     ],
 }
 
