@@ -16,6 +16,24 @@
       "message": "Since RemoteException is no longer in catch(), will it better to be added into throwable ?",
       "revId": "4e671da0cff40b0d32390f6bc53ffde8498d26f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86884611_4ef707f1",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/net/DataUsageController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-27T02:23:39Z",
+      "side": 0,
+      "message": "Done\nWe change the RemoteException to RuntimeException.\nPlease refer to aosp/1931586.",
+      "parentUuid": "c40d8c54_3193126a",
+      "revId": "4e671da0cff40b0d32390f6bc53ffde8498d26f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
