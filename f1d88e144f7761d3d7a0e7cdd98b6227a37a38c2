@@ -70,6 +70,30 @@
       },
       "revId": "f1d88e144f7761d3d7a0e7cdd98b6227a37a38c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63c90b2a_290d5240",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/net/DataUsageController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1306837
+      },
+      "writtenOn": "2021-12-27T04:44:07Z",
+      "side": 1,
+      "message": "1. It seems to me the catch is not necessary as Jean mentions.\nHowever I would like to keep the behavior since this is a simple no-op refactor.\nI could send another patch to remove the catch if it is preferred.\n\n2.\nThe context is that we\u0027ll need to move data usage related code into mainline module.\nThus, we\u0027ll need to replace all hidden API usage with public ones.\nWe would like to expose these aosp/1931586 as system API.\nBut the current API linter doesn\u0027t allow us to throw RemoteException.\nThus, we\u0027ll need to change the throwing exception to RuntimeException just like other new created system APIs.\nSince at the counter-part of CL we\u0027ll not throw RemoteException anymore.\nThus, we just replace them with RuntimeException.",
+      "parentUuid": "cc5a4347_115e2f38",
+      "range": {
+        "startLine": 174,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 38
+      },
+      "revId": "f1d88e144f7761d3d7a0e7cdd98b6227a37a38c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
