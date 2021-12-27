@@ -46,6 +46,30 @@
       },
       "revId": "f1d88e144f7761d3d7a0e7cdd98b6227a37a38c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc5a4347_115e2f38",
+        "filename": "packages/SettingsLib/src/com/android/settingslib/net/DataUsageController.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1429802
+      },
+      "writtenOn": "2021-12-27T04:24:43Z",
+      "side": 1,
+      "message": "Junyu, sorry, not sure if I\u0027m right owner. \n\nYou sent this code, should you have a better understand for it? :)\nOut of curiosity, does RuntimeException cover RemoteException? or what\u0027s the intention to replace it ? Thanks.",
+      "parentUuid": "ac767ed5_6b7ad907",
+      "range": {
+        "startLine": 174,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 38
+      },
+      "revId": "f1d88e144f7761d3d7a0e7cdd98b6227a37a38c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
