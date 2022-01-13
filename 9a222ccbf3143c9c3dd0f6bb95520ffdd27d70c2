@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "273519b6_921234d6",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1221725
+      },
+      "writtenOn": "2022-01-13T22:36:32Z",
+      "side": 1,
+      "message": "Suggest putting this into the parenthesis. It\u0027s an interjection.\n\n\"a carrier-owned underlying network will still be selected (if available, at random if necessary)\".\n\nBoth are modifiers on the \"selected\"",
+      "range": {
+        "startLine": 557,
+        "startChar": 34,
+        "endLine": 557,
+        "endChar": 46
+      },
+      "revId": "9a222ccbf3143c9c3dd0f6bb95520ffdd27d70c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
