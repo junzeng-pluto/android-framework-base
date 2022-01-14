@@ -1,6 +1,24 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fcc2688_d58815d5",
+        "filename": "core/java/android/net/vcn/VcnGatewayConnectionConfig.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1297255
+      },
+      "writtenOn": "2022-01-14T00:41:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "273519b6_921234d6",
+      "revId": "9a222ccbf3143c9c3dd0f6bb95520ffdd27d70c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "273519b6_921234d6",
