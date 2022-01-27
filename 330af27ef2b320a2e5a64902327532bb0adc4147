@@ -16,6 +16,29 @@
       "message": "+1 for statspullatomservice",
       "revId": "330af27ef2b320a2e5a64902327532bb0adc4147",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae6afdcf_493b7534",
+        "filename": "packages/ConnectivityT/framework-t/src/android/app/usage/NetworkStatsManager.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1126,
+      "author": {
+        "id": 1015428
+      },
+      "writtenOn": "2022-01-27T01:08:44Z",
+      "side": 1,
+      "message": "We need to say this is for metrics. Example wording :\n\n /**\n  * Get a RAT type representative of a group of RAT types for network statistics.\n  *\n  * Collapse the given Radio Access Technology (RAT) type into a bucket that\n  * is representative of the original RAT type for network statistics. The\n  * mapping mostly corresponds to {@code TelephonyManager#NETWORK_CLASS_BIT_MASK_*}\n  * but with adaptations specific to the virtual types introduced by\n  * networks stats.\n  *\n  * @param ratType An integer defined in {@code TelephonyManager#NETWORK_TYPE_*}.\n  *\n  * @hide\n  */",
+      "range": {
+        "startLine": 1126,
+        "startChar": 4,
+        "endLine": 1126,
+        "endChar": 7
+      },
+      "revId": "330af27ef2b320a2e5a64902327532bb0adc4147",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
