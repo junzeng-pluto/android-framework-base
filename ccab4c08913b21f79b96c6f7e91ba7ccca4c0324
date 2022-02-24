@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09b6fdc5_942c1195",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-24T14:41:31Z",
+      "side": 1,
+      "message": "Should we update tests as well? Perhaps cs/android/cts/hostsidetests/incident/src/com/android/server/cts/DiskStatsProtoTest.java or cs/android/frameworks/base/services/tests/servicestests/src/com/android/server/storage/DiskStatsLoggingServiceTest.java are relevant?",
+      "revId": "ccab4c08913b21f79b96c6f7e91ba7ccca4c0324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d86e1744_f2c37d2e",
+        "filename": "core/java/android/os/Environment.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1108,
+      "author": {
+        "id": 1061164
+      },
+      "writtenOn": "2022-02-24T14:41:31Z",
+      "side": 1,
+      "message": "You want to add @hide in the javadoc. This shouldn\u0027t be a public API for 3p app to use. If you do that, then the change to current.txt can be reverted.",
+      "revId": "ccab4c08913b21f79b96c6f7e91ba7ccca4c0324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
