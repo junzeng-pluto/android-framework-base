@@ -22,6 +22,30 @@
       },
       "revId": "5b3dfeb36e1e409db321fee78da04e3fe823152a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0980551b_d7024224",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1929300
+      },
+      "writtenOn": "2022-02-24T17:58:35Z",
+      "side": 1,
+      "message": "Yes, dumpsys shows metadata info now, as well as the stats_testdrive command from the StatsPullAtomService class. I expanded the CL Test section.",
+      "parentUuid": "29a604ff_8097675e",
+      "range": {
+        "startLine": 10,
+        "startChar": 6,
+        "endLine": 10,
+        "endChar": 18
+      },
+      "revId": "5b3dfeb36e1e409db321fee78da04e3fe823152a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
