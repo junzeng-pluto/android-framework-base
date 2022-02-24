@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ee352310_b813072f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1929300
+      },
+      "writtenOn": "2022-02-24T15:52:35Z",
+      "side": 1,
+      "message": "From what I can tell, the DiskStatsLoggingService does not collect information on the partition sizes. The DiskStatsLoggingService generates the diskstats_cache.json report containing information on app and file sizes. The DiskStatsService takes the json file, adds partition information and dumps everything on the terminal.\n\nAll of the above is to say I think the DiskStatsLoggingServiceTest is not the right place to add more tests, the right place is the DiskStatsProtoTest. However, there is no need to update the DiskStatsProtoTest, because new partitions are picked up automatically in this loop\nhttp://cs/android/cts/hostsidetests/incident/src/com/android/server/cts/DiskStatsProtoTest.java;l\u003d57-59;rcl\u003d07a1a47851f5df7ffe762c2f7d0b3abdcd4b78dd",
+      "parentUuid": "09b6fdc5_942c1195",
+      "revId": "ccab4c08913b21f79b96c6f7e91ba7ccca4c0324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d86e1744_f2c37d2e",
         "filename": "core/java/android/os/Environment.java",
         "patchSetId": 7
@@ -31,6 +49,24 @@
       "writtenOn": "2022-02-24T14:41:31Z",
       "side": 1,
       "message": "You want to add @hide in the javadoc. This shouldn\u0027t be a public API for 3p app to use. If you do that, then the change to current.txt can be reverted.",
+      "revId": "ccab4c08913b21f79b96c6f7e91ba7ccca4c0324",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e141a16_e66e7a0a",
+        "filename": "core/java/android/os/Environment.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 1108,
+      "author": {
+        "id": 1929300
+      },
+      "writtenOn": "2022-02-24T15:52:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d86e1744_f2c37d2e",
       "revId": "ccab4c08913b21f79b96c6f7e91ba7ccca4c0324",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
