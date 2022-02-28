@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3a19a1a_1a1a4ca2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2022-02-28T22:17:54Z",
+      "side": 1,
+      "message": "Owners for DiskStatsService.java",
+      "revId": "cafcb173039f5a420fc289bbe2a9283a262debb5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
