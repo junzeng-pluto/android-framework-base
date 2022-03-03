@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f5560a9_bc54da89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1929016
+      },
+      "writtenOn": "2022-03-03T13:29:40Z",
+      "side": 1,
+      "message": "fix the result when Adj \u003e visible",
+      "revId": "1cb29579b40ca63c09a573446e82222b7dff774c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
