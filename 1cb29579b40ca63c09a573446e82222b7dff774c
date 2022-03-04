@@ -33,6 +33,23 @@
       "message": "Will defer to Jing",
       "revId": "1cb29579b40ca63c09a573446e82222b7dff774c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbabc7db_be1afd7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1929016
+      },
+      "writtenOn": "2022-03-04T15:36:05Z",
+      "side": 1,
+      "message": "Hi, Mr Jing Ji, please help to check the Robot result, thanks!",
+      "revId": "1cb29579b40ca63c09a573446e82222b7dff774c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
