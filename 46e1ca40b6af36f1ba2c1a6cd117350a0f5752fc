@@ -22,6 +22,30 @@
       },
       "revId": "46e1ca40b6af36f1ba2c1a6cd117350a0f5752fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6dbbac8_ee10857a",
+        "filename": "core/java/android/os/IBinder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-03-08T18:57:11Z",
+      "side": 1,
+      "message": "it would be an exception (not UNKNOWN_TRANSACTION)",
+      "parentUuid": "aabcb1a3_006f0f24",
+      "range": {
+        "startLine": 296,
+        "startChar": 20,
+        "endLine": 297,
+        "endChar": 16
+      },
+      "revId": "46e1ca40b6af36f1ba2c1a6cd117350a0f5752fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
