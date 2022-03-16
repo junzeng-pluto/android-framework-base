@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b25ac01f_8edac886",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "Nit: suggest s/get/make/ because this method never gets an object that already exists, it always returns a new object.",
+      "range": {
+        "startLine": 474,
+        "startChar": 44,
+        "endLine": 474,
+        "endChar": 47
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43351546_c99d0882",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "Enables an Ethernet interface.",
+      "range": {
+        "startLine": 536,
+        "startChar": 7,
+        "endLine": 536,
+        "endChar": 47
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74ee1ecf_9f649ee4",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 538,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "interface is successfully enabled",
+      "range": {
+        "startLine": 538,
+        "startChar": 16,
+        "endLine": 538,
+        "endChar": 46
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cc86d76_31985bba",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "that was enabled",
+      "range": {
+        "startLine": 539,
+        "startChar": 17,
+        "endLine": 539,
+        "endChar": 30
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc7fd538_05aa7f2c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "enable the interface",
+      "range": {
+        "startLine": 540,
+        "startChar": 23,
+        "endLine": 540,
+        "endChar": 46
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1115edd_d557980c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 573,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "Disables an Ethernet interface.",
+      "range": {
+        "startLine": 573,
+        "startChar": 7,
+        "endLine": 573,
+        "endChar": 49
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bd59a22_4178607e",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 1000835
+      },
+      "writtenOn": "2022-03-16T11:31:54Z",
+      "side": 1,
+      "message": "interface is successfully disabled",
+      "range": {
+        "startLine": 575,
+        "startChar": 16,
+        "endLine": 575,
+        "endChar": 48
+      },
+      "revId": "8b50136d61a9bddd4bde772a04ed23ca0c7873ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
