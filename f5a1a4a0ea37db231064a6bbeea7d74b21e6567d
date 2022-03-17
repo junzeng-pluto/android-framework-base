@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca94d299_272d1acc",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "Thanks! I checked for other API methods accepting OutcomeReceivers and they all seem to be consistently named \"callback\"; renamed it accordingly.",
+      "parentUuid": "a17e2c76_09c9c4c9",
+      "range": {
+        "startLine": 506,
+        "startChar": 14,
+        "endLine": 506,
+        "endChar": 22
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3d3d0ddb_a9247662",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "954295fb_8defc410",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "Agreed, but should go in its own CL",
+      "parentUuid": "3d3d0ddb_a9247662",
+      "range": {
+        "startLine": 510,
+        "startChar": 45,
+        "endLine": 510,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e26a4d82_3f53f285",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-03-17T02:17:43Z",
       "side": 1,
       "message": "remove \"was\"",
+      "range": {
+        "startLine": 539,
+        "startChar": 17,
+        "endLine": 539,
+        "endChar": 20
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "719ad303_83f14cc6",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "rewritten in next CL",
+      "parentUuid": "e26a4d82_3f53f285",
       "range": {
         "startLine": 539,
         "startChar": 17,
@@ -140,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a22ff0f_e9187fe0",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "Yes, but not in this CL. It needs to be removed alongside the change in the service.",
+      "parentUuid": "8f1ea8ad_6fb3805a",
+      "range": {
+        "startLine": 557,
+        "startChar": 4,
+        "endLine": 557,
+        "endChar": 55
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe74f036_133d2cb7",
@@ -153,6 +249,30 @@
       "writtenOn": "2022-03-17T02:17:43Z",
       "side": 1,
       "message": "remove \"was\"",
+      "range": {
+        "startLine": 576,
+        "startChar": 17,
+        "endLine": 576,
+        "endChar": 20
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af6b5a7d_c5aace1b",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 576,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "I rewrote the descriptions when I changed the function name in the next CL.",
+      "parentUuid": "fe74f036_133d2cb7",
       "range": {
         "startLine": 576,
         "startChar": 17,
@@ -223,6 +343,30 @@
       "writtenOn": "2022-03-17T02:17:43Z",
       "side": 1,
       "message": "Can remove (can be in a separate CL if desired).",
+      "range": {
+        "startLine": 594,
+        "startChar": 4,
+        "endLine": 594,
+        "endChar": 55
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05687658_6af2c17a",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1594463
+      },
+      "writtenOn": "2022-03-17T07:36:34Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "74b2c96e_759ffd38",
       "range": {
         "startLine": 594,
         "startChar": 4,
