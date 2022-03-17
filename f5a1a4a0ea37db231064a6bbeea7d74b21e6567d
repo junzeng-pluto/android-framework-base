@@ -93,6 +93,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "90477ad6_43aeb0e7",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:37:09Z",
+      "side": 1,
+      "message": "Looks like this is addressed in https://r.android.com/2028166.",
+      "parentUuid": "49990f97_6d80ac9c",
+      "range": {
+        "startLine": 549,
+        "startChar": 60,
+        "endLine": 549,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8f1ea8ad_6fb3805a",
@@ -152,6 +176,30 @@
       "writtenOn": "2022-03-17T02:17:43Z",
       "side": 1,
       "message": "Another old comment for auto only.",
+      "range": {
+        "startLine": 586,
+        "startChar": 60,
+        "endLine": 586,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96b62b17_b8611c71",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:37:09Z",
+      "side": 1,
+      "message": "Looks like this is addressed in https://r.android.com/2028166.",
+      "parentUuid": "105788ce_3fe130a9",
       "range": {
         "startLine": 586,
         "startChar": 60,
