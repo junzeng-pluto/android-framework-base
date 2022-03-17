@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a17e2c76_09c9c4c9",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "I\u0027m not sure how API council will feel about using \"receiver\" in the naming (Lorenzo will be sure to know more). The general guidance I\u0027ve had is to name it a \"listener\" if it supports a single event and if multiple, name it a \"callback\u0027. Receiver may also give the wrong impression given Broadcast receivers. \n\nIn fact, there used to be a doc on it in API guidelines that doesn\u0027t appear to exist anymore:\nhttp://go/android-api-guidelines#1-use-listener-for-single-method-interfaces-callback-otherwise\n\nThe below still exists however and one could infer naming from it:\nhttps://g3doc.corp.google.com/company/teams/android-api-council/guidelines/index.md?cl\u003dhead#callbacks\n\nIn any case, my suggestion with param naming would be to keep this named \u0027listener\u0027 but you can always follow-up with Lorenzo to confirm if he thinks this will be an issue or not.",
+      "range": {
+        "startLine": 506,
+        "startChar": 14,
+        "endLine": 506,
+        "endChar": 22
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d3d0ddb_a9247662",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "May as well update these comments as well (or could be a separate CL if you like).",
+      "range": {
+        "startLine": 510,
+        "startChar": 45,
+        "endLine": 510,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e26a4d82_3f53f285",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "remove \"was\"",
+      "range": {
+        "startLine": 539,
+        "startChar": 17,
+        "endLine": 539,
+        "endChar": 20
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49990f97_6d80ac9c",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "Another old comment for auto only.",
+      "range": {
+        "startLine": 549,
+        "startChar": 60,
+        "endLine": 549,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f1ea8ad_6fb3805a",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "Can remove (can be in a separate CL if desired).",
+      "range": {
+        "startLine": 557,
+        "startChar": 4,
+        "endLine": 557,
+        "endChar": 55
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe74f036_133d2cb7",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 576,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "remove \"was\"",
+      "range": {
+        "startLine": 576,
+        "startChar": 17,
+        "endLine": 576,
+        "endChar": 20
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "105788ce_3fe130a9",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "Another old comment for auto only.",
+      "range": {
+        "startLine": 586,
+        "startChar": 60,
+        "endLine": 586,
+        "endChar": 81
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74b2c96e_759ffd38",
+        "filename": "packages/ConnectivityT/framework-t/src/android/net/EthernetManager.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 594,
+      "author": {
+        "id": 1470463
+      },
+      "writtenOn": "2022-03-17T02:17:43Z",
+      "side": 1,
+      "message": "Can remove (can be in a separate CL if desired).",
+      "range": {
+        "startLine": 594,
+        "startChar": 4,
+        "endLine": 594,
+        "endChar": 55
+      },
+      "revId": "f5a1a4a0ea37db231064a6bbeea7d74b21e6567d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
