@@ -39,6 +39,30 @@
       },
       "revId": "c8e95b9329d40bd0c35e58dd60185c97d940cebe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fdaaf15_604c87d1",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1386,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2022-04-20T17:11:43Z",
+      "side": 1,
+      "message": "Empirically it\u0027s not valid anymore. See b/228390898#comment22.\n\nSee also b/227482437 . Explicitly adding cferris here to confirm, but there is definitely an effort to allow 64-bit-only devices for T, so this makes sense to me.",
+      "parentUuid": "ad1c295b_52e3af2a",
+      "range": {
+        "startLine": 1386,
+        "startChar": 24,
+        "endLine": 1386,
+        "endChar": 41
+      },
+      "revId": "c8e95b9329d40bd0c35e58dd60185c97d940cebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
