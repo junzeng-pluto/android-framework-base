@@ -63,6 +63,30 @@
       },
       "revId": "c8e95b9329d40bd0c35e58dd60185c97d940cebe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "267d787d_52788710",
+        "filename": "services/java/com/android/server/SystemServer.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1386,
+      "author": {
+        "id": 1061144
+      },
+      "writtenOn": "2022-04-20T17:36:27Z",
+      "side": 1,
+      "message": "Makes sense to me as well.",
+      "parentUuid": "3fdaaf15_604c87d1",
+      "range": {
+        "startLine": 1386,
+        "startChar": 24,
+        "endLine": 1386,
+        "endChar": 41
+      },
+      "revId": "c8e95b9329d40bd0c35e58dd60185c97d940cebe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
