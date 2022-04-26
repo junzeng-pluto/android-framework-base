@@ -52,4 +52,7 @@ cc_fuzz {
             ],
         },
     },
+    fuzz_config: {
+       cc: ["zyy@google.com"],
+    },
 }
