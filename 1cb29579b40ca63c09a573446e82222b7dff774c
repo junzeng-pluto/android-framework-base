@@ -50,6 +50,23 @@
       "message": "Hi, Mr Jing Ji, please help to check the Robot result, thanks!",
       "revId": "1cb29579b40ca63c09a573446e82222b7dff774c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9faa242a_c909590d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1929016
+      },
+      "writtenOn": "2022-04-28T10:38:20Z",
+      "side": 1,
+      "message": "Hi, Mr Jing Ji, please help to check the Presubmit-Verified, thanks!",
+      "revId": "1cb29579b40ca63c09a573446e82222b7dff774c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
