@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f15d8ee_42547882",
+        "filename": "core/java/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1932329
+      },
+      "writtenOn": "2022-05-20T20:15:38Z",
+      "side": 1,
+      "message": "I was hoping to just add this to `framework-core-sources`, but that causes missing file errors. I\u0027ll remove this filegroup if I can\u0027t get it to work that way.",
+      "revId": "58eb7da1dcb63783e4c423282ba8e9506c3b0050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
