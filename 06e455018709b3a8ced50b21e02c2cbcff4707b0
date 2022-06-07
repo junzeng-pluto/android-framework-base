@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6b62328_59f351fd",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2022-06-07T00:13:42Z",
+      "side": 1,
+      "message": "I wonder if this @hide annotation is still attached to EX_HAS_NOTED_APPOPS_REPLY_HEADER. I guess not. Could you move the added sentences into the existing javadoc comment? (or as a separate inline comment, but \"before\" the javadoc comment)",
+      "range": {
+        "startLine": 349,
+        "startChar": 4,
+        "endLine": 349,
+        "endChar": 16
+      },
+      "revId": "06e455018709b3a8ced50b21e02c2cbcff4707b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
