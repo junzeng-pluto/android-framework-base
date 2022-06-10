@@ -70,6 +70,30 @@
       },
       "revId": "06e455018709b3a8ced50b21e02c2cbcff4707b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84a8cf4b_88135e88",
+        "filename": "core/java/android/os/Parcel.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 349,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2022-06-10T17:40:46Z",
+      "side": 1,
+      "message": "I also tested locally :)",
+      "parentUuid": "96d8b207_20780325",
+      "range": {
+        "startLine": 349,
+        "startChar": 4,
+        "endLine": 349,
+        "endChar": 16
+      },
+      "revId": "06e455018709b3a8ced50b21e02c2cbcff4707b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
