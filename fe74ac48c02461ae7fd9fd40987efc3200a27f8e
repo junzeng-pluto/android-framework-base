@@ -33,6 +33,23 @@
       "message": "Friendly ping. We may need it for pi-arc branch too.\nWould appreciate it if we can get this reviewed. Thanks!",
       "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c36e61e_cb3749ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885771
+      },
+      "writtenOn": "2022-08-02T06:50:22Z",
+      "side": 1,
+      "message": "+ risan@",
+      "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
