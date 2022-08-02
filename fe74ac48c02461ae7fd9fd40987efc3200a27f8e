@@ -50,6 +50,24 @@
       "message": "+ risan@",
       "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b41eca1e_be6107c7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885771
+      },
+      "writtenOn": "2022-08-02T07:03:28Z",
+      "side": 1,
+      "message": "Risan, I think we came across this in https://b.corp.google.com/issues/189106370#comment23. It may be irrelevant now. But please take a look. Thanks!",
+      "parentUuid": "6c36e61e_cb3749ba",
+      "revId": "fe74ac48c02461ae7fd9fd40987efc3200a27f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
