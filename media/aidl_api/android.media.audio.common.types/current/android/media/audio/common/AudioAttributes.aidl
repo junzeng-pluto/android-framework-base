@@ -38,5 +38,5 @@ parcelable AudioAttributes {
   android.media.audio.common.AudioUsage usage = android.media.audio.common.AudioUsage.UNKNOWN;
   android.media.audio.common.AudioSource source = android.media.audio.common.AudioSource.DEFAULT;
   int flags = 0;
-  @utf8InCpp String[] tags;
+  @nullable @utf8InCpp String[] tags;
 }

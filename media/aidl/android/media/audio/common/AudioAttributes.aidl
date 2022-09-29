@@ -55,5 +55,5 @@ parcelable AudioAttributes {
      * three characters, and must go directly after the "VX_" prefix.
      * For example: "VX_MYCOMPANY_VR".
      */
-    @utf8InCpp String[] tags;
+    @nullable @utf8InCpp String[] tags;
 }
