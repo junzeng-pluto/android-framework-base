@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "782fd666_08caf306",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/fullscreen/FullscreenTaskListener.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1109308
+      },
+      "writtenOn": "2022-10-12T14:30:58Z",
+      "side": 1,
+      "message": "Is it because the task disappeared before mSyncQueue had a chance to run it?",
+      "revId": "ea56682550b0fb1dabc20fc87ad41ca23ca921c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
