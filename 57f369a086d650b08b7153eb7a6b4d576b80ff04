@@ -16,6 +16,24 @@
       "message": "This should wait for change 2359442 and change 2362830",
       "revId": "57f369a086d650b08b7153eb7a6b4d576b80ff04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb906268_e614d652",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005970
+      },
+      "writtenOn": "2022-12-16T23:09:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cb908ee_e8653f5e",
+      "revId": "57f369a086d650b08b7153eb7a6b4d576b80ff04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
