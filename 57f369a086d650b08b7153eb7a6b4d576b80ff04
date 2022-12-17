@@ -34,6 +34,29 @@
       "parentUuid": "4cb908ee_e8653f5e",
       "revId": "57f369a086d650b08b7153eb7a6b4d576b80ff04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b86569f_ed0a030b",
+        "filename": "media/jni/android_media_MediaCodec.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1288,
+      "author": {
+        "id": 1902075
+      },
+      "writtenOn": "2022-12-17T00:02:28Z",
+      "side": 1,
+      "message": "Does this constructor exist for MediaCodec$CryptoException?",
+      "range": {
+        "startLine": 1288,
+        "startChar": 49,
+        "endLine": 1288,
+        "endChar": 76
+      },
+      "revId": "57f369a086d650b08b7153eb7a6b4d576b80ff04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
