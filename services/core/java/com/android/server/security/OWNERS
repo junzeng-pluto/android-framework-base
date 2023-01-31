@@ -2,3 +2,4 @@
 
 per-file *AttestationVerification* = file:/core/java/android/security/attestationverification/OWNERS
 per-file FileIntegrity*.java = victorhsieh@google.com
+per-file KeyChainSystemService.java = file:/core/java/android/app/admin/EnterprisePlatformSecurity_OWNERS
