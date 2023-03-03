@@ -8044,6 +8044,10 @@ public class CarrierConfigManager {
         /** Server is authenticated using its certificate. */
         public static final int AUTHENTICATION_METHOD_CERT = 1;
 
+        /** Controls if the UE supports N1_MODE_CAPABILITY payload in IKE_AUTH message */
+        public static final String KEY_SUPPORTS_N1_MODE_CAPABILITY_BOOL =
+                KEY_PREFIX + "supports_n1_mode_capability_bool";
+
         /** @hide */
         @IntDef({
             EPDG_ADDRESS_STATIC,
@@ -8210,6 +8214,7 @@ public class CarrierConfigManager {
             defaults.putInt(KEY_EPDG_PCO_ID_IPV4_INT, 0);
             defaults.putBoolean(KEY_SUPPORTS_EAP_AKA_FAST_REAUTH_BOOL, false);
             defaults.putInt(KEY_EPDG_ADDRESS_IP_TYPE_PREFERENCE_INT, EPDG_ADDRESS_IPV4_PREFERRED);
+            defaults.putBoolean(KEY_SUPPORTS_N1_MODE_CAPABILITY_BOOL, true);
             return defaults;
         }
     }
