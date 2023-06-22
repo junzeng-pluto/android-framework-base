@@ -16,6 +16,24 @@
       "message": "Can we update this file as well?\n/base/services/companion/OWNERS",
       "revId": "b966f1c89ee8e49f92e746442f2de8229392a137",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39d4843b_c188b8e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1860436
+      },
+      "writtenOn": "2023-06-22T18:53:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61a3d705_ca3ed77e",
+      "revId": "b966f1c89ee8e49f92e746442f2de8229392a137",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
