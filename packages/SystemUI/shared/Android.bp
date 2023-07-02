@@ -63,6 +63,7 @@ android_library {
     resource_dirs: [
         "res",
     ],
+    static_kotlin_stdlib: false,
     min_sdk_version: "current",
     plugins: ["dagger2-compiler"],
     kotlincflags: ["-Xjvm-default=enable"],
