@@ -39,6 +39,30 @@
       },
       "revId": "04a8f3d7c0f5f45e0c76ff64fa6c71a80a3dd4e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb887c5e_973eb30e",
+        "filename": "services/core/java/com/android/server/am/ProcessServiceRecord.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1900860
+      },
+      "writtenOn": "2023-08-01T08:57:36Z",
+      "side": 1,
+      "message": "sorry,i ignored this code.\n\n            // Don\u0027t set hasAboveClient if binding to self to prevent modifyRawOomAdj() from\n            // dropping the process\u0027 adjustment level.\n            if (b.client !\u003d s.app \u0026\u0026 (c.flags \u0026 Context.BIND_ABOVE_CLIENT) !\u003d 0) {\n                clientPsr.setHasAboveClient(true);\n            }```suggestion\n                    \u0026\u0026 cr.binding.service.app.mServices \u003d\u003d this;\n```\n\nignored my comment.",
+      "parentUuid": "1d87ba13_0592b80a",
+      "range": {
+        "startLine": 263,
+        "startChar": 23,
+        "endLine": 263,
+        "endChar": 34
+      },
+      "revId": "04a8f3d7c0f5f45e0c76ff64fa6c71a80a3dd4e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
