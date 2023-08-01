@@ -16,6 +16,29 @@
       "message": "@jji@google.com, feel free to commandeer this CL if that makes it easier to merge; otherwise please let me know if I need to add the Merged-In: tag. Thanks!",
       "revId": "04a8f3d7c0f5f45e0c76ff64fa6c71a80a3dd4e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d87ba13_0592b80a",
+        "filename": "services/core/java/com/android/server/am/ProcessServiceRecord.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1900860
+      },
+      "writtenOn": "2023-08-01T08:42:34Z",
+      "side": 1,
+      "message": "Sorry，I have a doubt why not use cr.binding.client.mServices，the client value Who has started/bound the service.\n\n26   */\n27  final class AppBindRecord {\n28      final ServiceRecord service;    // The running service.\n29      final IntentBindRecord intent;  // The intent we are bound to.\n30      final ProcessRecord client;     // Who has started/bound the service.\n31      final ProcessRecord attributedClient; // The binding was done by the system on behalf",
+      "range": {
+        "startLine": 263,
+        "startChar": 23,
+        "endLine": 263,
+        "endChar": 34
+      },
+      "revId": "04a8f3d7c0f5f45e0c76ff64fa6c71a80a3dd4e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
