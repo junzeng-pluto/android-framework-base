@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0de81d97_342ef783",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1609802
+      },
+      "writtenOn": "2023-08-03T14:33:56Z",
+      "side": 1,
+      "message": "Pure CP from internal to aosp for UDC FRs. Thanks!",
+      "revId": "ce1a6de8a921359fdf1f40d232ac55e7eb35037c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
