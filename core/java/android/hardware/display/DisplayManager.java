@@ -1446,7 +1446,7 @@ public final class DisplayManager {
          * higher refresh rates.
          *
          * @see android.provider.DeviceConfig#NAMESPACE_DISPLAY_MANAGER
-         * @see android.R.array#config_highRefreshRateBlacklist
+         * @see android.R.array#config_highRefreshRateDenylist
          * @hide
          */
         String KEY_HIGH_REFRESH_RATE_BLACKLIST = "high_refresh_rate_blacklist";
