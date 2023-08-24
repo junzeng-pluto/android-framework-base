@@ -812,35 +812,36 @@ public final class CachedAppOptimizer {
     private void updateUseFreezer() {
         final String configOverride = Settings.Global.getString(mAm.mContext.getContentResolver(),
                 Settings.Global.CACHED_APPS_FREEZER_ENABLED);
-
+        boolean tmpUseFreezer;
         if ("disabled".equals(configOverride)) {
-            mUseFreezer = false;
+            tmpUseFreezer = false;
         } else if ("enabled".equals(configOverride)
                 || DeviceConfig.getBoolean(DeviceConfig.NAMESPACE_ACTIVITY_MANAGER_NATIVE_BOOT,
                     KEY_USE_FREEZER, DEFAULT_USE_FREEZER)) {
-            mUseFreezer = isFreezerSupported();
+            tmpUseFreezer = isFreezerSupported();
             updateFreezerDebounceTimeout();
         } else {
-            mUseFreezer = false;
+            tmpUseFreezer = false;
         }
-
-        final boolean useFreezer = mUseFreezer;
+        final boolean useFreezer = tmpUseFreezer;
         // enableFreezer() would need the global ActivityManagerService lock, post it.
         mAm.mHandler.post(() -> {
+            synchronized (mPhenotypeFlagLock) {
+                mUseFreezer = useFreezer;
+                if (useFreezer) {
+                    if (!mCachedAppOptimizerThread.isAlive()) {
+                        mCachedAppOptimizerThread.start();
+                    }
+                    if (mFreezeHandler == null) {
+                        mFreezeHandler = new FreezeHandler();
+                    }
+                    Process.setThreadGroupAndCpuset(mCachedAppOptimizerThread.getThreadId(),
+                            mCompactionPriority);
+                }
+            }
             if (useFreezer) {
                 Slog.d(TAG_AM, "Freezer enabled");
                 enableFreezer(true);
-
-                if (!mCachedAppOptimizerThread.isAlive()) {
-                    mCachedAppOptimizerThread.start();
-                }
-
-                if (mFreezeHandler == null) {
-                    mFreezeHandler = new FreezeHandler();
-                }
-
-                Process.setThreadGroupAndCpuset(mCachedAppOptimizerThread.getThreadId(),
-                        Process.THREAD_GROUP_SYSTEM);
             } else {
                 Slog.d(TAG_AM, "Freezer disabled");
                 enableFreezer(false);
