@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "31417f13_5ba426d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059880
+      },
+      "writtenOn": "2023-09-19T10:54:57Z",
+      "side": 1,
+      "message": "If the user uses face authentication, I would imagine that we\u0027d want to show the camera in that case?\nWhen is this refreshed, does it actually listen to a flow of the depending state?\n+ Ale who did a lot of affordance work here.",
+      "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
