@@ -16,6 +16,29 @@
       "message": "If the user uses face authentication, I would imagine that we\u0027d want to show the camera in that case?\nWhen is this refreshed, does it actually listen to a flow of the depending state?\n+ Ale who did a lot of affordance work here.",
       "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17bbfef8_26c834fb",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/data/quickaffordance/CameraQuickAffordanceConfig.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1996295
+      },
+      "writtenOn": "2023-09-19T16:29:26Z",
+      "side": 1,
+      "message": "Can the result of `isLaunchable()` be different at different points in time? For example, if the user changed a setting, would the next call to `isLaunchable()` return a different value? If so, we should probably generate a `Flow` that emits the latest value of `isLaunchable()`.\n\nAt a glance, it doesn\u0027t seem like `DevicePolicyManager` offers a listener/callback API so I\u0027m not sure how we could do that, I wonder if there\u0027s an underlying setting that we could observe instead.",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 0
+      },
+      "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
