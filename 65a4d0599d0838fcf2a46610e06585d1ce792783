@@ -87,6 +87,30 @@
       },
       "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf35a284_c8f0a8bf",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/data/quickaffordance/CameraQuickAffordanceConfig.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-09-20T21:32:32Z",
+      "side": 1,
+      "message": "thanks, seems that TreeHugger needs help to submit here",
+      "parentUuid": "e678e3c3_0b575f7e",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 0
+      },
+      "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
