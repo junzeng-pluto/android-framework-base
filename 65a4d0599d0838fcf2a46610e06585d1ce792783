@@ -39,6 +39,30 @@
       },
       "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f701e89a_3a89666f",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/data/quickaffordance/CameraQuickAffordanceConfig.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1221112
+      },
+      "writtenOn": "2023-09-20T12:41:19Z",
+      "side": 1,
+      "message": "This does normally not change after a device policy has been setup, a user cannot set this in Settings, it is locked to a device admin. If a device admin uses DevicePolicyManager to disable secure camera, the camera affordance will be removed next time a user gets in lockscreen. I believe this follows https://developer.android.com/reference/android/app/admin/DevicePolicyManager#KEYGUARD_DISABLE_SECURE_CAMERA",
+      "parentUuid": "17bbfef8_26c834fb",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 0
+      },
+      "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
