@@ -63,6 +63,30 @@
       },
       "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e678e3c3_0b575f7e",
+        "filename": "packages/SystemUI/src/com/android/systemui/keyguard/data/quickaffordance/CameraQuickAffordanceConfig.kt",
+        "patchSetId": 3
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1996295
+      },
+      "writtenOn": "2023-09-20T17:30:37Z",
+      "side": 1,
+      "message": "Since `isLaunchable` cannot change without a device reboot, the current solution looks complete 😊 thank you for explaining.",
+      "parentUuid": "f701e89a_3a89666f",
+      "range": {
+        "startLine": 62,
+        "startChar": 0,
+        "endLine": 77,
+        "endChar": 0
+      },
+      "revId": "65a4d0599d0838fcf2a46610e06585d1ce792783",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
