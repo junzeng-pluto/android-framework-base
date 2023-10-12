@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b072160_4bdf3a9b",
+        "filename": "core/java/android/view/ViewConfiguration.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-10-12T08:57:38Z",
+      "side": 1,
+      "message": "we should include the time units in the name via _ms suffix if milliseconds.\nalos if those are read only properties the prefix should be ro.\nro.key_repeat_delay_ms",
+      "range": {
+        "startLine": 680,
+        "startChar": 44,
+        "endLine": 680,
+        "endChar": 60
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af22d643_e0c8ec7e",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3198,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-10-12T08:57:38Z",
+      "side": 1,
+      "message": "dynamic_key_repeat_delay_ms",
+      "range": {
+        "startLine": 3198,
+        "startChar": 38,
+        "endLine": 3198,
+        "endChar": 62
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9052edae_fc93e6ed",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3469,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2023-10-12T08:57:38Z",
+      "side": 1,
+      "message": "ro ?",
+      "range": {
+        "startLine": 3469,
+        "startChar": 52,
+        "endLine": 3469,
+        "endChar": 55
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
