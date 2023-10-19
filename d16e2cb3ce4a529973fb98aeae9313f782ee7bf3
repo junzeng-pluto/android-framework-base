@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6736b2f9_4a30d5b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005646
+      },
+      "writtenOn": "2023-10-19T20:51:37Z",
+      "side": 1,
+      "message": "Rebased and stacked on top of a revert^2 of the original patch (aosp/2577299).\n\nI think having the fix for the same-process binding issue is worthwhile. For example, we recently found that one of our apps had its OOM priority inadvertently reduced (because there was a code path where it was binding to a service within the same process using `BIND_ABOVE_CLIENT`), which had a non-negligible impact on its reliability metrics; chances are there are other cases like that in the wild.",
+      "revId": "d16e2cb3ce4a529973fb98aeae9313f782ee7bf3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
