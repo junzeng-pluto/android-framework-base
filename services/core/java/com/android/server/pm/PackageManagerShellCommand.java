@@ -1780,7 +1780,6 @@ class PackageManagerShellCommand extends ShellCommand {
         String checkProfilesRaw = null;
         boolean secondaryDex = false;
         String split = null;
-        boolean compileLayouts = false;
 
         String opt;
         while ((opt = getNextOption()) != null) {
@@ -1799,9 +1798,6 @@ class PackageManagerShellCommand extends ShellCommand {
                     break;
                 case "-r":
                     compilationReason = getNextArgRequired();
-                    break;
-                case "--compile-layouts":
-                    compileLayouts = true;
                     break;
                 case "--check-prof":
                     checkProfilesRaw = getNextArgRequired();
@@ -1836,14 +1832,10 @@ class PackageManagerShellCommand extends ShellCommand {
 
         final boolean compilerFilterGiven = compilerFilter != null;
         final boolean compilationReasonGiven = compilationReason != null;
-        // Make sure exactly one of -m, -r, or --compile-layouts is given.
-        if ((!compilerFilterGiven && !compilationReasonGiven && !compileLayouts)
-            || (!compilerFilterGiven && compilationReasonGiven && compileLayouts)
-            || (compilerFilterGiven && !compilationReasonGiven && compileLayouts)
-            || (compilerFilterGiven && compilationReasonGiven && !compileLayouts)
-            || (compilerFilterGiven && compilationReasonGiven && compileLayouts)) {
+        // Make sure exactly one of -m or -r is given.
+        if (compilerFilterGiven == compilationReasonGiven) {
             pw.println("Must specify exactly one of compilation filter (\"-m\"), compilation " +
-                    "reason (\"-r\"), or compile layouts (\"--compile-layouts\")");
+                    "reason (\"-r\")");
             return 1;
         }
 
@@ -1908,19 +1900,12 @@ class PackageManagerShellCommand extends ShellCommand {
                 pw.flush();
             }
 
-            boolean result = true;
-            if (compileLayouts) {
-                PackageManagerInternal internal = LocalServices.getService(
-                        PackageManagerInternal.class);
-                result = internal.compileLayouts(packageName);
-            } else {
-                result = secondaryDex
+            boolean result = secondaryDex
                     ? mInterface.performDexOptSecondary(packageName,
                             targetCompilerFilter, forceCompilation)
                     : mInterface.performDexOptMode(packageName,
                             checkProfiles, targetCompilerFilter, forceCompilation,
                             true /* bootComplete */, split);
-            }
             if (!result) {
                 failedPackages.add(packageName);
             }
@@ -3931,7 +3916,8 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("    Prints all system libraries.");
         pw.println("");
         pw.println("  list packages [-f] [-d] [-e] [-s] [-3] [-i] [-l] [-u] [-U] ");
-        pw.println("      [--show-versioncode] [--apex-only] [--uid UID] [--user USER_ID] [FILTER]");
+        pw.println(
+                "      [--show-versioncode] [--apex-only] [--uid UID] [--user USER_ID] [FILTER]");
         pw.println("    Prints all packages; optionally only those whose name contains");
         pw.println("    the text in FILTER.  Options are:");
         pw.println("      -f: see their associated file");
@@ -3953,7 +3939,8 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("    Prints all known permission groups.");
         pw.println("");
         pw.println("  list permissions [-g] [-f] [-d] [-u] [GROUP]");
-        pw.println("    Prints all known permissions; optionally only those in GROUP.  Options are:");
+        pw.println(
+                "    Prints all known permissions; optionally only those in GROUP.  Options are:");
         pw.println("      -g: organize by group");
         pw.println("      -f: print all information");
         pw.println("      -s: short summary");
@@ -4007,7 +3994,8 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("      -S: size in bytes of package, required for stdin");
         pw.println("      --user: install under the given user.");
         pw.println("      --dont-kill: installing a new feature split, don't kill running app");
-        pw.println("      --restrict-permissions: don't whitelist restricted permissions at install");
+        pw.println(
+                "      --restrict-permissions: don't whitelist restricted permissions at install");
         pw.println("      --originating-uri: set URI where app was downloaded from");
         pw.println("      --referrer: set URI that instigated the install of the app");
         pw.println("      --pkg: specify expected package name of app being installed");
@@ -4069,15 +4057,19 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("    Delete the given active install session.");
         pw.println("");
         pw.println("  set-install-location LOCATION");
-        pw.println("    Changes the default install location.  NOTE this is only intended for debugging;");
-        pw.println("    using this can cause applications to break and other undersireable behavior.");
+        pw.println(
+                "    Changes the default install location.  NOTE this is only intended for"
+                    + " debugging;");
+        pw.println(
+                "    using this can cause applications to break and other undersireable behavior.");
         pw.println("    LOCATION is one of:");
         pw.println("    0 [auto]: Let system decide the best location");
         pw.println("    1 [internal]: Install on internal device storage");
         pw.println("    2 [external]: Install on external media");
         pw.println("");
         pw.println("  get-install-location");
-        pw.println("    Returns the current install location: 0, 1 or 2 as per set-install-location.");
+        pw.println(
+                "    Returns the current install location: 0, 1 or 2 as per set-install-location.");
         pw.println("");
         pw.println("  move-package PACKAGE [internal|UUID]");
         pw.println("");
@@ -4126,15 +4118,22 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("");
         pw.println("  grant [--user USER_ID] PACKAGE PERMISSION");
         pw.println("  revoke [--user USER_ID] PACKAGE PERMISSION");
-        pw.println("    These commands either grant or revoke permissions to apps.  The permissions");
+        pw.println(
+                "    These commands either grant or revoke permissions to apps.  The permissions");
         pw.println("    must be declared as used in the app's manifest, be runtime permissions");
-        pw.println("    (protection level dangerous), and the app targeting SDK greater than Lollipop MR1.");
+        pw.println(
+                "    (protection level dangerous), and the app targeting SDK greater than Lollipop"
+                    + " MR1.");
         pw.println("");
         pw.println("  set-permission-flags [--user USER_ID] PACKAGE PERMISSION [FLAGS..]");
         pw.println("  clear-permission-flags [--user USER_ID] PACKAGE PERMISSION [FLAGS..]");
-        pw.println("    These commands either set or clear permission flags on apps.  The permissions");
+        pw.println(
+                "    These commands either set or clear permission flags on apps.  The"
+                    + " permissions");
         pw.println("    must be declared as used in the app's manifest, be runtime permissions");
-        pw.println("    (protection level dangerous), and the app targeting SDK greater than Lollipop MR1.");
+        pw.println(
+                "    (protection level dangerous), and the app targeting SDK greater than Lollipop"
+                    + " MR1.");
         pw.println("    The flags must be one or more of " + SUPPORTED_PERMISSION_FLAGS_LIST);
         pw.println("");
         pw.println("  reset-permissions");
@@ -4159,13 +4158,22 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("");
         pw.println("  create-user [--profileOf USER_ID] [--managed] [--restricted] [--ephemeral]");
         pw.println("      [--guest] [--pre-create-only] [--user-type USER_TYPE] USER_NAME");
-        pw.println("    Create a new user with the given USER_NAME, printing the new user identifier");
+        pw.println(
+                "    Create a new user with the given USER_NAME, printing the new user identifier");
         pw.println("    of the user.");
         // TODO(b/142482943): Consider fetching the list of user types from UMS.
-        pw.println("    USER_TYPE is the name of a user type, e.g. android.os.usertype.profile.MANAGED.");
-        pw.println("      If not specified, the default user type is android.os.usertype.full.SECONDARY.");
-        pw.println("      --managed is shorthand for '--user-type android.os.usertype.profile.MANAGED'.");
-        pw.println("      --restricted is shorthand for '--user-type android.os.usertype.full.RESTRICTED'.");
+        pw.println(
+                "    USER_TYPE is the name of a user type, e.g."
+                    + " android.os.usertype.profile.MANAGED.");
+        pw.println(
+                "      If not specified, the default user type is"
+                    + " android.os.usertype.full.SECONDARY.");
+        pw.println(
+                "      --managed is shorthand for '--user-type"
+                    + " android.os.usertype.profile.MANAGED'.");
+        pw.println(
+                "      --restricted is shorthand for '--user-type"
+                    + " android.os.usertype.full.RESTRICTED'.");
         pw.println("      --guest is shorthand for '--user-type android.os.usertype.full.GUEST'.");
         pw.println("");
         pw.println("  remove-user [--set-ephemeral-if-in-use | --wait] USER_ID");
@@ -4185,7 +4193,9 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("");
         pw.println("  compile [-m MODE | -r REASON] [-f] [-c] [--split SPLIT_NAME]");
         pw.println("          [--reset] [--check-prof (true | false)] (-a | TARGET-PACKAGE)");
-        pw.println("    Trigger compilation of TARGET-PACKAGE or all packages if \"-a\".  Options are:");
+        pw.println(
+                "    Trigger compilation of TARGET-PACKAGE or all packages if \"-a\".  Options"
+                    + " are:");
         pw.println("      -a: compile all packages");
         pw.println("      -c: clear profile data before compiling");
         pw.println("      -f: force compilation even if not needed");
@@ -4256,7 +4266,8 @@ class PackageManagerShellCommand extends ShellCommand {
         pw.println("    Set installer package name");
         pw.println("");
         pw.println("  get-instantapp-resolver");
-        pw.println("    Return the name of the component that is the current instant app installer.");
+        pw.println(
+                "    Return the name of the component that is the current instant app installer.");
         pw.println("");
         pw.println("  set-harmful-app-warning [--user <USER_ID>] <PACKAGE> [<WARNING>]");
         pw.println("    Mark the app as harmful with the given warning message.");
