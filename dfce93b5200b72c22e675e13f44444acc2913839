@@ -16,6 +16,23 @@
       "message": "Thanks!",
       "revId": "dfce93b5200b72c22e675e13f44444acc2913839",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "399e0af4_920f569e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2023-10-25T15:53:03Z",
+      "side": 1,
+      "message": "+John for OWNERS file change",
+      "revId": "dfce93b5200b72c22e675e13f44444acc2913839",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
