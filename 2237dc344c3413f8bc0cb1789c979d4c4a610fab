@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2f63f3a_55b697a1",
+        "filename": "core/java/android/view/ViewConfiguration.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2023-10-25T14:45:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b072160_4bdf3a9b",
+      "range": {
+        "startLine": 680,
+        "startChar": 44,
+        "endLine": 680,
+        "endChar": 60
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "af22d643_e0c8ec7e",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "12ddff81_d3880a01",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3198,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2023-10-25T14:45:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af22d643_e0c8ec7e",
+      "range": {
+        "startLine": 3198,
+        "startChar": 38,
+        "endLine": 3198,
+        "endChar": 62
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9052edae_fc93e6ed",
@@ -60,6 +108,30 @@
       "writtenOn": "2023-10-12T08:57:38Z",
       "side": 1,
       "message": "ro ?",
+      "range": {
+        "startLine": 3469,
+        "startChar": 52,
+        "endLine": 3469,
+        "endChar": 55
+      },
+      "revId": "2237dc344c3413f8bc0cb1789c979d4c4a610fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d54a6fb_291657c0",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 9
+      },
+      "lineNbr": 3469,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2023-10-25T14:45:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9052edae_fc93e6ed",
       "range": {
         "startLine": 3469,
         "startChar": 52,
