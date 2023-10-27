@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3bef9b5f_164f06fc",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3193,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2023-10-27T09:21:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3525ab0_d1803ad6",
+      "range": {
+        "startLine": 3193,
+        "startChar": 0,
+        "endLine": 3193,
+        "endChar": 81
+      },
+      "revId": "8b16e8fdcccf877d584b1bbceedfcb85d5b93c5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0371e56b_4f81c5b8",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-10-25T15:15:09Z",
       "side": 1,
       "message": "repeated_key_vol_steps is this expressed in UI volume steps or AudioService internal volume steps?\nI wold suggest to define the property in UI volume steps and multiply by 10 here",
+      "range": {
+        "startLine": 3469,
+        "startChar": 55,
+        "endLine": 3469,
+        "endChar": 77
+      },
+      "revId": "8b16e8fdcccf877d584b1bbceedfcb85d5b93c5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37679935_b44f9f54",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 3469,
+      "author": {
+        "id": 1659435
+      },
+      "writtenOn": "2023-10-27T09:21:16Z",
+      "side": 1,
+      "message": "Done, but looking at the functionality of it (for me) it seems somewhat limiting to allow configuration just in multiple of 10s.",
+      "parentUuid": "0371e56b_4f81c5b8",
       "range": {
         "startLine": 3469,
         "startChar": 55,
