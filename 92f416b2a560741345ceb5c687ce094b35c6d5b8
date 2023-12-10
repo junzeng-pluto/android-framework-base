@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a48560e1_40b45db0",
+        "filename": "packages/EasterEgg/src/com/android/egg/landroid/MainActivity.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1961300
+      },
+      "writtenOn": "2023-12-10T18:29:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9ada3f81_74127def",
+      "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "653c124a_4ebcdb6f",
@@ -48,6 +66,24 @@
       "writtenOn": "2023-12-10T02:47:16Z",
       "side": 1,
       "message": "You know, I had something like this in there for a while and it got left out at some point, probably when I switched from random speeds to computing \"realistic\" orbital velocities with Kepler\u0027s.\n\nWhat I would suggest instead of perturbing the random state (which will re-roll all the math after this) is to re-use a little randomness:\n\n```\n    val direction \u003d if (radius % 2 \u003d\u003d 0) 1f else -1f\n```",
+      "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c784ed6_1e21c4be",
+        "filename": "packages/EasterEgg/src/com/android/egg/landroid/Universe.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1961300
+      },
+      "writtenOn": "2023-12-10T18:29:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "653c124a_4ebcdb6f",
       "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
