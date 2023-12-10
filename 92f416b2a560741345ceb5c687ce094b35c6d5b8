@@ -16,6 +16,40 @@
       "message": "Really like the new easter egg!",
       "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ada3f81_74127def",
+        "filename": "packages/EasterEgg/src/com/android/egg/landroid/MainActivity.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1003403
+      },
+      "writtenOn": "2023-12-10T02:47:16Z",
+      "side": 1,
+      "message": "I don\u0027t think of this as lightspeed in this world, just a maximum \"safe\" speed. It\u0027s an interesting idea, though---have a higher absolute speed limit, but cause the craft to approach it asymptotically as velocities get higher.\n\nI will decline this diff but thank you for the idea.",
+      "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "653c124a_4ebcdb6f",
+        "filename": "packages/EasterEgg/src/com/android/egg/landroid/Universe.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1003403
+      },
+      "writtenOn": "2023-12-10T02:47:16Z",
+      "side": 1,
+      "message": "You know, I had something like this in there for a while and it got left out at some point, probably when I switched from random speeds to computing \"realistic\" orbital velocities with Kepler\u0027s.\n\nWhat I would suggest instead of perturbing the random state (which will re-roll all the math after this) is to re-use a little randomness:\n\n```\n    val direction \u003d if (radius % 2 \u003d\u003d 0) 1f else -1f\n```",
+      "revId": "92f416b2a560741345ceb5c687ce094b35c6d5b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
