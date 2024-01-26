@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49a09f2c_26225603",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 2005646
+      },
+      "writtenOn": "2024-01-26T18:47:01Z",
+      "side": 1,
+      "message": "@jji@google.com - looks like the bug was reintroduced into aosp/main in commit 620c66bc99 (\"Merge Android 14 QPR1\").\n\nI\u0027ve rebased this fix so it can be merged to main directly. For internal branches, I suppose we\u0027d need to:\n\n- Revert cd49d1c252 (\"Revert \"Ignore BIND_ABOVE_CLIENT for same-process connections\"\") or other variants of that same revert to get the original change back in\n- Cherry pick this fix",
+      "revId": "46235727a4e2dbc8e34f4a8855b7b3012034fa50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
