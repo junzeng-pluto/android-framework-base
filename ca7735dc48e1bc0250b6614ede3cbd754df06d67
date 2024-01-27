@@ -45,6 +45,30 @@
       },
       "revId": "ca7735dc48e1bc0250b6614ede3cbd754df06d67",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4464509_6347dfad",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-01-27T00:56:25Z",
+      "side": 1,
+      "message": "Fix applied.",
+      "parentUuid": "46d641b4_31f7c73d",
+      "range": {
+        "startLine": 65,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 3
+      },
+      "revId": "ca7735dc48e1bc0250b6614ede3cbd754df06d67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
