@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1a37cc4_c145c947",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-01-27T01:00:03Z",
+      "side": 1,
+      "message": "This requires adb root though, and adb shell doesn\u0027t preserve any history. We should be fine",
+      "parentUuid": "dde8154a_4065880b",
+      "range": {
+        "startLine": 51,
+        "startChar": 22,
+        "endLine": 51,
+        "endChar": 26
+      },
+      "revId": "ca7735dc48e1bc0250b6614ede3cbd754df06d67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "46d641b4_31f7c73d",
