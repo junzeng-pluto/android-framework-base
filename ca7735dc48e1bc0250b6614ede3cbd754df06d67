@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dde8154a_4065880b",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1783615
+      },
+      "writtenOn": "2024-01-27T00:55:33Z",
+      "side": 1,
+      "message": "IIUC this command will effectively factory reset the device. If that\u0027s the case, it may be worth considering adding a confirmation to reduce some human error cases (eg. cycling through old commands in a terminal and press Enter on the wrong one).",
+      "range": {
+        "startLine": 51,
+        "startChar": 22,
+        "endLine": 51,
+        "endChar": 26
+      },
+      "revId": "ca7735dc48e1bc0250b6614ede3cbd754df06d67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46d641b4_31f7c73d",
+        "filename": "services/core/java/com/android/server/recoverysystem/RecoverySystemShellCommand.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1783615
+      },
+      "writtenOn": "2024-01-27T00:55:33Z",
+      "side": 1,
+      "message": "Can you check the formatting / spacing. Seems like it\u0027s inconsistent with the surrounding code.\n```suggestion\n        String newFsType \u003d getNextArg();\n        String command \u003d \"--wipe_data\";\n        if (newFsType !\u003d null \u0026\u0026 !newFsType.isEmpty()) {\n            command +\u003d \"\\n--reformat_data\u003d\" + newFsType;\n        }\n```",
+      "range": {
+        "startLine": 65,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 3
+      },
+      "revId": "ca7735dc48e1bc0250b6614ede3cbd754df06d67",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
