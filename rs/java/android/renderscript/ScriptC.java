@@ -20,10 +20,13 @@ import android.app.compat.CompatChanges;
 import android.compat.annotation.ChangeId;
 import android.compat.annotation.EnabledAfter;
 import android.content.res.Resources;
+import android.os.Build;
 import android.util.Slog;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.Arrays;
+import java.util.HashSet;
 
 /**
  * The superclass for all user-defined scripts. This is only
@@ -101,7 +104,24 @@ public class ScriptC extends Script {
         setID(id);
     }
 
-    private static void throwExceptionIfSDKTooHigh() {
+    private static void throwExceptionIfScriptCUnsupported() {
+        // Throw an exception if this device does not have any ABI that support ScriptC.
+        // For example, a device that only supports RISC-V is not able to run ScriptC scripts.
+        final HashSet<String> abisSupportedByScriptC = new HashSet<>(
+                Arrays.asList("armeabi", "armeabi-v7a", "arm64-v8a", "x86", "x86_64"));
+        boolean deviceSupportsScriptC = false;
+        for (String deviceAbi : Build.SUPPORTED_ABIS) {
+            if (abisSupportedByScriptC.contains(deviceAbi)) {
+                deviceSupportsScriptC = true;
+                break;
+            }
+        }
+        if (!deviceSupportsScriptC) {
+            String s = "This device does not have an ABI that supports ScriptC.";
+            throw new UnsupportedOperationException(s);
+        }
+
+        // Throw an exception if the target API is 35 or above
         String message =
                 "ScriptC scripts are not supported when targeting an API Level >= 35. Please refer "
                     + "to https://developer.android.com/guide/topics/renderscript/migration-guide "
@@ -113,7 +133,7 @@ public class ScriptC extends Script {
     }
 
     private static synchronized long internalCreate(RenderScript rs, Resources resources, int resourceID) {
-        throwExceptionIfSDKTooHigh();
+        throwExceptionIfScriptCUnsupported();
         byte[] pgm;
         int pgmLength;
         InputStream is = resources.openRawResource(resourceID);
@@ -150,7 +170,7 @@ public class ScriptC extends Script {
 
     private static synchronized long internalStringCreate(RenderScript rs, String resName, byte[] bitcode) {
         //        Log.v(TAG, "Create script for resource = " + resName);
-        throwExceptionIfSDKTooHigh();
+        throwExceptionIfScriptCUnsupported();
         return rs.nScriptCCreate(resName, RenderScript.getCachePath(), bitcode, bitcode.length);
     }
 }
