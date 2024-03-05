@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1dfbdf7_18efc767",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2024-03-05T18:28:59Z",
+      "side": 1,
+      "message": "Can you file a bug and explain the reason for this proposal?",
+      "revId": "8af9d19e2696c682c594cfb0a56953b516445b5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
