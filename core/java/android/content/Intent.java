@@ -8574,6 +8574,23 @@ public class Intent implements Parcelable, Cloneable {
                     intent.putExtra(key, (String) null);
                 }
                 break;
+                case "--eb": {
+                    String key = cmd.getNextArgRequired();
+                    String value = cmd.getNextArgRequired();
+                    intent.putExtra(key, Byte.decode(value));
+                }
+                break;
+                case "--eba": {
+                    String key = cmd.getNextArgRequired();
+                    String value = cmd.getNextArgRequired();
+                    String[] strings = value.split(",");
+                    byte[] list = new byte[strings.length];
+                    for (int i = 0; i < strings.length; i++) {
+                        list[i] = Byte.decode(strings[i]);
+                    }
+                    intent.putExtra(key, list);
+                }
+                break;
                 case "--ei": {
                     String key = cmd.getNextArgRequired();
                     String value = cmd.getNextArgRequired();
