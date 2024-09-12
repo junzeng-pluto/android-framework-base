@@ -1,6 +1,5 @@
 # Applications & Processes
 yamasani@google.com
-jsharkey@google.com
 hackbod@google.com
 omakoto@google.com
 ctate@google.com
@@ -36,7 +35,7 @@ per-file SettingsToPropertiesMapper.java = omakoto@google.com, yamasani@google.c
 
 per-file CarUserSwitchingDialog.java = file:platform/packages/services/Car:/OWNERS
 
-per-file ContentProviderHelper.java = varunshah@google.com, omakoto@google.com, jsharkey@google.com, yamasani@google.com
+per-file ContentProviderHelper.java = varunshah@google.com, omakoto@google.com, yamasani@google.com
 
 per-file CachedAppOptimizer.java = file:/PERFORMANCE_OWNERS
 per-file Freezer.java = file:/PERFORMANCE_OWNERS
