@@ -16,6 +16,29 @@
       "message": "issue: https://partnerissuetracker.corp.google.com/u/0/issues/373802899",
       "revId": "e63808c72956d60a690f6f1276afb2d86ae648b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c34d0ec7_ead5e752",
+        "filename": "services/core/java/com/android/server/wm/ActivityRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6963,
+      "author": {
+        "id": 1366584
+      },
+      "writtenOn": "2024-10-18T10:08:37Z",
+      "side": 1,
+      "message": "The starting window may not in this activity. So better to search which activity own it.\n\nCould you try\n```\nassociatedTask.getActivity(ar -\u003e ar.mStartingData !\u003d null);\n```\ninstead of \"topActivityContainsStartingWindow\"?",
+      "range": {
+        "startLine": 6963,
+        "startChar": 37,
+        "endLine": 6963,
+        "endChar": 87
+      },
+      "revId": "e63808c72956d60a690f6f1276afb2d86ae648b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
