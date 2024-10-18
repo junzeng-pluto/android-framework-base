@@ -39,6 +39,30 @@
       },
       "revId": "e63808c72956d60a690f6f1276afb2d86ae648b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8e14694_7fa1e637",
+        "filename": "services/core/java/com/android/server/wm/ActivityRecord.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 6963,
+      "author": {
+        "id": 2024755
+      },
+      "writtenOn": "2024-10-18T11:49:46Z",
+      "side": 1,
+      "message": "Yes, this modification is more reasonable. Please double check.",
+      "parentUuid": "c34d0ec7_ead5e752",
+      "range": {
+        "startLine": 6963,
+        "startChar": 37,
+        "endLine": 6963,
+        "endChar": 87
+      },
+      "revId": "e63808c72956d60a690f6f1276afb2d86ae648b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
