@@ -152,11 +152,23 @@ public class SnapshotDrawerUtils {
         @VisibleForTesting
         public void setFrames(Rect frame, Rect systemBarInsets) {
             mFrame.set(frame);
+<<<<<<< PATCH SET (345350 Consider letterbox offset as size mismatch)
+            mSystemBarInsets.set(systemBarInsets);
+            final Rect letterboxInsets = mSnapshot.getLetterboxInsets();
+            mSizeMismatch = (mFrame.width() != mSnapshotW || mFrame.height() != mSnapshotH)
+                    || letterboxInsets.left != 0 || letterboxInsets.top != 0;
+            mSystemBarBackgroundPainter.setInsets(systemBarInsets);
+||||||| BASE
+            mSystemBarInsets.set(systemBarInsets);
+            mSizeMismatch = (mFrame.width() != mSnapshotW || mFrame.height() != mSnapshotH);
+            mSystemBarBackgroundPainter.setInsets(systemBarInsets);
+=======
             mSizeMismatch = (mFrame.width() != mSnapshotW || mFrame.height() != mSnapshotH);
             if (!Flags.drawSnapshotAspectRatioMatch() && systemBarInsets != null) {
                 mSystemBarInsets.set(systemBarInsets);
                 mSystemBarBackgroundPainter.setInsets(systemBarInsets);
             }
+>>>>>>> BASE      (2b1a1b Skip initializing unused system bar painter)
         }
 
         private void drawSnapshot(boolean releaseAfterDraw) {
