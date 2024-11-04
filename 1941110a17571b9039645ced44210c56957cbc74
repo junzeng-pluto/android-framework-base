@@ -40,6 +40,30 @@
       ],
       "revId": "1941110a17571b9039645ced44210c56957cbc74",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72d0aa4e_e56cc338",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1877,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2024-11-04T07:06:08Z",
+      "side": 1,
+      "message": "Then all the other code is broken as well.\n\nThe face interceptor is set on start of a Singleton module, I don\u0027t understand why you would ever want to remove the interceptor at runtime.",
+      "parentUuid": "44e5c31d_a8319c34",
+      "range": {
+        "startLine": 1877,
+        "startChar": 28,
+        "endLine": 1877,
+        "endChar": 51
+      },
+      "revId": "1941110a17571b9039645ced44210c56957cbc74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
