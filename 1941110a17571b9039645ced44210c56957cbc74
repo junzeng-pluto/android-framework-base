@@ -64,6 +64,30 @@
       },
       "revId": "1941110a17571b9039645ced44210c56957cbc74",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f53cd5bf_21d58403",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1877,
+      "author": {
+        "id": 1523749
+      },
+      "writtenOn": "2024-11-04T08:39:44Z",
+      "side": 1,
+      "message": "Yeah agree, I had a look at this segment in isolation. The setter doesn\u0027t support a null param (it would crash), so this is fine.",
+      "parentUuid": "72d0aa4e_e56cc338",
+      "range": {
+        "startLine": 1877,
+        "startChar": 28,
+        "endLine": 1877,
+        "endChar": 51
+      },
+      "revId": "1941110a17571b9039645ced44210c56957cbc74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
