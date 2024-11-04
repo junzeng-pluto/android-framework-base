@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44e5c31d_a8319c34",
+        "filename": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1877,
+      "author": {
+        "id": 1523749
+      },
+      "writtenOn": "2024-11-04T06:58:42Z",
+      "side": 1,
+      "message": "At this point there are no guarantees the return value will still be not-null. It might be the case as of today, but as the code changes this is not guarateed.\n\nWhat about saving the return value of `getFaceAuthInteractor()` and do the null check on that?",
+      "range": {
+        "startLine": 1877,
+        "startChar": 28,
+        "endLine": 1877,
+        "endChar": 51
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "6e02398e_dbf6d582",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "packages/SystemUI/src/com/android/keyguard/KeyguardUpdateMonitor.java",
+              "range": {
+                "startLine": 1876,
+                "startChar": 0,
+                "endLine": 1878,
+                "endChar": 0
+              },
+              "replacement": "                        DeviceEntryFaceAuthInteractor faceAuthInteractor \u003d getFaceAuthInteractor();\n                        if (faceAuthInteractor !\u003d null) {\n                            faceAuthInteractor.onDeviceUnfolded();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "1941110a17571b9039645ced44210c56957cbc74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
