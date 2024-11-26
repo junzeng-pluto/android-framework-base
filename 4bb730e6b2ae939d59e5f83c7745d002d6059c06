@@ -61,6 +61,24 @@
       ],
       "revId": "4bb730e6b2ae939d59e5f83c7745d002d6059c06",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c72bcd08_fdff4ca9",
+        "filename": "core/tests/coretests/src/android/os/PowerManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1891746
+      },
+      "writtenOn": "2024-11-26T22:05:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8982c87b_0cb57c11",
+      "revId": "4bb730e6b2ae939d59e5f83c7745d002d6059c06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
