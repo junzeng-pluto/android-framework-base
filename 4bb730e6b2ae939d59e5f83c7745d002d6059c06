@@ -1,0 +1,66 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7eea0a21_5d8c1ed8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-26T16:47:41Z",
+      "side": 1,
+      "message": "Thanks! Let\u0027s avoid using RavenwoodCommonUtils in tests, but otherwise LGTM.",
+      "revId": "4bb730e6b2ae939d59e5f83c7745d002d6059c06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8982c87b_0cb57c11",
+        "filename": "core/tests/coretests/src/android/os/PowerManagerTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1003801
+      },
+      "writtenOn": "2024-11-26T16:47:41Z",
+      "side": 1,
+      "message": "- I\u0027m thinking to still use `RavenwoodRule.isOnRavenwood()` in the test side (so we\u0027ll need to un-deprecate it once the refactoring is done) and keep `RavenwoodCommonUtils` as something private to Ravenwood itself.\n\n`RavenwoodCommonUtils` has too many random methods that are not relevant to tests.\n\n- I just filed http://b/381081750 for that, could you work on that ?",
+      "fixSuggestions": [
+        {
+          "fixId": "fe5ad800_32c145d4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/tests/coretests/src/android/os/PowerManagerTest.java",
+              "range": {
+                "startLine": 41,
+                "startChar": 0,
+                "endLine": 42,
+                "endChar": 0
+              },
+              "replacement": "import com.android.ravenwood.common.RavenwoodRule;\n"
+            },
+            {
+              "path": "core/tests/coretests/src/android/os/PowerManagerTest.java",
+              "range": {
+                "startLine": 80,
+                "startChar": 0,
+                "endLine": 81,
+                "endChar": 0
+              },
+              "replacement": "        if (!RavenwoodRule.isOnRavenwood()) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4bb730e6b2ae939d59e5f83c7745d002d6059c06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
