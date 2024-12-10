@@ -16,6 +16,76 @@
       "message": "Better to attach log and video to the bug. Otherwise it is unclear what\u0027s the actual problem.",
       "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a60031e1_7114df6f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-10T06:16:44Z",
+      "side": 1,
+      "message": "Attached b/382303517#comment3",
+      "parentUuid": "0114c87d_770ffb77",
+      "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9f8d74f_1a1f2a23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-10T06:16:44Z",
+      "side": 1,
+      "message": "```\nTest: Enable auto rotation.\n      Enter split screen with Task A and Task B.\n      Rotate to landscape.\n      A uses application context to launch a translucent Task C.\n      C sets orientation to portrait and calls enterPip when creating.\n```",
+      "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa159e1f_4c0491d2",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/splitscreen/StageCoordinator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2874,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-10T06:16:44Z",
+      "side": 1,
+      "message": "Could you try to only change here?\n```\nif (mMixedHandler.isEnteringPip(change, transitType)\n        \u0026\u0026 getSplitItemStage(change.getLastParent()) !\u003d STAGE_TYPE_UNDEFINED) {\n```",
+      "fixSuggestions": [
+        {
+          "fixId": "4000de12_8af48562",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libs/WindowManager/Shell/src/com/android/wm/shell/splitscreen/StageCoordinator.java",
+              "range": {
+                "startLine": 2874,
+                "startChar": 0,
+                "endLine": 2875,
+                "endChar": 0
+              },
+              "replacement": "                if (mMixedHandler.isEnteringPip(change, transitType)\n                        \u0026\u0026 getSplitItemStage(change.getLastParent()) !\u003d STAGE_TYPE_UNDEFINED) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
