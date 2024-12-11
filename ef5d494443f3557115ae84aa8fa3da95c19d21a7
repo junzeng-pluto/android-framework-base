@@ -86,6 +86,24 @@
       ],
       "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91ef4cad_c0efd238",
+        "filename": "libs/WindowManager/Shell/src/com/android/wm/shell/splitscreen/StageCoordinator.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 2874,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-11T06:08:08Z",
+      "side": 1,
+      "message": "I assume you have verified that it works? (at least it works on my side)",
+      "parentUuid": "fa159e1f_4c0491d2",
+      "revId": "ef5d494443f3557115ae84aa8fa3da95c19d21a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
