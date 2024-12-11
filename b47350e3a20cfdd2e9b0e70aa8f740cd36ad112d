@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f4e457f_843feb32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1320563
+      },
+      "writtenOn": "2024-12-11T06:11:45Z",
+      "side": 1,
+      "message": "@peanutbutter@google.com mind help to review this as well?\nThe added condition avoid handling the entering pip which is not in split (because the pip activity is set translucent so the split pair is active, but the entering pip was actually a fullscreen task).",
+      "revId": "b47350e3a20cfdd2e9b0e70aa8f740cd36ad112d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
