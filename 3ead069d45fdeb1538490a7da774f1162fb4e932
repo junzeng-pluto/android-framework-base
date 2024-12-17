@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3170ead_e4848e53",
+        "filename": "services/accessibility/java/com/android/server/accessibility/AbstractAccessibilityServiceConnection.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1619,
+      "author": {
+        "id": 1455782
+      },
+      "writtenOn": "2024-12-17T19:16:26Z",
+      "side": 1,
+      "message": "Thank you for the fix!\n\nSmall request: please wrap these in `try / finally` [like this](https://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/services/accessibility/java/com/android/server/accessibility/AbstractAccessibilityServiceConnection.java;drc\u003db9cb014ded90ff9f1bacb8c95b6728057d524e56;l\u003d1112) so that the calling identity is restored even if the `mDisplayManager` call fails for any reason.",
+      "revId": "3ead069d45fdeb1538490a7da774f1162fb4e932",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
