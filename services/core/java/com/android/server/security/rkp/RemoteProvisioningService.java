@@ -26,6 +26,8 @@ import android.security.rkp.IRemoteProvisioning;
 import android.security.rkp.service.RegistrationProxy;
 import android.util.Log;
 
+import android.security.rkp.service.RemoteProvisioningShellCommand;
+
 import com.android.internal.util.DumpUtils;
 import com.android.server.SystemService;
 
