@@ -405,6 +405,7 @@ final class SettingsState {
                 if (requests != null) {
                     InputStream res = localSocket.send(requests.getBytes());
                     if (res == null) {
+<<<<<<< HEAD
                         Slog.w(LOG_TAG, "Bulk sync request to acongid failed.");
                     }
                 }
@@ -484,6 +485,18 @@ final class SettingsState {
         int num_requests = 0;
         for (int i = 0; i < numSettings; i++) {
             String name = mSettings.keyAt(i);
+=======
+                        Slog.w(LOG_TAG, "Bulk sync request to acongid failed.");
+                    }
+                }
+            }
+        }
+    }
+
+    @GuardedBy("mLock")
+    public int getAllAconfigFlagsFromSettings(
+            @NonNull Map<String, AconfigdFlagInfo> flagInfoDefault) {
+>>>>>>> PATCH
             Setting setting = mSettings.valueAt(i);
             AconfigdFlagInfo flag =
                     getFlagOverrideToSync(name, setting.getValue(), flagInfoDefault);

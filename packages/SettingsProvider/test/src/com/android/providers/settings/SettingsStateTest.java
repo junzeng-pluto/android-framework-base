@@ -1300,6 +1300,7 @@ public class SettingsStateTest {
         assertNull(flag3.getLocalFlagValue());
         assertNull(flag3.getServerFlagValue());
         assertFalse(flag3.getHasServerOverride());
+<<<<<<< HEAD
         assertFalse(flag3.getHasLocalOverride());
     }
 
@@ -1383,3 +1384,9 @@ public class SettingsStateTest {
         assertEquals("0", value);
     }
 }
+=======
+        assertFalse(flag3.getHasServerOverride());
+        assertFalse(flag3.getHasLocalOverride());
+    }
+}
+>>>>>>> PATCH

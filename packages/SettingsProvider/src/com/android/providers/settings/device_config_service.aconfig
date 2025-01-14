@@ -97,7 +97,14 @@ flag {
     namespace: "core_experiments_team_internal"
     description: "When DeviceConfig overrides are deleted, delete new storage overrides too."
     bug: "366022906"
+<<<<<<< HEAD
     metadata {
         purpose: PURPOSE_BUGFIX
     }
 }
+=======
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
+>>>>>>> PATCH
