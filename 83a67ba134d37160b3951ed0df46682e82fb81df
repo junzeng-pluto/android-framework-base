@@ -1,0 +1,290 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e623f29b_d5b74f27",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "Looks like we have a merge conflict, can you take a look.\n\nAlso can you separate all the volume changes for volume management to the same topic so that it is easy to review and merge:\nAll of these I mean:\nRemove audioserver died from audio volume group callback:\nhttps://android-review.googlesource.com/c/platform/frameworks/av/+/3007400\nVolumeGroup: Use AIDL native callback instead of hand made JNI:\nhttps://android-review.googlesource.com/c/platform/frameworks/av/+/3088605\nAudioService: move volume callback on AudioService:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/300651\nAdd MODIFY_AUDIO_SETTINGS_PRIVILEGED permission to volume callback:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/3167077\n\nThe current topic only has three.",
+      "range": {
+        "startLine": 16,
+        "startChar": 11,
+        "endLine": 16,
+        "endChar": 52
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd8b7379_9ce02061",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 8673,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "I don\u0027t see any multi-thread management in add listener, do we need to do that outside of the method?\n\nSimilar question in `unregisterVolumeGroupCallback`.",
+      "range": {
+        "startLine": 8673,
+        "startChar": 8,
+        "endLine": 8673,
+        "endChar": 45
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d1ce6451_d5d8b933",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 8673,
+                "startChar": 0,
+                "endLine": 8675,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mVolumeChangedListenerMgr) {\n            mVolumeChangedListenerMgr.addListener(executor, callback, \"registerVolumeGroupCallback\",\n                    () -\u003e new AudioVolumeChangeDispatcherStub());\n        }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 8684,
+                "startChar": 0,
+                "endLine": 8685,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mVolumeChangedListenerMgr) {\n            mVolumeChangedListenerMgr.removeListener(callback, \"unregisterVolumeGroupCallback\");\n        }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 8690,
+                "startChar": 0,
+                "endLine": 8692,
+                "endChar": 0
+              },
+              "replacement": "    private final Object mVolumeChangedListenerMgr \u003d new Object();\n    @GuardedBy(\"mVolumeChangedListenerMgr\")\n    private @Nullable ArrayList\u003cListenerInfo\u003cVolumeGroupCallback\u003e\u003e mVolumeChangedListeners;\n    @GuardedBy(\"mVolumeChangedListenerMgr\")\n    private @Nullable AudioVolumeChangeDispatcherStub mVolumeChangedDispatcherStub;\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 8711,
+                "startChar": 0,
+                "endLine": 8713,
+                "endChar": 0
+              },
+              "replacement": "            synchronized (mVolumeChangedListenerMgr) {\n                if (mVolumeChangedListeners !\u003d null) {\n                    for (ListenerInfo\u003cVolumeGroupCallback\u003e info : mVolumeChangedListeners) {\n                        info.callback.onAudioVolumeGroupChanged(group, flags);\n                    }\n                }\n            }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 9960,
+                "startChar": 0,
+                "endLine": 9965,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mPrefMixerAttributesListenerMgr) {\n            mPrefMixerAttributesListenerMgr.addListener(executor, listener,\n                    \"addOnPreferredMixerAttributesChangedListener\",\n                    () -\u003e new PreferredMixerAttributesDispatcherStub());\n        }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 9975,
+                "startChar": 0,
+                "endLine": 9978,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mPrefMixerAttributesListenerMgr) {\n            mPrefMixerAttributesListenerMgr.removeListener(listener,\n                    \"removeOnPreferredMixerAttributesChangedListener\");\n        }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 10009,
+                "startChar": 0,
+                "endLine": 10012,
+                "endChar": 0
+              },
+              "replacement": "            synchronized (mPrefMixerAttributesListenerMgr) {\n                if (mPrefMixerAttributesListenerMgr !\u003d null) {\n                    for (ListenerInfo\u003cOnPreferredMixerAttributesChangedListener\u003e info :\n                            mPrefMixerAttributesListenerMgr) {\n                        info.callback.onPreferredMixerAttributesChanged(attr, device, mixerAttr);\n                    }\n                }\n            }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 10104,
+                "startChar": 0,
+                "endLine": 10107,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mStreamAliasingListenerMgr) {\n            mStreamAliasingListenerMgr.addListener(executor, onStreamAliasingChangedListener,\n                    \"addOnStreamAliasingChangedListener\",\n                    () -\u003e new StreamAliasingDispatcherStub());\n        }\n"
+            },
+            {
+              "path": "media/java/android/media/AudioManager.java",
+              "range": {
+                "startLine": 10120,
+                "startChar": 0,
+                "endLine": 10122,
+                "endChar": 0
+              },
+              "replacement": "        synchronized (mStreamAliasingListenerMgr) {\n            mStreamAliasingListenerMgr.removeListener(onStreamAliasingChangedListener,\n                    \"removeOnStreamAliasingChangedListener\");\n        }\n"
+            }
+          ]
+        }
+      ],
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9ae930d_705fe72a",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2670,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "Please fix this ERROR reported by Common Typos: Common typo found: \"registerd\" -- should it be \"registered\"?\n\nAnalyzer Description: Linter for catching common typos motivated by go/todo-fail and go/lol-codesearch. Shared with google3 common typos library go/common-typos.\nOwner: ayeaye-team@google.com\n\nCommon typo found: \"registerd\" -- should it be \"registered\"?\nNote: a line containing \"common_typos_disable\" or \"common_typos_enable\" will turn off or on (respectively) the linter for subsequent lines in the file. Alternatively include the token \"NOTYPO\" within a line to skip typo linting that line or include \u0027No-Typo-Check: \u003creason\u003e\u0027in the commit message.",
+      "range": {
+        "startLine": 2670,
+        "startChar": 18,
+        "endLine": 2670,
+        "endChar": 27
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71396ab6_f7e933f2",
+        "filename": "media/java/android/media/audiopolicy/IAudioVolumeChangeDispatcher.aidl",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "2025",
+      "range": {
+        "startLine": 1,
+        "startChar": 17,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f0e39076_f00269fc",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4094,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "Can we move this lock inside the audio volume change handler? Given that it is a final object it should be possible.",
+      "range": {
+        "startLine": 4094,
+        "startChar": 22,
+        "endLine": 4094,
+        "endChar": 51
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "dd839c1a_20963eb9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 4086,
+                "startChar": 0,
+                "endLine": 4089,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 4094,
+                "startChar": 0,
+                "endLine": 4098,
+                "endChar": 0
+              },
+              "replacement": "        mAudioVolumeChangeHandler.registerListener(callback);\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 4102,
+                "startChar": 0,
+                "endLine": 4105,
+                "endChar": 0
+              },
+              "replacement": "        mAudioVolumeChangeHandler.unregisterListener(callback);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1ea8d4d_10221829",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4096,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-18T23:53:32Z",
+      "side": 1,
+      "message": "Just to clarify, the permission checking is done in the audio system method?",
+      "fixSuggestions": [
+        {
+          "fixId": "e0822297_ef4e16df",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioService.java",
+              "range": {
+                "startLine": 4095,
+                "startChar": 0,
+                "endLine": 4096,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
