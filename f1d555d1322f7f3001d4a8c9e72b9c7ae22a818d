@@ -1,0 +1,441 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "afd389aa_84688e61",
+        "filename": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "mListeners shold be guarded by lock, did you mean to use liseteners. Also are you trying to protect for list changes if so then we may need to lock mListeners to beging with.",
+      "range": {
+        "startLine": 72,
+        "startChar": 16,
+        "endLine": 72,
+        "endChar": 26
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "7dc952d7_fe11f4ae",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 72,
+                "startChar": 0,
+                "endLine": 73,
+                "endChar": 0
+              },
+              "replacement": "                listeners.getBroadcastItem(i).onAudioVolumeGroupChanged(groupId, index);\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 77,
+                "startChar": 0,
+                "endLine": 78,
+                "endChar": 0
+              },
+              "replacement": "        listeners.finishBroadcast();\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83579060_7ef34035",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "init(), this way it matches the name of the method we are using.",
+      "range": {
+        "startLine": 64,
+        "startChar": 16,
+        "endLine": 64,
+        "endChar": 21
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "8f837cb7_320195de",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 64,
+                "startChar": 0,
+                "endLine": 65,
+                "endChar": 0
+              },
+              "replacement": "    public void init() {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6957a30_dce11e78",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "We can move the nullCb outside of the lambda.\n\nAlso can we follow the test pattern used elsewhere:\n\n//Test Setup\n...\n\n//Test method/behavior\n...\n\n//Verify\n\nThese comment are not actually needed, just a template. Each is followed by an emtpy new line this way the parts can easily be identify.\n\n```\nIAudioVolumeChangeDispatcher.Stub nullCb \u003d null;\n\nassertThrows(NullPointerException.class, () -\u003e mAudioVolumeChangedHandler.registerListener(nullCb));\n```",
+      "range": {
+        "startLine": 77,
+        "startChar": 8,
+        "endLine": 80,
+        "endChar": 11
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "dd152c21_7658a8f3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 77,
+                "startChar": 0,
+                "endLine": 81,
+                "endChar": 0
+              },
+              "replacement": "        IAudioVolumeChangeDispatcher.Stub nullCb \u003d null;\n        assertThrows(NullPointerException.class, () -\u003e mAudioVolumeChangedHandler.registerListener(nullCb));\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 85,
+                "startChar": 0,
+                "endLine": 86,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 88,
+                "startChar": 0,
+                "endLine": 92,
+                "endChar": 0
+              },
+              "replacement": "        IAudioVolumeChangeDispatcher.Stub nullCb \u003d null;\n        assertThrows(NullPointerException.class, () -\u003e mAudioVolumeChangedHandler.unregisterListener(nullCb));\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 97,
+                "startChar": 0,
+                "endLine": 100,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 101,
+                "startChar": 0,
+                "endLine": 103,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9998ea82_7fe5a99a",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "Can we use the following test naming convention:\nmethod_setup_expecteIfFail\n\n```\nunregisterListener_withNullCallback_throws\n```",
+      "range": {
+        "startLine": 84,
+        "startChar": 16,
+        "endLine": 84,
+        "endChar": 45
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "abd44ab3_655c1924",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 76,
+                "startChar": 0,
+                "endLine": 77,
+                "endChar": 0
+              },
+              "replacement": "    public void registerListener_withNullCallback_throws() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 84,
+                "startChar": 0,
+                "endLine": 85,
+                "endChar": 0
+              },
+              "replacement": "    public void unregisterListener_withNullCallback_throws() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 96,
+                "startChar": 0,
+                "endLine": 97,
+                "endChar": 0
+              },
+              "replacement": "    public void registerUnregisterListener_withValidCallback_doesNotThrow() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 107,
+                "startChar": 0,
+                "endLine": 108,
+                "endChar": 0
+              },
+              "replacement": "    public void callbackReceived_withValidCallback_callsDispatcher() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 128,
+                "startChar": 0,
+                "endLine": 129,
+                "endChar": 0
+              },
+              "replacement": "    public void multipleCallbackReceived_withValidCallbacks_callsAllDispatchers() {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b721dd0_771fb85a",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "Same here:\n```\nunregisterListener_afterRegister\n```\nthere is no need to clarify the results since it is not expected to fail.",
+      "range": {
+        "startLine": 96,
+        "startChar": 16,
+        "endLine": 96,
+        "endChar": 46
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ceb6681f_a16cf98a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 96,
+                "startChar": 0,
+                "endLine": 100,
+                "endChar": 0
+              },
+              "replacement": "    public void unregisterListener_afterRegister() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 101,
+                "startChar": 0,
+                "endLine": 103,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d212679f_e8210564",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "We can use the method we are calling here for the test name:\n```\nonAudioVolumeGroupChanged\n```",
+      "range": {
+        "startLine": 107,
+        "startChar": 16,
+        "endLine": 107,
+        "endChar": 36
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "f06772a5_eae92f44",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 107,
+                "startChar": 0,
+                "endLine": 108,
+                "endChar": 0
+              },
+              "replacement": "    public void testOnAudioVolumeGroupChanged() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 128,
+                "startChar": 0,
+                "endLine": 129,
+                "endChar": 0
+              },
+              "replacement": "    public void testOnAudioVolumeGroupChanged_multipleCallbacks() {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd3fc08e_938fed66",
+        "filename": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+        "patchSetId": 14
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "Same here:\n```\nonAudioVolumeGroupChanged_callsMulitpleCallbacks\n```\n\nGiven we are expecting different results than prev test we can add as part of the test name.",
+      "range": {
+        "startLine": 128,
+        "startChar": 16,
+        "endLine": 128,
+        "endChar": 44
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "90e1a8c2_a3b15615",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 76,
+                "startChar": 0,
+                "endLine": 77,
+                "endChar": 0
+              },
+              "replacement": "    public void registerListener_nullCallback_throwsException() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 84,
+                "startChar": 0,
+                "endLine": 86,
+                "endChar": 0
+              },
+              "replacement": "    public void unregisterListener_nullCallback_throwsException() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 96,
+                "startChar": 0,
+                "endLine": 99,
+                "endChar": 0
+              },
+              "replacement": "    public void registerUnregisterListener_validCallback_noException() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 107,
+                "startChar": 0,
+                "endLine": 108,
+                "endChar": 0
+              },
+              "replacement": "    public void onAudioVolumeGroupChanged_singleCallback_callsCallback() {\n"
+            },
+            {
+              "path": "services/tests/servicestests/src/com/android/server/audio/AudioVolumeChangeHandlerTest.java",
+              "range": {
+                "startLine": 128,
+                "startChar": 0,
+                "endLine": 129,
+                "endChar": 0
+              },
+              "replacement": "    public void onAudioVolumeGroupChanged_multipleCallbacks_callsAllCallbacks() {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f1d555d1322f7f3001d4a8c9e72b9c7ae22a818d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

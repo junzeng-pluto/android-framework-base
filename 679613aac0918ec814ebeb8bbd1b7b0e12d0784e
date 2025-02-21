@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd9e7610_08704437",
+        "filename": "Android.bp",
+        "patchSetId": 13
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-02-21T18:41:53Z",
+      "side": 1,
+      "message": "Linter tool was complaining about format, so I just applied the fix automatically. Please check",
+      "range": {
+        "startLine": 66,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 37
+      },
+      "revId": "679613aac0918ec814ebeb8bbd1b7b0e12d0784e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
