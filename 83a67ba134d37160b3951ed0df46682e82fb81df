@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c18a7ef4_11285ab0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 11
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e623f29b_d5b74f27",
+      "range": {
+        "startLine": 16,
+        "startChar": 11,
+        "endLine": 16,
+        "endChar": 52
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fd8b7379_9ce02061",
@@ -145,6 +169,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c1356b2_e428f13e",
+        "filename": "media/java/android/media/AudioManager.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 8673,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "The CallbackUtils has already protection\nhttps://cs.android.com/android/platform/superproject/main/+/main:frameworks/base/media/java/android/media/CallbackUtil.java;l\u003d273?q\u003dLazyListenerManager\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain",
+      "parentUuid": "fd8b7379_9ce02061",
+      "range": {
+        "startLine": 8673,
+        "startChar": 8,
+        "endLine": 8673,
+        "endChar": 45
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b9ae930d_705fe72a",
@@ -168,6 +216,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92ead292_01074f36",
+        "filename": "media/java/android/media/AudioSystem.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2670,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9ae930d_705fe72a",
+      "range": {
+        "startLine": 2670,
+        "startChar": 18,
+        "endLine": 2670,
+        "endChar": 27
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "71396ab6_f7e933f2",
@@ -181,6 +253,30 @@
       "writtenOn": "2025-02-18T23:53:32Z",
       "side": 1,
       "message": "2025",
+      "range": {
+        "startLine": 1,
+        "startChar": 17,
+        "endLine": 1,
+        "endChar": 21
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "177884c8_e4ffd676",
+        "filename": "media/java/android/media/audiopolicy/IAudioVolumeChangeDispatcher.aidl",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71396ab6_f7e933f2",
       "range": {
         "startLine": 1,
         "startChar": 17,
@@ -252,6 +348,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c556c7dd_add46a37",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4094,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "And even, it is a duplicated lock, there is already a lock to protect the list of callbacks in AudioVolumeChangeHandler",
+      "parentUuid": "f0e39076_f00269fc",
+      "range": {
+        "startLine": 4094,
+        "startChar": 22,
+        "endLine": 4094,
+        "endChar": 51
+      },
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e1ea8d4d_10221829",
@@ -283,6 +403,24 @@
           ]
         }
       ],
+      "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55f9ecea_b757fa88",
+        "filename": "services/core/java/com/android/server/audio/AudioService.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 4096,
+      "author": {
+        "id": 1491204
+      },
+      "writtenOn": "2025-02-21T09:38:24Z",
+      "side": 1,
+      "message": "No, permission must be done in AudioService. It was decided to do it in a separated CL as it will have consequences on clients:\nhttps://android-review.googlesource.com/c/platform/frameworks/base/+/3167077",
+      "parentUuid": "e1ea8d4d_10221829",
       "revId": "83a67ba134d37160b3951ed0df46682e82fb81df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
