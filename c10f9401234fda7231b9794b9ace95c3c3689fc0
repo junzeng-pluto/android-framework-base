@@ -1,0 +1,126 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3b7a06f_bbc9e8e4",
+        "filename": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2025-02-21T19:22:11Z",
+      "side": 1,
+      "message": "this shold be only done once. I see init() is called each time a callabck is registered in AudioService",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 33
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "8c5a07fd_833ce8b1",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 31,
+                "startChar": 0,
+                "endLine": 34,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 46,
+                "startChar": 0,
+                "endLine": 47,
+                "endChar": 0
+              },
+              "replacement": "    private final @NonNull AudioVolumeGroupCallback mAudioVolumeGroupCallback;\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 50,
+                "startChar": 0,
+                "endLine": 50,
+                "endChar": 0
+              },
+              "replacement": "        mAudioVolumeGroupCallback \u003d new AudioVolumeGroupCallback();\n"
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 56,
+                "startChar": 0,
+                "endLine": 57,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 80,
+                "startChar": 0,
+                "endLine": 85,
+                "endChar": 0
+              },
+              "replacement": "    /**\n     * Unregisters the {@link INativeAudioVolumeGroupCallback} callback.\n     */\n    public void destroy() {\n        mAudioSystem.unregisterAudioVolumeGroupCallback(mAudioVolumeGroupCallback);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "c10f9401234fda7231b9794b9ace95c3c3689fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "649ed463_545d91ec",
+        "filename": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1003259
+      },
+      "writtenOn": "2025-02-21T19:22:11Z",
+      "side": 1,
+      "message": "how can this happen?",
+      "range": {
+        "startLine": 64,
+        "startChar": 0,
+        "endLine": 64,
+        "endChar": 26
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "4fef180b_8f3ddeb7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+              "range": {
+                "startLine": 64,
+                "startChar": 0,
+                "endLine": 67,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "c10f9401234fda7231b9794b9ace95c3c3689fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
