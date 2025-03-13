@@ -82,6 +82,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7902df34_f6bef94f",
+        "filename": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-03-13T03:38:19Z",
+      "side": 1,
+      "message": "Moved this to lazy initializer.\nIn internal CL: https://googleplex-android-review.git.corp.google.com/c/platform/frameworks/base/+/32289382/1",
+      "parentUuid": "e3b7a06f_bbc9e8e4",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 56,
+        "endChar": 33
+      },
+      "revId": "c10f9401234fda7231b9794b9ace95c3c3689fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "649ed463_545d91ec",
@@ -119,6 +143,30 @@
           ]
         }
       ],
+      "revId": "c10f9401234fda7231b9794b9ace95c3c3689fc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b10623e_cb61a0d2",
+        "filename": "services/core/java/com/android/server/audio/AudioVolumeChangeHandler.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1512908
+      },
+      "writtenOn": "2025-03-13T03:38:19Z",
+      "side": 1,
+      "message": "Not possible per final member initialization, I removed in internal CL.",
+      "parentUuid": "649ed463_545d91ec",
+      "range": {
+        "startLine": 64,
+        "startChar": 0,
+        "endLine": 64,
+        "endChar": 26
+      },
       "revId": "c10f9401234fda7231b9794b9ace95c3c3689fc0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
