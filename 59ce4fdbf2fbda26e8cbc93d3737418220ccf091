@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "caed0bf0_99feaac6",
+        "filename": "services/core/java/com/android/server/StorageManagerService.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1250,
+      "author": {
+        "id": 1303480
+      },
+      "writtenOn": "2025-04-25T16:36:17Z",
+      "side": 1,
+      "message": "@jiaxin.song@gm.corp-partner.google.com can you also add a test case to capture this case? Thanks!",
+      "fixSuggestions": [
+        {
+          "fixId": "d633c0f0_1861f0b2",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "services/core/java/com/android/server/StorageManagerService.java",
+              "range": {
+                "startLine": 1250,
+                "startChar": 0,
+                "endLine": 1250,
+                "endChar": 0
+              },
+              "replacement": "    // TODO(b/297828242): Add a test case to capture this remount volumes case.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "59ce4fdbf2fbda26e8cbc93d3737418220ccf091",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
