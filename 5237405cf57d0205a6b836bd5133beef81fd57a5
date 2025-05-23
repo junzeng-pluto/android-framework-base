@@ -33,6 +33,106 @@
       "message": "JMT and Song, long time now see :) Wanted to check if there is something we can do on our side to move forward and merge this diff?",
       "revId": "5237405cf57d0205a6b836bd5133beef81fd57a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7f8bc06_890230ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-05-23T18:00:10Z",
+      "side": 1,
+      "message": "Hi Svet, long time no see! I hope your everything is going well. I\u0027ll leave it to JM to review the change in audio server, but otherwise I\u0027m fine with having the config to set the default boolean in SettingsProvider.",
+      "parentUuid": "4bb99cd2_ff9f34c0",
+      "revId": "5237405cf57d0205a6b836bd5133beef81fd57a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3f5ab0e_4e6de12e",
+        "filename": "core/java/android/provider/Settings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 12393,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-05-23T18:00:10Z",
+      "side": 1,
+      "message": "This won\u0027t be necessary since the only consumer of the setting is the system",
+      "range": {
+        "startLine": 12393,
+        "startChar": 9,
+        "endLine": 12393,
+        "endChar": 17
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c08fc19a_4cb8bdda",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "core/java/android/provider/Settings.java",
+              "range": {
+                "startLine": 12393,
+                "startChar": 0,
+                "endLine": 12394,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "5237405cf57d0205a6b836bd5133beef81fd57a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0e54545_4a162745",
+        "filename": "packages/SettingsProvider/res/values/defaults.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1480715
+      },
+      "writtenOn": "2025-05-23T18:00:10Z",
+      "side": 1,
+      "message": "Where do you read this value? Normally you would use it in SettingsProvider to initialize the value of the new ENFORCE_MUTING_FOR_RING_OR_CALL setting",
+      "range": {
+        "startLine": 346,
+        "startChar": 16,
+        "endLine": 346,
+        "endChar": 51
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "a840c1db_fc2019d1",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "packages/SettingsProvider/res/values/defaults.xml",
+              "range": {
+                "startLine": 345,
+                "startChar": 0,
+                "endLine": 346,
+                "endChar": 0
+              },
+              "replacement": "    \u003c!-- Whether to mute audio when there is an incoming or ongoing call. --\u003e\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5237405cf57d0205a6b836bd5133beef81fd57a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
