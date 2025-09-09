@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b684af81_03fd6b24",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2025-09-09T17:11:40Z",
+      "side": 1,
+      "message": "Do you have the flag `com.android.window.flags.fix_show_when_locked_sync_timeout` enabled (and commit 6575de35ab844ad90fd6374ed5e5e917c51d963a in your tree)?\n\nIn that fix the problem with timeouts was related to `setShowWhenLocked` called from Activity not properly marking the display as ready.\n\nWe fixed that by replacing `mAtmService.mRootWindowContainer.ensureActivitiesVisible();` with `mDisplayContent.notifyKeyguardFlagsChanged();` in ActivityRecord.java.",
+      "revId": "42dd195c524f842c9f5739c5ffc1ca8cf87142f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9672e376_e436d42e",
+        "filename": "services/core/java/com/android/server/wm/KeyguardController.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 278,
+      "author": {
+        "id": 1045544
+      },
+      "writtenOn": "2025-09-09T17:11:40Z",
+      "side": 1,
+      "message": "Did you get to capture a record of what\u0027s contained in this Transition?\n\nIt seems like not specifically checking the transition type makes some sense, but if this is still a screen-on transition and it\u0027s just without TYPE_WAKE, maybe we could detect that instead of UNOCCLUDE?",
+      "range": {
+        "startLine": 278,
+        "startChar": 41,
+        "endLine": 278,
+        "endChar": 67
+      },
+      "revId": "42dd195c524f842c9f5739c5ffc1ca8cf87142f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
